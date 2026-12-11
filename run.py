@@ -7,6 +7,7 @@ server only needs one model loaded at a time. Pick models with --model:
     python run.py --model Qwen4                    # one model (substring of model_id)
     python run.py --model 0 --only "00*" --limit 3 # quick check (index 0 in the config)
     python run.py --skip-done                      # resume: skip images that have a result
+                                                   # (their rows are filled from the saved result)
 
 Zero-shot vs few-shot: each variant writes to its own folder, results/<variant>/.
 
@@ -160,8 +161,15 @@ def run_model(config: ModelConfig, images: list[Path], prompt: str, args, exampl
     for n, image in enumerate(images, 1):
         tag = f"[{n}/{len(images)}] {image.name}"
         if args.skip_done and (prev := already_done(image, config.model_id, out)):
+            # Fill the row from the saved result, so the newest summary covers every image.
+            try:
+                saved = RunResult.model_validate_json(prev.read_text(encoding="utf-8"))
+            except ValueError as e:
+                print(f"{tag}  skipped (have {prev.name}, but it can't be read: {e})")
+                rows.append(summary_row(image, args.variant, "skipped", None, prev, f"unreadable result: {e}"))
+                continue
             print(f"{tag}  skipped (have {prev.name})")
-            rows.append(summary_row(image, args.variant, "skipped", None, prev, None))
+            rows.append(summary_row(image, args.variant, "skipped", saved, prev, saved.error))
             continue
         try:
             run = run_on_image(

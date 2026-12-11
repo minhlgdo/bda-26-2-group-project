@@ -1,0 +1,99 @@
+# Cohesive-failure area ratio with VLMs
+
+We give a vision LLM an SEM–BSE image of a fracture surface and ask it for the cohesive-failure area ratio (%). The model marks the bonded area and the search area with a tool, and the tool counts the pixels.
+
+We test two versions:
+- **zero-shot**: prompt + test image
+- **few-shot**: prompt + 3 reference examples + test image
+
+## Setup
+
+```
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+The models are listed in `model_configs.json`. Right now they run on a local server at `http://localhost:8000/v1`, so start the server first.
+
+## Folders
+
+```
+png/                      test images (1536x1536, made from the TIFFs)
+truth.csv                 true ratio (cohesive_ratio) and label for each image
+prompts/
+  prompt.md               main prompt, used in both versions
+  reference_prompt.md     explains the examples, few-shot only
+examples/                 few-shot examples (made by process_examples.py)
+image_processing/
+  sem/                    original TIFFs
+  examples/               QuPath overlays for the examples
+  process_sem.py          TIFF -> png/
+  process_examples.py     QuPath overlays -> examples/
+results/
+  zero-shot/              zero-shot results
+  few-shot/               few-shot results
+```
+
+## 1. Prepare images
+
+Only needed if the TIFFs or the examples change.
+
+**Test images** (TIFF → PNG):
+```
+cd image_processing
+python process_sem.py --dst ../png
+```
+
+**Few-shot examples**: put the QuPath overlays in `image_processing/examples/`, then:
+```
+python image_processing/process_examples.py
+```
+This resizes each overlay to the same scale as the PNGs, copies the original PNG, and writes `examples/examples.json` with the ratio and label from `truth.csv`.
+
+## 2. Run all images
+
+```
+python run.py                                      # zero-shot
+python run.py --examples examples/examples.json    # few-shot
+```
+
+The example images (007_01, 012_01, 014_02) are left out in both versions, so both are tested on the same 37 images.
+
+Useful options:
+
+| option | what it does |
+|---|---|
+| `--model 0` | run one model only (index or part of the name in `model_configs.json`) |
+| `--only "008_*"` | run only images matching the name |
+| `--limit 3` | run at most 3 images |
+| `--skip-done` | skip images that already have a result (to resume) |
+| `--variant NAME` | save to `results/NAME/` instead (e.g. `few-shot-1`) |
+
+## 3. Test one image
+
+```
+python test.py --image png/010_02.png                                      # zero-shot
+python test.py --image png/010_02.png --examples examples/examples.json    # few-shot
+```
+
+`test.py` uses the model in its `MODEL` block, not `model_configs.json`. It prints the time, tokens and the full result.
+
+Don't test an example image in few-shot: the model has already seen its answer. Put quotes around names with spaces: `--image "png/035_01_no pt.png"`.
+
+## Results
+
+Each run saves to `results/<version>/<image>/<model>/`:
+- `result_<time>.json`: the model's answer, time and tokens
+- `overlay.png`: yellow = bonded area, red = cohesive failure, light blue = rest of the search area
+- `B.png`, `S.png`, `C.png`: the masks
+
+Each run of `run.py` also writes `results/<version>/summary__<model>__<time>.csv` with one row per image.
+
+**Label**: 1 = under 25%, 2 = 25–50%, 3 = 50–75%, 4 = 75% or more.
+
+## Notes
+
+- If you change anything in `prompts/` or `schema.py`, rerun both versions. Otherwise the results are not comparable.
+- The few-shot version uses about 58k input tokens per image, vs about 34k for zero-shot.
+- `results_old_prompt/` has the zero-shot results from before the label was added.
