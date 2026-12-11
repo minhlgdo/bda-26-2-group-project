@@ -1,0 +1,146 @@
+{
+  "image": "014_02.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "started_at": "2026-12-10T10:31:43",
+  "elapsed_s": 131.78724795800008,
+  "requests": 4,
+  "input_tokens": 43332,
+  "output_tokens": 5473,
+  "result": {
+    "sample": "014",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "014_02.png",
+    "analysis_image": "014_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1246831,
+    "visible_pixels": 1246831,
+    "dark_pixels": 892638,
+    "dark_percent": 71.592541,
+    "cohesive_area_ratio_percent": 71.592541,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "The resin button shows a single closed dark interface line against the surrounding zirconia/background; an ellipse (cx 712, cy 825; rx 588, ry 675) was fitted to the upper, right, bottom and left observable arcs of this line to define B, and the whole boundary lies inside the image (no missing area M, no occlusion). Inside B the fracture surface is a fairly uniform medium-grey resin-covered plane densely peppered with small dark specks and shallow dark streaks, clearly darker than the bright zirconia background (bright patch top-left, grey background right); the only distinctly brighter zone is the narrow bright arc band along the top rim (approx. x 450-920, y 170-230), which was left outside S by insetting the search ellipse (cx 712, cy 825; rx 545, ry 625) so the dark interface rim and that bright band are excluded. S therefore represents the whole residual-resin candidate surface, and the fixed threshold T = 114 on original grey values was applied within it; no region gave conflicting evidence for exclusion/inclusion, so no conflict regions were declared.",
+    "review_locations": [
+      "Narrow bright arc band along the top inner rim (approx. x 450-920, y 170-230): confirm it is exposed zirconia/bright non-resin rather than a shading artefact, since it was excluded from S",
+      "Dark irregular patches on the left rim (approx. x 130-260, y 560-1000) and the notch-like bright features on the right rim (approx. x 1180-1330, y 850-1100): verify these rim details belong outside the fitted boundary",
+      "Diagonal dark streak band across the mid-left interior (approx. x 300-900, y 500-950): these shallow dark lines are counted as cohesive-failure candidates by T = 114; confirm they are residual resin and not surface grooves"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"014\", \"cylinder\": \"02\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"014_02.png\", \"analysis_image\": \"014_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 1246831, \"visible_pixels\": 1246831, \"dark_pixels\": 892638, \"dark_percent\": 71.592541, \"cohesive_area_ratio_percent\": 71.592541, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": null, \"expanded_percent\": null}, \"roi_rationale\": \"The resin button shows a single closed dark interface line against the surrounding zirconia/background; an ellipse (cx 712, cy 825; rx 588, ry 675) was fitted to the upper, right, bottom and left observable arcs of this line to define B, and the whole boundary lies inside the image (no missing area M, no occlusion). Inside B the fracture surface is a fairly uniform medium-grey resin-covered plane densely peppered with small dark specks and shallow dark streaks, clearly darker than the bright zirconia background (bright patch top-left, grey background right); the only distinctly brighter zone is the narrow bright arc band along the top rim (approx. x 450-920, y 170-230), which was left outside S by insetting the search ellipse (cx 712, cy 825; rx 545, ry 625) so the dark interface rim and that bright band are excluded. S therefore represents the whole residual-resin candidate surface, and the fixed threshold T = 114 on original grey values was applied within it; no region gave conflicting evidence for exclusion/inclusion, so no conflict regions were declared.\", \"review_locations\": [\"Narrow bright arc band along the top inner rim (approx. x 450-920, y 170-230): confirm it is exposed zirconia/bright non-resin rather than a shading artefact, since it was excluded from S\", \"Dark irregular patches on the left rim (approx. x 130-260, y 560-1000) and the notch-like bright features on the right rim (approx. x 1180-1330, y 850-1100): verify these rim details belong outside the fitted boundary\", \"Diagonal dark streak band across the mid-left interior (approx. x 300-900, y 500-950): these shallow dark lines are counted as cohesive-failure candidates by T = 114; confirm they are residual resin and not surface grooves\"]}",
+  "analysis_dir": "results/014_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 712.0,
+          "cy": 825.0,
+          "rx": 588.0,
+          "ry": 675.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 712.0,
+            "cy": 825.0,
+            "rx": 545.0,
+            "ry": 625.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "014_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1246831,
+        "visible_pixels": 1246831,
+        "missing_pixels": 0,
+        "search_pixels": 1070085,
+        "conflict_pixels": 0,
+        "dark_pixels": 892638,
+        "dark_percent": 71.592541,
+        "cohesive_area_ratio_percent": 71.592541,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 712.0,
+          "cy": 825.0,
+          "rx": 588.0,
+          "ry": 675.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 712.0,
+            "cy": 825.0,
+            "rx": 545.0,
+            "ry": 625.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "The only closed dark interface line around the resin button was traced by fitting an ellipse to four observable arcs: upper arc (x≈430-1210, y≈150-215), right arc (x≈1280-1300, y≈700-950), bottom arc (x≈600-1100, y≈1420-1500) and left arc (x≈120-160, y≈600-900). The whole fitted boundary lies inside the image; no cropping loss (M = 0)."
+      },
+      "result": {
+        "analysis_image": "014_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1246831,
+        "visible_pixels": 1246831,
+        "missing_pixels": 0,
+        "search_pixels": 1070085,
+        "conflict_pixels": 0,
+        "dark_pixels": 892638,
+        "dark_percent": 71.592541,
+        "cohesive_area_ratio_percent": 71.592541,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

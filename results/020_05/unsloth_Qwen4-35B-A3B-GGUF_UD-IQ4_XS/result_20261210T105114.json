@@ -1,0 +1,718 @@
+{
+  "image": "020_05.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "started_at": "2026-12-10T10:51:14",
+  "elapsed_s": 194.01140708399907,
+  "requests": 5,
+  "input_tokens": 67042,
+  "output_tokens": 9819,
+  "result": {
+    "sample": "020",
+    "cylinder": "05",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "020_05.png",
+    "analysis_image": "020_05/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1174216,
+    "visible_pixels": 1174216,
+    "dark_pixels": 93394,
+    "dark_percent": 7.953733,
+    "cohesive_area_ratio_percent": 7.953733,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "Reference patches: dark fine-speckled textured patch at button centre-left (~x 450-750, y 550-950; grey mostly ~100-130) read as residual-resin candidate; smooth bright patch in the right crescent (~x 1180-1360, y 550-950; grey mostly ~150-180) read as exposed-zirconia candidate. Search area S therefore covers the dark textured residual-resin region (central mass plus its dark textured band along the inner left margin and the dark textured band along the bottom margin and lower-right extension), while the smooth bright crescent on the right, which matches the zirconia reference patch in brightness and flat morphology, is excluded. Within S the uncorrected 8-bit grey threshold T=114 was applied to count cohesive-failure pixels (red); the remaining light-blue pixels of S above threshold are not counted.",
+    "review_locations": [
+      "Boundary between the dark textured resin region and the smooth bright crescent, approx x 1050-1150, y 400-1100",
+      "Smooth bright patch at lower right of the button, approx x 1200-1350, y 1150-1300 (checked as zirconia candidate, excluded from S)",
+      "Dark textured band along the inner left margin, approx x 240-330, y 550-1150 (included in S)",
+      "Jagged upper-right contour of the button, approx x 1150-1440, y 300-700 (B boundary trace there is approximate)"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"020\",\"cylinder\":\"05\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"020_05.png\",\"analysis_image\":\"020_05/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\",\"circle_pixels\":1174216,\"visible_pixels\":1174216,\"dark_pixels\":93394,\"dark_percent\":7.953733,\"cohesive_area_ratio_percent\":7.953733,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":null,\"expanded_percent\":null},\"roi_rationale\":\"Reference patches: dark fine-speckled textured patch at button centre-left (~x 450-750, y 550-950; grey mostly ~100-130) read as residual-resin candidate; smooth bright patch in the right crescent (~x 1180-1360, y 550-950; grey mostly ~150-180) read as exposed-zirconia candidate. Search area S therefore covers the dark textured residual-resin region (central mass plus its dark textured band along the inner left margin and the dark textured band along the bottom margin and lower-right extension), while the smooth bright crescent on the right, which matches the zirconia reference patch in brightness and flat morphology, is excluded. Within S the uncorrected 8-bit grey threshold T=114 was applied to count cohesive-failure pixels (red); the remaining light-blue pixels of S above threshold are not counted.\",\"review_locations\":[\"Boundary between the dark textured resin region and the smooth bright crescent, approx x 1050-1150, y 400-1100\",\"Smooth bright patch at lower right of the button, approx x 1200-1350, y 1150-1300 (checked as zirconia candidate, excluded from S)\",\"Dark textured band along the inner left margin, approx x 240-330, y 550-1150 (included in S)\",\"Jagged upper-right contour of the button, approx x 1150-1440, y 300-700 (B boundary trace there is approximate)\"]}",
+  "analysis_dir": "results/020_05/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 825.0,
+          "cy": 820.0,
+          "rx": 608.0,
+          "ry": 584.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 700.0,
+            "cy": 825.0,
+            "rx": 452.0,
+            "ry": 545.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Boundary fully visible within the PNG (only the top info-bar strip was cropped). Ellipse fitted to observed arcs: top ~(700-1000, 235-265), right ~(1430, 700-900), bottom ~(750-1050, 1390-1415), left ~(215, 750-900)."
+      },
+      "result": {
+        "analysis_image": "020_05/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1115389,
+        "visible_pixels": 1115389,
+        "missing_pixels": 0,
+        "search_pixels": 773847,
+        "conflict_pixels": 0,
+        "dark_pixels": 86686,
+        "dark_percent": 7.771818,
+        "cohesive_area_ratio_percent": 7.771818,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "polygon",
+          "points": [
+            [
+              760.0,
+              235.0
+            ],
+            [
+              880.0,
+              230.0
+            ],
+            [
+              1000.0,
+              260.0
+            ],
+            [
+              1080.0,
+              270.0
+            ],
+            [
+              1160.0,
+              300.0
+            ],
+            [
+              1230.0,
+              360.0
+            ],
+            [
+              1300.0,
+              430.0
+            ],
+            [
+              1360.0,
+              520.0
+            ],
+            [
+              1400.0,
+              600.0
+            ],
+            [
+              1430.0,
+              700.0
+            ],
+            [
+              1440.0,
+              800.0
+            ],
+            [
+              1435.0,
+              900.0
+            ],
+            [
+              1420.0,
+              1000.0
+            ],
+            [
+              1400.0,
+              1080.0
+            ],
+            [
+              1370.0,
+              1150.0
+            ],
+            [
+              1330.0,
+              1220.0
+            ],
+            [
+              1270.0,
+              1280.0
+            ],
+            [
+              1200.0,
+              1330.0
+            ],
+            [
+              1120.0,
+              1370.0
+            ],
+            [
+              1040.0,
+              1395.0
+            ],
+            [
+              950.0,
+              1405.0
+            ],
+            [
+              850.0,
+              1410.0
+            ],
+            [
+              750.0,
+              1400.0
+            ],
+            [
+              650.0,
+              1380.0
+            ],
+            [
+              560.0,
+              1350.0
+            ],
+            [
+              480.0,
+              1310.0
+            ],
+            [
+              400.0,
+              1250.0
+            ],
+            [
+              330.0,
+              1180.0
+            ],
+            [
+              280.0,
+              1100.0
+            ],
+            [
+              240.0,
+              1000.0
+            ],
+            [
+              215.0,
+              900.0
+            ],
+            [
+              210.0,
+              800.0
+            ],
+            [
+              220.0,
+              700.0
+            ],
+            [
+              240.0,
+              600.0
+            ],
+            [
+              270.0,
+              520.0
+            ],
+            [
+              310.0,
+              450.0
+            ],
+            [
+              360.0,
+              390.0
+            ],
+            [
+              420.0,
+              340.0
+            ],
+            [
+              490.0,
+              300.0
+            ],
+            [
+              570.0,
+              270.0
+            ],
+            [
+              660.0,
+              245.0
+            ]
+          ]
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                300.0,
+                500.0
+              ],
+              [
+                420.0,
+                360.0
+              ],
+              [
+                560.0,
+                300.0
+              ],
+              [
+                720.0,
+                280.0
+              ],
+              [
+                880.0,
+                300.0
+              ],
+              [
+                1000.0,
+                360.0
+              ],
+              [
+                1080.0,
+                480.0
+              ],
+              [
+                1120.0,
+                620.0
+              ],
+              [
+                1130.0,
+                780.0
+              ],
+              [
+                1120.0,
+                920.0
+              ],
+              [
+                1150.0,
+                1050.0
+              ],
+              [
+                1220.0,
+                1150.0
+              ],
+              [
+                1250.0,
+                1250.0
+              ],
+              [
+                1180.0,
+                1320.0
+              ],
+              [
+                1050.0,
+                1370.0
+              ],
+              [
+                900.0,
+                1380.0
+              ],
+              [
+                750.0,
+                1360.0
+              ],
+              [
+                600.0,
+                1320.0
+              ],
+              [
+                470.0,
+                1260.0
+              ],
+              [
+                370.0,
+                1180.0
+              ],
+              [
+                300.0,
+                1080.0
+              ],
+              [
+                260.0,
+                950.0
+              ],
+              [
+                245.0,
+                820.0
+              ],
+              [
+                255.0,
+                680.0
+              ],
+              [
+                270.0,
+                580.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Boundary traced polygon following the visible outer edge of the resin button (fully visible in PNG; only the top info-bar strip was cropped, which does not touch the button). Bright smooth crescent on the right treated as exposed-zirconia candidate and excluded from S; S polygon covers the dark textured residual-resin candidate region including its lower-right extension."
+      },
+      "result": {
+        "analysis_image": "020_05/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1174216,
+        "visible_pixels": 1174216,
+        "missing_pixels": 0,
+        "search_pixels": 841261,
+        "conflict_pixels": 0,
+        "dark_pixels": 89071,
+        "dark_percent": 7.585572,
+        "cohesive_area_ratio_percent": 7.585572,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 3,
+      "args": {
+        "bonded_boundary": {
+          "kind": "polygon",
+          "points": [
+            [
+              760.0,
+              235.0
+            ],
+            [
+              880.0,
+              230.0
+            ],
+            [
+              1000.0,
+              260.0
+            ],
+            [
+              1080.0,
+              270.0
+            ],
+            [
+              1160.0,
+              300.0
+            ],
+            [
+              1230.0,
+              360.0
+            ],
+            [
+              1300.0,
+              430.0
+            ],
+            [
+              1360.0,
+              520.0
+            ],
+            [
+              1400.0,
+              600.0
+            ],
+            [
+              1430.0,
+              700.0
+            ],
+            [
+              1440.0,
+              800.0
+            ],
+            [
+              1435.0,
+              900.0
+            ],
+            [
+              1420.0,
+              1000.0
+            ],
+            [
+              1400.0,
+              1080.0
+            ],
+            [
+              1370.0,
+              1150.0
+            ],
+            [
+              1330.0,
+              1220.0
+            ],
+            [
+              1270.0,
+              1280.0
+            ],
+            [
+              1200.0,
+              1330.0
+            ],
+            [
+              1120.0,
+              1370.0
+            ],
+            [
+              1040.0,
+              1395.0
+            ],
+            [
+              950.0,
+              1405.0
+            ],
+            [
+              850.0,
+              1410.0
+            ],
+            [
+              750.0,
+              1400.0
+            ],
+            [
+              650.0,
+              1380.0
+            ],
+            [
+              560.0,
+              1350.0
+            ],
+            [
+              480.0,
+              1310.0
+            ],
+            [
+              400.0,
+              1250.0
+            ],
+            [
+              330.0,
+              1180.0
+            ],
+            [
+              280.0,
+              1100.0
+            ],
+            [
+              240.0,
+              1000.0
+            ],
+            [
+              215.0,
+              900.0
+            ],
+            [
+              210.0,
+              800.0
+            ],
+            [
+              220.0,
+              700.0
+            ],
+            [
+              240.0,
+              600.0
+            ],
+            [
+              270.0,
+              520.0
+            ],
+            [
+              310.0,
+              450.0
+            ],
+            [
+              360.0,
+              390.0
+            ],
+            [
+              420.0,
+              340.0
+            ],
+            [
+              490.0,
+              300.0
+            ],
+            [
+              570.0,
+              270.0
+            ],
+            [
+              660.0,
+              245.0
+            ]
+          ]
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                340.0,
+                440.0
+              ],
+              [
+                420.0,
+                360.0
+              ],
+              [
+                560.0,
+                300.0
+              ],
+              [
+                720.0,
+                280.0
+              ],
+              [
+                880.0,
+                300.0
+              ],
+              [
+                1000.0,
+                360.0
+              ],
+              [
+                1080.0,
+                480.0
+              ],
+              [
+                1120.0,
+                620.0
+              ],
+              [
+                1130.0,
+                780.0
+              ],
+              [
+                1120.0,
+                920.0
+              ],
+              [
+                1150.0,
+                1050.0
+              ],
+              [
+                1220.0,
+                1150.0
+              ],
+              [
+                1250.0,
+                1250.0
+              ],
+              [
+                1180.0,
+                1330.0
+              ],
+              [
+                1050.0,
+                1380.0
+              ],
+              [
+                900.0,
+                1390.0
+              ],
+              [
+                750.0,
+                1375.0
+              ],
+              [
+                600.0,
+                1340.0
+              ],
+              [
+                480.0,
+                1290.0
+              ],
+              [
+                380.0,
+                1210.0
+              ],
+              [
+                310.0,
+                1120.0
+              ],
+              [
+                265.0,
+                1000.0
+              ],
+              [
+                240.0,
+                880.0
+              ],
+              [
+                235.0,
+                760.0
+              ],
+              [
+                250.0,
+                640.0
+              ],
+              [
+                280.0,
+                540.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Boundary traced polygon following the visible outer edge of the resin button (fully visible in PNG; only the top info-bar strip was cropped, which does not touch the button). S expanded to include the dark textured resin-candidate band along the inner left margin and the dark textured band along the bottom margin; the bright smooth crescent on the right (exposed-zirconia candidate) remains excluded."
+      },
+      "result": {
+        "analysis_image": "020_05/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1174216,
+        "visible_pixels": 1174216,
+        "missing_pixels": 0,
+        "search_pixels": 861051,
+        "conflict_pixels": 0,
+        "dark_pixels": 93394,
+        "dark_percent": 7.953733,
+        "cohesive_area_ratio_percent": 7.953733,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

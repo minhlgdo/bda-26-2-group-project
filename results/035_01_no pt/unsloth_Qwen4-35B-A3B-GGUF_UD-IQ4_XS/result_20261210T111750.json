@@ -1,0 +1,337 @@
+{
+  "image": "035_01_no pt.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "started_at": "2026-12-10T11:17:50",
+  "elapsed_s": 150.38802504200066,
+  "requests": 3,
+  "input_tokens": 36879,
+  "output_tokens": 8580,
+  "result": {
+    "sample": "035",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "035_01_no pt.png",
+    "analysis_image": "035_01_no pt/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 465613,
+    "visible_pixels": 465613,
+    "dark_pixels": 188812,
+    "dark_percent": 40.551273,
+    "cohesive_area_ratio_percent": 40.551273,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": 40.551273,
+      "expanded_percent": 41.067152
+    },
+    "roi_rationale": "Image is uncoated ('no pt'), so it was read on the original BSE contrast. Total bonded area B is the resin-button footprint: a circle (centre 750,868; r=385) fitted to the fully visible outer edge of the button (top arc y~478, bottom y~1255, left x~370, right x~1132); the large outer circle in the upper-left of the image was excluded. Reference patches: the bright central disc (e.g. around 700,800; bright fine-grained contrast, exposed-zirconia candidate, grey well above 114) and the surrounding dark annulus (e.g. around 750,560 and 1100,900; darker uniform residual-resin candidate). The search area S is therefore the dark annular ring between the bonding boundary and the bright disc (inner ellipse ~cx=742, cy=890, rx=287, ry=270), split into four quadrant polygons; S was limited to the ring so that fine dark speckle noise on the exposed zirconia disc was not counted. Within S, pixels with original grey value <= 114 were counted as cohesive failure (N(C)=188812). The whole bonded surface is visible (no crop loss, no info bar), so the whole-surface formula 100*N(C)/N(B) was used.",
+    "review_locations": [
+      "Dark oval blob inside the bright central disc at approx. (556, 1036) - marked as conflict region; included only in the expanded ratio (41.07%), excluded in the representative/conservative reading",
+      "Dark wedge/notch at the upper-right edge of the bright disc near (900, 650) where the ring boundary transitions into the disc",
+      "Thin dark curved line near (870, 990) inside the bright disc - too faint/small to classify; left out of S",
+      "Inner edge of the dark ring where the mid-grey gradient band (grey ~114-140) borders the bright disc (e.g. left side around x~470, y~850) - threshold-sensitive"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"035\", \"cylinder\": \"01\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"035_01_no pt.png\", \"analysis_image\": \"035_01_no pt/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 465613, \"visible_pixels\": 465613, \"dark_pixels\": 188812, \"dark_percent\": 40.551273, \"cohesive_area_ratio_percent\": 40.551273, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": 40.551273, \"expanded_percent\": 41.067152}, \"roi_rationale\": \"Image is uncoated ('no pt'), so it was read on the original BSE contrast. Total bonded area B is the resin-button footprint: a circle (centre 750,868; r=385) fitted to the fully visible outer edge of the button (top arc y~478, bottom y~1255, left x~370, right x~1132); the large outer circle in the upper-left of the image was excluded. Reference patches: the bright central disc (e.g. around 700,800; bright fine-grained contrast, exposed-zirconia candidate, grey well above 114) and the surrounding dark annulus (e.g. around 750,560 and 1100,900; darker uniform residual-resin candidate). The search area S is therefore the dark annular ring between the bonding boundary and the bright disc (inner ellipse ~cx=742, cy=890, rx=287, ry=270), split into four quadrant polygons; S was limited to the ring so that fine dark speckle noise on the exposed zirconia disc was not counted. Within S, pixels with original grey value <= 114 were counted as cohesive failure (N(C)=188812). The whole bonded surface is visible (no crop loss, no info bar), so the whole-surface formula 100*N(C)/N(B) was used.\", \"review_locations\": [\"Dark oval blob inside the bright central disc at approx. (556, 1036) - marked as conflict region; included only in the expanded ratio (41.07%), excluded in the representative/conservative reading\", \"Dark wedge/notch at the upper-right edge of the bright disc near (900, 650) where the ring boundary transitions into the disc\", \"Thin dark curved line near (870, 990) inside the bright disc - too faint/small to classify; left out of S\", \"Inner edge of the dark ring where the mid-grey gradient band (grey ~114-140) borders the bright disc (e.g. left side around x~470, y~850) - threshold-sensitive\"]}",
+  "analysis_dir": "results/035_01_no pt/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 750.0,
+          "cy": 868.0,
+          "r": 385.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                1135.0,
+                868.0
+              ],
+              [
+                1122.0,
+                968.0
+              ],
+              [
+                1083.0,
+                1061.0
+              ],
+              [
+                1022.0,
+                1140.0
+              ],
+              [
+                943.0,
+                1201.0
+              ],
+              [
+                850.0,
+                1240.0
+              ],
+              [
+                750.0,
+                1253.0
+              ],
+              [
+                742.0,
+                1160.0
+              ],
+              [
+                816.0,
+                1151.0
+              ],
+              [
+                886.0,
+                1124.0
+              ],
+              [
+                945.0,
+                1081.0
+              ],
+              [
+                991.0,
+                1025.0
+              ],
+              [
+                1019.0,
+                960.0
+              ],
+              [
+                1029.0,
+                890.0
+              ]
+            ]
+          },
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                750.0,
+                1253.0
+              ],
+              [
+                650.0,
+                1240.0
+              ],
+              [
+                557.0,
+                1201.0
+              ],
+              [
+                478.0,
+                1140.0
+              ],
+              [
+                417.0,
+                1061.0
+              ],
+              [
+                378.0,
+                968.0
+              ],
+              [
+                365.0,
+                868.0
+              ],
+              [
+                455.0,
+                890.0
+              ],
+              [
+                465.0,
+                960.0
+              ],
+              [
+                493.0,
+                1025.0
+              ],
+              [
+                539.0,
+                1081.0
+              ],
+              [
+                598.0,
+                1124.0
+              ],
+              [
+                668.0,
+                1151.0
+              ],
+              [
+                742.0,
+                1160.0
+              ]
+            ]
+          },
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                365.0,
+                868.0
+              ],
+              [
+                378.0,
+                768.0
+              ],
+              [
+                417.0,
+                675.0
+              ],
+              [
+                478.0,
+                596.0
+              ],
+              [
+                557.0,
+                535.0
+              ],
+              [
+                650.0,
+                496.0
+              ],
+              [
+                750.0,
+                483.0
+              ],
+              [
+                742.0,
+                620.0
+              ],
+              [
+                668.0,
+                629.0
+              ],
+              [
+                598.0,
+                656.0
+              ],
+              [
+                539.0,
+                699.0
+              ],
+              [
+                493.0,
+                755.0
+              ],
+              [
+                465.0,
+                820.0
+              ],
+              [
+                455.0,
+                890.0
+              ]
+            ]
+          },
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                750.0,
+                483.0
+              ],
+              [
+                850.0,
+                496.0
+              ],
+              [
+                943.0,
+                535.0
+              ],
+              [
+                1022.0,
+                596.0
+              ],
+              [
+                1083.0,
+                675.0
+              ],
+              [
+                1122.0,
+                768.0
+              ],
+              [
+                1135.0,
+                868.0
+              ],
+              [
+                1029.0,
+                890.0
+              ],
+              [
+                1019.0,
+                820.0
+              ],
+              [
+                991.0,
+                755.0
+              ],
+              [
+                945.0,
+                699.0
+              ],
+              [
+                886.0,
+                656.0
+              ],
+              [
+                816.0,
+                629.0
+              ],
+              [
+                742.0,
+                620.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "circle",
+            "cx": 556.0,
+            "cy": 1036.0,
+            "r": 34.0
+          }
+        ],
+        "boundary_note": "Bonding boundary fully visible; circle fitted to the outer edge of the dark resin ring (top arc y~478 at x=750, bottom y~1255, left x~370, right x~1132). Search area S = dark annular ring between the boundary and the bright central exposed-zirconia disc (approx. inner ellipse cx=742, cy=890, rx=287, ry=270), split into 4 quadrant polygons."
+      },
+      "result": {
+        "analysis_image": "035_01_no pt/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 465613,
+        "visible_pixels": 465613,
+        "missing_pixels": 0,
+        "search_pixels": 220666,
+        "conflict_pixels": 3625,
+        "dark_pixels": 188812,
+        "dark_percent": 40.551273,
+        "cohesive_area_ratio_percent": 40.551273,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 40.551273,
+          "expanded_percent": 41.067152
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

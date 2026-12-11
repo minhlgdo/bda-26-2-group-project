@@ -1,0 +1,94 @@
+{
+  "image": "025_01.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "started_at": "2026-12-10T10:54:28",
+  "elapsed_s": 115.13823845799925,
+  "requests": 2,
+  "input_tokens": 18402,
+  "output_tokens": 5419,
+  "result": {
+    "sample": "025",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "025_01.png",
+    "analysis_image": "025_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1093557,
+    "visible_pixels": 1093557,
+    "dark_pixels": 109298,
+    "dark_percent": 9.994724,
+    "cohesive_area_ratio_percent": 9.994724,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "The inner bonding boundary of the resin button was fitted to the top arc (~y=210 at x~750), the right crack-bounded arc (~x=1330 at y~700-900) and the bottom arc (~y=1410 at x~750); the large outer circle (r~660 px) was excluded. Two reference behaviours were compared inside B: the upper two-thirds of the button is a mottled, speckled mid-grey region (mean grey ~120-140) punctuated by dark pixels and thin dark crack lines at/below grey 114 - interpreted as residual resin with cohesive-failure candidates; the lower third is a smooth, uniformly bright surface (grey clearly above 114) - interpreted as exposed zirconia and left out of S. The search area S is therefore an ellipse (cx 770, cy 580, rx 560, ry 380) covering the mottled residual-resin region, including the speckled band on the right (x 1000-1300, y 700-950) and the dark linear crack areas adjacent to bright lines, all of which were read with the same criterion (original grey <= 114). No region showed genuinely conflicting evidence, so no conflict regions were declared.",
+    "review_locations": [
+      "Diagonal transition between the mottled residual-resin region and the smooth bright lower region, roughly from (300, 950) to (1250, 900): confirm the smooth zone is exposed zirconia rather than debonded resin",
+      "Band-shaped region at bottom right (~x 960-1260, y 1150-1350) with different texture: verify whether it belongs to the bonded area and contains residual resin",
+      "Dark linear crack areas at upper left (~x 300-550, y 230-440) and along the right boundary (~x 1250-1330, y 600-900): counted as cohesive-failure candidates per the linear-dark-area criterion",
+      "Left portion of B boundary (x~180-280, y 500-1100) where the boundary line is faint and the fitted circle was inferred"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"025\", \"cylinder\": \"01\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"025_01.png\", \"analysis_image\": \"025_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 1093557, \"visible_pixels\": 1093557, \"dark_pixels\": 109298, \"dark_percent\": 9.994724, \"cohesive_area_ratio_percent\": 9.994724, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": null, \"expanded_percent\": null}, \"roi_rationale\": \"The inner bonding boundary of the resin button was fitted to the top arc (~y=210 at x~750), the right crack-bounded arc (~x=1330 at y~700-900) and the bottom arc (~y=1410 at x~750); the large outer circle (r~660 px) was excluded. Two reference behaviours were compared inside B: the upper two-thirds of the button is a mottled, speckled mid-grey region (mean grey ~120-140) punctuated by dark pixels and thin dark crack lines at/below grey 114 - interpreted as residual resin with cohesive-failure candidates; the lower third is a smooth, uniformly bright surface (grey clearly above 114) - interpreted as exposed zirconia and left out of S. The search area S is therefore an ellipse (cx 770, cy 580, rx 560, ry 380) covering the mottled residual-resin region, including the speckled band on the right (x 1000-1300, y 700-950) and the dark linear crack areas adjacent to bright lines, all of which were read with the same criterion (original grey <= 114). No region showed genuinely conflicting evidence, so no conflict regions were declared.\", \"review_locations\": [\"Diagonal transition between the mottled residual-resin region and the smooth bright lower region, roughly from (300, 950) to (1250, 900): confirm the smooth zone is exposed zirconia rather than debonded resin\", \"Band-shaped region at bottom right (~x 960-1260, y 1150-1350) with different texture: verify whether it belongs to the bonded area and contains residual resin\", \"Dark linear crack areas at upper left (~x 300-550, y 230-440) and along the right boundary (~x 1250-1330, y 600-900): counted as cohesive-failure candidates per the linear-dark-area criterion\", \"Left portion of B boundary (x~180-280, y 500-1100) where the boundary line is faint and the fitted circle was inferred\"]}",
+  "analysis_dir": "results/025_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 770.0,
+          "cy": 800.0,
+          "r": 590.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 770.0,
+            "cy": 580.0,
+            "rx": 560.0,
+            "ry": 380.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Inner bonding boundary fitted to the top arc (~y=210 at x~750), the right-side arc (~x=1330 at y~700) and the bottom arc (~y=1410 at x~750); left side inferred from symmetry with the outer large circle excluded."
+      },
+      "result": {
+        "analysis_image": "025_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1093557,
+        "visible_pixels": 1093557,
+        "missing_pixels": 0,
+        "search_pixels": 627215,
+        "conflict_pixels": 0,
+        "dark_pixels": 109298,
+        "dark_percent": 9.994724,
+        "cohesive_area_ratio_percent": 9.994724,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

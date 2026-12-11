@@ -1,0 +1,92 @@
+{
+  "image": "028_01.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "started_at": "2026-12-10T11:06:23",
+  "elapsed_s": 113.09474391599906,
+  "requests": 3,
+  "input_tokens": 27646,
+  "output_tokens": 5119,
+  "result": {
+    "sample": "028",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "028_01.png",
+    "analysis_image": "028_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1093557,
+    "visible_pixels": 1093557,
+    "dark_pixels": 71042,
+    "dark_percent": 6.496415,
+    "cohesive_area_ratio_percent": 6.496415,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "Two reference patches were used. (1) Exposed-zirconia candidate: the bright, arcuately striated sandblast-marked patch centred near (700, 600) with grey values roughly 190-215 (>114); its brightness and groove morphology mark it as bright, zirconia-like surface that cannot contribute to the numerator. (2) Residual-resin candidate: the darker speckled patch near (1150, 730) with grey values roughly 140-165, containing sub-threshold dark specks and linear dark markings. Because both bright zirconia-like and darker resin-like terrain occur across the whole flat bonded surface (the dark speckle fields on the right side, upper-left band and lower half are interleaved with bright areas), the search area S was set to the entire inner bonded region (circle fitted to the four visible crack-line arcs: upper near (900,315), right near (1370,700), lower near (850,1510), left near (260,950)), and the fixed threshold T = 114 was applied to all pixels of S; only pixels with grey value <= 114 were counted as cohesive failure C. The raised sidewall/rim outside the crack line was excluded from B.",
+    "review_locations": [
+      "Upper arc of B, approx. (560-1150, 290-470): the dark crack/shadow band between the rim and the bonded surface is counted as cohesive failure by the threshold; confirm whether these gap pixels should be excluded.",
+      "Right arc of B, approx. (1330-1420, 600-850): dark crack line adjacent to a bright chunk at the boundary is counted in C.",
+      "Lower-left arc of B, approx. (250-380, 1100-1300): dark boundary crack segment counted in C; verify placement of the fitted boundary there.",
+      "Bright striated patch near (700, 600): confirmed >114 and excluded (exposed-zirconia candidate)."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"028\", \"cylinder\": \"01\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"028_01.png\", \"analysis_image\": \"028_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 1093557, \"visible_pixels\": 1093557, \"dark_pixels\": 71042, \"dark_percent\": 6.496415, \"cohesive_area_ratio_percent\": 6.496415, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": null, \"expanded_percent\": null}, \"roi_rationale\": \"Two reference patches were used. (1) Exposed-zirconia candidate: the bright, arcuately striated sandblast-marked patch centred near (700, 600) with grey values roughly 190-215 (>114); its brightness and groove morphology mark it as bright, zirconia-like surface that cannot contribute to the numerator. (2) Residual-resin candidate: the darker speckled patch near (1150, 730) with grey values roughly 140-165, containing sub-threshold dark specks and linear dark markings. Because both bright zirconia-like and darker resin-like terrain occur across the whole flat bonded surface (the dark speckle fields on the right side, upper-left band and lower half are interleaved with bright areas), the search area S was set to the entire inner bonded region (circle fitted to the four visible crack-line arcs: upper near (900,315), right near (1370,700), lower near (850,1510), left near (260,950)), and the fixed threshold T = 114 was applied to all pixels of S; only pixels with grey value <= 114 were counted as cohesive failure C. The raised sidewall/rim outside the crack line was excluded from B.\", \"review_locations\": [\"Upper arc of B, approx. (560-1150, 290-470): the dark crack/shadow band between the rim and the bonded surface is counted as cohesive failure by the threshold; confirm whether these gap pixels should be excluded.\", \"Right arc of B, approx. (1330-1420, 600-850): dark crack line adjacent to a bright chunk at the boundary is counted in C.\", \"Lower-left arc of B, approx. (250-380, 1100-1300): dark boundary crack segment counted in C; verify placement of the fitted boundary there.\", \"Bright striated patch near (700, 600): confirmed >114 and excluded (exposed-zirconia candidate).\"]}",
+  "analysis_dir": "results/028_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 830.0,
+          "cy": 880.0,
+          "r": 590.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 830.0,
+            "cy": 880.0,
+            "r": 590.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "The inner bonding boundary is visible all the way around as a dark crack line separating the flat bonded fracture surface from the raised rim/sidewall of the resin button (upper arc near (900,315), right arc near (1370,700), lower arc near (850,1510), left arc near (260,950)). A circle was fitted to these four observable arcs; no part of the boundary is cropped by the image."
+      },
+      "result": {
+        "analysis_image": "028_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1093557,
+        "visible_pixels": 1093557,
+        "missing_pixels": 0,
+        "search_pixels": 1093557,
+        "conflict_pixels": 0,
+        "dark_pixels": 71042,
+        "dark_percent": 6.496415,
+        "cohesive_area_ratio_percent": 6.496415,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

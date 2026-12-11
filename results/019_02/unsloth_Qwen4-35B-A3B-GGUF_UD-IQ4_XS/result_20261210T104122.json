@@ -1,0 +1,105 @@
+{
+  "image": "019_02.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "started_at": "2026-12-10T10:41:22",
+  "elapsed_s": 107.7514531249999,
+  "requests": 3,
+  "input_tokens": 29030,
+  "output_tokens": 5122,
+  "result": {
+    "sample": "019",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "019_02.png",
+    "analysis_image": "019_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1017821,
+    "visible_pixels": 1017821,
+    "dark_pixels": 76252,
+    "dark_percent": 7.491691,
+    "cohesive_area_ratio_percent": 7.491691,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": 7.052714,
+      "expanded_percent": 7.824559
+    },
+    "roi_rationale": "The whole bonded surface is visible inside the square crop, so no missing area M. The total bonded area B (denominator) is the inner bonding boundary of the resin button, fitted as one ellipse (centre ~760,880; semi-axes 540 x 600 px) to the observable inner interface between the textured bonded surface and the bright peripheral margin ring; the large image-wide outer circle was excluded. Reference-patch logic from the BSE/EDS criterion: the dark, speckled, rough-textured upper half of the button (grey values fluctuating around and below ~114, e.g. patches near (600,500) and (900,450)) is treated as the residual-resin candidate, while the bright, smooth, scratched lower half (grey values mostly ~170-210, e.g. patches near (700,1100) and (1000,1200)) is treated as exposed zirconia. The search area S is therefore the dark mottled zone only (ellipse centre ~760,560, semi-axes 520 x 290 px), inside which pixels with uncorrected 8-bit grey value <= 114 were counted as cohesive failure (red mask C). The bright lower half and the bright circular pit at ~(695,335) were excluded from S. A transitional band at the lower edge of the dark zone (y ~760-880, x ~280-1240, orange) has ambiguous resin/zirconia character and is reported as a conflicting region: conservative ratio excludes it, expanded ratio adds only its pixels meeting T=114.",
+    "review_locations": [
+      "Transitional band between the dark mottled upper zone and the bright smooth lower zone, approx. y 760-880 px, x 280-1240 px (conflicting region; conservative 7.05% vs expanded 7.82%)",
+      "Dark speckles extending slightly below the search area around (300-520, 850-960) px - verify whether these belong to the residual-resin zone",
+      "Bright circular pit at approx. (695,335) px, r ~40 px - excluded from S as a bright (zirconia-candidate) feature; confirm it is not a resin-covered void",
+      "Right-side notch at approx. (1290,780) px where the inner bonding boundary is blurred but the specimen surface inside it is visible"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"019\", \"cylinder\": \"02\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"019_02.png\", \"analysis_image\": \"019_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 1017821, \"visible_pixels\": 1017821, \"dark_pixels\": 76252, \"dark_percent\": 7.491691, \"cohesive_area_ratio_percent\": 7.491691, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": 7.052714, \"expanded_percent\": 7.824559}, \"roi_rationale\": \"The whole bonded surface is visible inside the square crop, so no missing area M. The total bonded area B (denominator) is the inner bonding boundary of the resin button, fitted as one ellipse (centre ~760,880; semi-axes 540 x 600 px) to the observable inner interface between the textured bonded surface and the bright peripheral margin ring; the large image-wide outer circle was excluded. Reference-patch logic from the BSE/EDS criterion: the dark, speckled, rough-textured upper half of the button (grey values fluctuating around and below ~114, e.g. patches near (600,500) and (900,450)) is treated as the residual-resin candidate, while the bright, smooth, scratched lower half (grey values mostly ~170-210, e.g. patches near (700,1100) and (1000,1200)) is treated as exposed zirconia. The search area S is therefore the dark mottled zone only (ellipse centre ~760,560, semi-axes 520 x 290 px), inside which pixels with uncorrected 8-bit grey value <= 114 were counted as cohesive failure (red mask C). The bright lower half and the bright circular pit at ~(695,335) were excluded from S. A transitional band at the lower edge of the dark zone (y ~760-880, x ~280-1240, orange) has ambiguous resin/zirconia character and is reported as a conflicting region: conservative ratio excludes it, expanded ratio adds only its pixels meeting T=114.\", \"review_locations\": [\"Transitional band between the dark mottled upper zone and the bright smooth lower zone, approx. y 760-880 px, x 280-1240 px (conflicting region; conservative 7.05% vs expanded 7.82%)\", \"Dark speckles extending slightly below the search area around (300-520, 850-960) px - verify whether these belong to the residual-resin zone\", \"Bright circular pit at approx. (695,335) px, r ~40 px - excluded from S as a bright (zirconia-candidate) feature; confirm it is not a resin-covered void\", \"Right-side notch at approx. (1290,780) px where the inner bonding boundary is blurred but the specimen surface inside it is visible\"]}",
+  "analysis_dir": "results/019_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 760.0,
+          "cy": 880.0,
+          "rx": 540.0,
+          "ry": 600.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 760.0,
+            "cy": 560.0,
+            "rx": 520.0,
+            "ry": 290.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "ellipse",
+            "cx": 760.0,
+            "cy": 810.0,
+            "rx": 480.0,
+            "ry": 70.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "boundary_note": "Full inner bonding boundary visible (all quadrants); ellipse fitted to the inner interface between the textured bonded surface and the bright outer margin ring; the large outer circle (image-wide circular outline) was excluded."
+      },
+      "result": {
+        "analysis_image": "019_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1017821,
+        "visible_pixels": 1017821,
+        "missing_pixels": 0,
+        "search_pixels": 411525,
+        "conflict_pixels": 105473,
+        "dark_pixels": 76252,
+        "dark_percent": 7.491691,
+        "cohesive_area_ratio_percent": 7.491691,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 7.052714,
+          "expanded_percent": 7.824559
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}
