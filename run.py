@@ -8,6 +8,16 @@ server only needs one model loaded at a time. Pick models with --model:
     python run.py --model 0 --only "00*" --limit 3 # quick check (index 0 in the config)
     python run.py --skip-done                      # resume: skip images that have a result
 
+Zero-shot vs few-shot: each variant writes to its own folder, results/<variant>/.
+
+    python run.py                                       # zero-shot -> results/zero-shot/
+    python run.py --examples examples/examples.json     # few-shot  -> results/few-shot/
+    python run.py --examples examples/examples_1.json --variant few-shot-1   # ablation
+
+Every variant, zero-shot included, leaves out the images named in
+examples/examples.json (made by image_processing/process_examples.py), so all
+variants are tested on the same images. --exclude none turns this off.
+
 Cloud keys stay out of the JSON: write "api_key": "$OPENROUTER_API_KEY" and the
 value is read from the environment. "api_key": null falls back to OPENAI_API_KEY.
 """
@@ -27,6 +37,7 @@ from llm_runner import (
     ModelConfig,
     RunResult,
     build_agent,
+    load_examples,
     load_prompt,
     run_dir,
     run_on_image,
@@ -34,16 +45,19 @@ from llm_runner import (
     save_result,
 )
 
+DEFAULT_MANIFEST = Path("examples/examples.json")
 UNRESOLVED_VAR = re.compile(r"\$\{?[A-Za-z_][A-Za-z0-9_]*\}?")
 
 SUMMARY_FIELDS = [
     "image",
+    "variant",
     "status",
     "elapsed_s",
     "requests",
     "input_tokens",
     "output_tokens",
     "cohesive_area_ratio_percent",
+    "label",
     "dark_percent",
     "calculation_method",
     "error",
@@ -87,9 +101,23 @@ def select_models(models: list[ModelConfig], wanted: list[str] | None) -> list[M
     return chosen
 
 
-def list_images(folder: str | Path, pattern: str | None, limit: int | None) -> list[Path]:
-    """Top-level *.png files, sorted; subfolders such as png/sem/ are not included."""
-    images = sorted(p for p in Path(folder).glob("*.png") if p.is_file())
+def excluded_names(arg: str | None) -> set[str]:
+    """Image stems to leave out: those in the example manifest (default examples/examples.json)."""
+    if arg == "none":
+        return set()
+    path = Path(arg) if arg else DEFAULT_MANIFEST
+    if not path.exists():
+        if arg:
+            sys.exit(f"--exclude {arg}: file not found")
+        return set()
+    return {e["name"] for e in json.loads(path.read_text(encoding="utf-8"))}
+
+
+def list_images(
+    folder: str | Path, pattern: str | None, limit: int | None, exclude: set[str] = frozenset()
+) -> list[Path]:
+    """Top-level *.png files, sorted, minus excluded stems; subfolders are not included."""
+    images = sorted(p for p in Path(folder).glob("*.png") if p.is_file() and p.stem not in exclude)
     if pattern:
         images = [p for p in images if fnmatch(p.name, pattern)]
     return images[:limit] if limit else images
@@ -101,16 +129,20 @@ def already_done(image: Path, model_id: str, out_dir: str | Path) -> Path | None
     return done[-1] if done else None
 
 
-def summary_row(image: Path, status: str, run: RunResult | None, path: Path | None, error: str | None) -> dict:
+def summary_row(
+    image: Path, variant: str, status: str, run: RunResult | None, path: Path | None, error: str | None
+) -> dict:
     r = run.result if run else None
     return {
         "image": image.name,
+        "variant": variant,
         "status": status,
         "elapsed_s": f"{run.elapsed_s:.2f}" if run else "",
         "requests": run.requests if run else "",
         "input_tokens": run.input_tokens if run else "",
         "output_tokens": run.output_tokens if run else "",
         "cohesive_area_ratio_percent": r.cohesive_area_ratio_percent if r else "",
+        "label": r.label if r else "",
         "dark_percent": r.dark_percent if r else "",
         "calculation_method": r.calculation_method if r else "",
         "error": (error or "").replace("\n", " ")[:500],
@@ -118,33 +150,43 @@ def summary_row(image: Path, status: str, run: RunResult | None, path: Path | No
     }
 
 
-def run_model(config: ModelConfig, images: list[Path], prompt: str, args) -> None:
-    print(f"\n=== {config.model_id}  ({config.base_url or 'OpenAI'})  {len(images)} image(s) ===")
+def run_model(config: ModelConfig, images: list[Path], prompt: str, args, examples, reference_prompt) -> None:
+    out = args.out_dir
+    print(f"\n=== {config.model_id}  ({config.base_url or 'OpenAI'})  {args.variant}  {len(images)} image(s) ===")
     agent = build_agent(config)
     rows = []
     batch_start = time.perf_counter()
 
     for n, image in enumerate(images, 1):
         tag = f"[{n}/{len(images)}] {image.name}"
-        if args.skip_done and (prev := already_done(image, config.model_id, args.out)):
+        if args.skip_done and (prev := already_done(image, config.model_id, out)):
             print(f"{tag}  skipped (have {prev.name})")
-            rows.append(summary_row(image, "skipped", None, prev, None))
+            rows.append(summary_row(image, args.variant, "skipped", None, prev, None))
             continue
         try:
-            run = run_on_image(agent, prompt, image, out_dir=args.out, overlay_feedback=config.overlay_feedback)
-            path = save_result(run, args.out)
+            run = run_on_image(
+                agent,
+                prompt,
+                image,
+                out_dir=out,
+                overlay_feedback=config.overlay_feedback,
+                examples=examples,
+                reference_prompt=reference_prompt,
+                variant=args.variant,
+            )
+            path = save_result(run, out)
         except Exception as e:  # connection/HTTP errors: log and keep going
             print(f"{tag}  error: {type(e).__name__}: {e}")
-            rows.append(summary_row(image, "error", None, None, f"{type(e).__name__}: {e}"))
+            rows.append(summary_row(image, args.variant, "error", None, None, f"{type(e).__name__}: {e}"))
             continue
         status = "ok" if run.result is not None else "invalid"
         ratio = run.result.cohesive_area_ratio_percent if run.result else None
         ratio_text = f"ratio={ratio:.1f}%" if ratio is not None else "ratio=-"
         print(f"{tag}  {run.elapsed_s:.1f}s  {ratio_text}  {status}")
-        rows.append(summary_row(image, status, run, path, run.error))
+        rows.append(summary_row(image, args.variant, status, run, path, run.error))
 
     stamp = datetime.now().strftime("%Y%m%dT%H%M%S")
-    summary = Path(args.out) / f"summary__{safe_name(config.model_id)}__{stamp}.csv"
+    summary = out / f"summary__{safe_name(config.model_id)}__{stamp}.csv"
     summary.parent.mkdir(parents=True, exist_ok=True)
     with summary.open("w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=SUMMARY_FIELDS)
@@ -166,8 +208,15 @@ def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--configs", default="model_configs.json", help="JSON list of model configs")
     p.add_argument("--images", default="png", help="folder of input images")
-    p.add_argument("--prompt", default="prompt.md")
-    p.add_argument("--out", default="results", help="folder for result JSONs, analysis images and summaries")
+    p.add_argument("--prompt", default="prompts/prompt.md")
+    p.add_argument("--out", default="results", help="results root; each variant writes to <out>/<variant>/")
+    p.add_argument("--examples", help="few-shot manifest, e.g. examples/examples.json; omit for zero-shot")
+    p.add_argument("--reference-prompt", default="prompts/reference_prompt.md", help="sent before the examples (few-shot only)")
+    p.add_argument("--variant", help='results subfolder name; default "few-shot" with --examples, else "zero-shot"')
+    p.add_argument(
+        "--exclude",
+        help=f'manifest whose images are left out of the test set (default {DEFAULT_MANIFEST}); "none" to keep all',
+    )
     p.add_argument("--model", action="append", help="index or model_id substring; repeat for several")
     p.add_argument("--only", help='glob on the image file name, e.g. "007_*"')
     p.add_argument("--limit", type=int, help="run at most this many images per model")
@@ -175,13 +224,22 @@ def main():
     args = p.parse_args()
 
     models = select_models(load_models(args.configs), args.model)
-    images = list_images(args.images, args.only, args.limit)
+    examples = load_examples(args.examples) if args.examples else []
+    reference_prompt = load_prompt(args.reference_prompt) if examples else None
+    args.variant = args.variant or ("few-shot" if examples else "zero-shot")
+    args.out_dir = Path(args.out) / args.variant
+
+    exclude = excluded_names(args.exclude) | {ex.name for ex in examples}
+    left_out = sorted(p.name for p in Path(args.images).glob("*.png") if p.stem in exclude)
+    if left_out:
+        print(f"Left out (few-shot examples): {', '.join(left_out)}")
+    images = list_images(args.images, args.only, args.limit, exclude)
     if not images:
         sys.exit(f"No images found in {args.images}" + (f" matching {args.only!r}" if args.only else ""))
     prompt = load_prompt(args.prompt)
 
     for config in models:
-        run_model(config, images, prompt, args)
+        run_model(config, images, prompt, args, examples, reference_prompt)
 
 
 if __name__ == "__main__":

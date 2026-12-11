@@ -8,6 +8,7 @@ masks and get exact pixel counts.
 To test without a server, swap the model: `with agent.override(model=TestModel()): ...`
 """
 
+import json
 import re
 import time
 from datetime import datetime
@@ -44,11 +45,52 @@ class ModelConfig(BaseModel):
     overlay_feedback: bool = True  # send the rendered overlay back to the model as an image
 
 
+class FewShotExample(BaseModel):
+    """One entry of examples/examples.json (written by image_processing/process_examples.py)."""
+
+    name: str  # image stem, e.g. "007_01"
+    original: Path  # unmarked PNG, prepared like the test images
+    marked: Path  # researcher's QuPath marking, resized to the same scale
+    cohesive_area_ratio_percent: float
+    label: int
+
+
+def load_examples(path: str | Path) -> list[FewShotExample]:
+    """Read the manifest; file names are resolved against its folder and must exist."""
+    path = Path(path)
+    if not path.exists():
+        raise FileNotFoundError(f"{path} not found: run image_processing/process_examples.py")
+    examples = [FewShotExample.model_validate(e) for e in json.loads(path.read_text(encoding="utf-8"))]
+    for ex in examples:
+        ex.original, ex.marked = path.parent / ex.original, path.parent / ex.marked
+        for f in (ex.original, ex.marked):
+            if not f.exists():
+                raise FileNotFoundError(f"{f} not found: run image_processing/process_examples.py")
+    return examples
+
+
+def example_content(examples: list[FewShotExample], reference_prompt: str | None) -> list:
+    """The few-shot part of the message: the reference prompt, then each example."""
+    if not examples:
+        return []
+    content: list = [reference_prompt] if reference_prompt else []
+    for k, ex in enumerate(examples, 1):
+        content += [
+            f"Example {k}: {ex.name}.png",
+            BinaryContent.from_path(ex.original),
+            BinaryContent.from_path(ex.marked),
+            f"Cohesive-failure area ratio: {ex.cohesive_area_ratio_percent}%. Label: {ex.label}.",
+        ]
+    return content
+
+
 class RunResult(BaseModel):
     """One timed run of the prompt on one image."""
 
     image: str
     model: str
+    variant: str = "zero-shot"  # e.g. "zero-shot", "few-shot"
+    example_images: list[str] = []  # names of the few-shot examples sent, if any
     started_at: str  # local ISO timestamp when the request was sent
     elapsed_s: float  # wall-clock seconds for the model call(s), retries included
     requests: int  # > 1 means validation retries happened
@@ -105,12 +147,18 @@ def run_on_image(
     image_path: str | Path,
     out_dir: str | Path = "results",
     overlay_feedback: bool = True,
+    examples: list[FewShotExample] = [],
+    reference_prompt: str | None = None,
+    variant: str = "zero-shot",
     clock: Callable[[], float] = time.perf_counter,
     now: Callable[[], datetime] = datetime.now,
 ) -> RunResult:
-    """Send prompt + image to the model and time the call.
+    """Send prompt (+ few-shot examples) + image to the model and time the call.
 
-    Image loading happens before the clock starts. A reply that fails
+    Message order: prompt, then if there are examples the reference prompt and
+    each example (original, marking, ratio and label), then the test image, so
+    the variants differ only in the example part. Image loading happens before
+    the clock starts. A reply that fails
     validation is recorded in `error`; connection and HTTP errors are raised.
     The file name is sent because the prompt treats "no pt" files differently.
     Tool output goes to out_dir/<image stem>/<model id>/.
@@ -125,7 +173,8 @@ def run_on_image(
     )
     user_prompt = [
         prompt,
-        f"Image file name: {image_path.name}",
+        *example_content(examples, reference_prompt),
+        f"Test image file name: {image_path.name}",
         BinaryContent.from_path(image_path),
     ]
     started_at = now().isoformat(timespec="seconds")
@@ -143,6 +192,8 @@ def run_on_image(
     return RunResult(
         image=image_path.name,
         model=model_name,
+        variant=variant,
+        example_images=[f"{ex.name}.png" for ex in examples],
         started_at=started_at,
         elapsed_s=elapsed,
         requests=len(responses),

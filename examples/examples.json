@@ -1,0 +1,23 @@
+[
+  {
+    "name": "007_01",
+    "original": "007_01_original.png",
+    "marked": "007_01_marked.png",
+    "cohesive_area_ratio_percent": 19.91,
+    "label": 1
+  },
+  {
+    "name": "012_01",
+    "original": "012_01_original.png",
+    "marked": "012_01_marked.png",
+    "cohesive_area_ratio_percent": 41.58,
+    "label": 2
+  },
+  {
+    "name": "014_02",
+    "original": "014_02_original.png",
+    "marked": "014_02_marked.png",
+    "cohesive_area_ratio_percent": 55.11,
+    "label": 3
+  }
+]

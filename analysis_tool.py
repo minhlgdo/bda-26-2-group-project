@@ -141,6 +141,13 @@ def _pct(n: int, d: int) -> float | None:
     return round(100.0 * n / d, 6) if d else None
 
 
+def ratio_label(ratio: float | None) -> int | None:
+    """Class of a cohesive-area ratio (%): 1 <25, 2 25–50, 3 50–75, 4 ≥75."""
+    if ratio is None:
+        return None
+    return 1 if ratio < 25 else 2 if ratio < 50 else 3 if ratio < 75 else 4
+
+
 def save_analysis_image(
     ctx: RunContext[AnalysisDeps],
     bonded_boundary: Shape,
@@ -249,6 +256,7 @@ def save_analysis_image(
 
     whole = n_m == 0
     dark_percent = _pct(n_c, n_v)
+    ratio = _pct(n_c, n_b) if whole else dark_percent
     if conflict_regions:
         variation = {
             "conservative_percent": _pct(int((S & ~K & dark).sum()), n_v),
@@ -267,7 +275,8 @@ def save_analysis_image(
         "conflict_pixels": int(K.sum()),
         "dark_pixels": n_c,
         "dark_percent": dark_percent,
-        "cohesive_area_ratio_percent": _pct(n_c, n_b) if whole else dark_percent,
+        "cohesive_area_ratio_percent": ratio,
+        "label": ratio_label(ratio),
         "calculation_method": "whole surface measured" if whole else "estimated from visible-area ratio",
         "occlusion_ratio_percent": None if whole else _pct(n_m, n_b),
         "reading_variation": variation,

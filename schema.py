@@ -38,6 +38,9 @@ class CohesiveResult(BaseModel):
     dark_pixels: int | None = Field(description="N(C): measured cohesive-failure pixels.")
     dark_percent: float | None = Field(description="Measured visible-area ratio (%) = 100 × N(C) / N(V).")
     cohesive_area_ratio_percent: float | None = Field(description="Whole-surface area ratio (%).")
+    label: Literal[1, 2, 3, 4] | None = Field(
+        description="Class of cohesive_area_ratio_percent: 1 <25%, 2 25–50%, 3 50–75%, 4 ≥75%."
+    )
     calculation_method: Literal["whole surface measured", "estimated from visible-area ratio"]
     threshold_T: int = Field(description="Always 114.")
     occlusion_ratio_percent: float | None = Field(
