@@ -14,7 +14,32 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-The models are listed in `model_configs.json`. Right now they run on a local server at `http://localhost:8000/v1`, so start the server first.
+The models are listed in `model_configs.json`. The local ones run on a server at `http://localhost:8000/v1`, so start the server first.
+
+### Cloud models (OpenAI, Claude, Gemini)
+
+Put the API keys in `.env` (git-ignored, read automatically):
+
+```
+OPENAI_API_KEY=...
+ANTHROPIC_API_KEY=...
+GOOGLE_API_KEY=...
+```
+
+Where to get them (each key is shown only once):
+- **OpenAI**: platform.openai.com → API keys → Create new secret key. Add credit under Billing (separate from ChatGPT plans).
+- **Claude**: platform.claude.com → API Keys → Create Key. Buy credits under Billing (separate from Claude.ai plans).
+- **Gemini**: aistudio.google.com → Get API key → Create API key. The free tier has low rate limits, and Google may use free-tier prompts to improve its products.
+
+Then add an entry per model to `model_configs.json`. `provider` picks the client, and with no `api_key` each one uses its own variable from `.env`:
+
+```json
+{"provider": "openai",    "model_id": "<OpenAI model id>", "settings": {}},
+{"provider": "anthropic", "model_id": "<Claude model id>", "settings": {"max_tokens": 8000}},
+{"provider": "google",    "model_id": "<Gemini model id>", "settings": {}}
+```
+
+Entries without `provider` are `"openai"`, which also covers the local server (with `base_url`). OpenAI reasoning models (e.g. `gpt-6.2-sol`) refuse tools over Chat Completions: use `"provider": "openai-responses"` for them. Check one image first: `python run.py --model <part of the id> --limit 1`.
 
 ## Folders
 
