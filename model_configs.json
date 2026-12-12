@@ -1,11 +1,37 @@
-[{
-    "model_id": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
-    "base_url": "http://localhost:8000/v1",
-    "api_key": "local",
-    "settings": {}
-}, {
-    "model_id": "mlx-community/Inkling-2-Mini-4bit",
-    "base_url": "http://localhost:8000/v1",
-    "api_key": "local",
-    "settings": {}
-}]
+[
+    {
+        "model_id": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+        "base_url": "http://localhost:8000/v1",
+        "api_key": "local",
+        "settings": {}
+    },
+    {
+        "model_id": "mlx-community/Inkling-2-Mini-4bit",
+        "base_url": "http://localhost:8000/v1",
+        "api_key": "local",
+        "settings": {}
+    },
+    {
+        "provider": "openai-responses",
+        "model_id": "gpt-6.2-sol",
+        "base_url": "https://api.openai.com/v1",
+        "api_key": "$OPENAI_API_KEY",
+        "settings": {}
+    },
+    {
+        "provider": "google",
+        "model_id": "gemini-4-neon",
+        "api_key": "$GOOGLE_API_KEY",
+        "settings": {
+            "google_thinking_config": {
+                "thinking_level": "MEDIUM"
+            }
+        }
+    },
+    {
+        "provider": "anthropic",
+        "model_id": "claude-opus-5-5",
+        "api_key": "$ANTHROPIC_API_KEY",
+        "settings": {}
+    }
+]

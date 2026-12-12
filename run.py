@@ -9,6 +9,10 @@ server only needs one model loaded at a time. Pick models with --model:
     python run.py --skip-done                      # resume: skip images that have a result
                                                    # (their rows are filled from the saved result)
 
+An error (connection, HTTP, quota) or Ctrl-C stops the run: the summary CSV is
+still written with the rows so far, and later models are not started. Rerun
+with --skip-done to continue from where it stopped.
+
 Zero-shot vs few-shot: each variant writes to its own folder, results/<variant>/.
 
     python run.py                                       # zero-shot -> results/zero-shot/
@@ -19,8 +23,10 @@ Every variant, zero-shot included, leaves out the images named in
 examples/examples.json (made by image_processing/process_examples.py), so all
 variants are tested on the same images. --exclude none turns this off.
 
-Cloud keys stay out of the JSON: write "api_key": "$OPENROUTER_API_KEY" and the
-value is read from the environment. "api_key": null falls back to OPENAI_API_KEY.
+Cloud keys stay out of the JSON: put them in .env (git-ignored). Each entry's
+"provider" ("openai", "openai-responses", "anthropic" or "google") picks the client, and "api_key":
+null uses that provider's variable: OPENAI_API_KEY, ANTHROPIC_API_KEY or
+GOOGLE_API_KEY. To use another variable, write "api_key": "$OPENROUTER_API_KEY".
 """
 
 import argparse
@@ -151,13 +157,27 @@ def summary_row(
     }
 
 
-def run_model(config: ModelConfig, images: list[Path], prompt: str, args, examples, reference_prompt) -> None:
+def run_model(config: ModelConfig, images: list[Path], prompt: str, args, examples, reference_prompt) -> bool:
+    """Run every image; stop at the first error. The summary CSV is written either way.
+
+    Returns False if the run stopped early (an error, or Ctrl-C).
+    """
     out = args.out_dir
     print(f"\n=== {config.model_id}  ({config.base_url or 'OpenAI'})  {args.variant}  {len(images)} image(s) ===")
     agent = build_agent(config)
     rows = []
     batch_start = time.perf_counter()
+    completed = False
+    try:
+        completed = run_images(agent, config, images, prompt, args, examples, reference_prompt, rows)
+    finally:  # also on Ctrl-C, so the rows so far are not lost
+        write_summary(config, args, rows, len(images), batch_start, completed)
+    return completed
 
+
+def run_images(agent, config: ModelConfig, images: list[Path], prompt: str, args, examples, reference_prompt, rows: list) -> bool:
+    """Append one summary row per image to rows; False at the first error."""
+    out = args.out_dir
     for n, image in enumerate(images, 1):
         tag = f"[{n}/{len(images)}] {image.name}"
         if args.skip_done and (prev := already_done(image, config.model_id, out)):
@@ -183,16 +203,20 @@ def run_model(config: ModelConfig, images: list[Path], prompt: str, args, exampl
                 variant=args.variant,
             )
             path = save_result(run, out)
-        except Exception as e:  # connection/HTTP errors: log and keep going
+        except Exception as e:  # connection/HTTP/quota errors: stop here
             print(f"{tag}  error: {type(e).__name__}: {e}")
             rows.append(summary_row(image, args.variant, "error", None, None, f"{type(e).__name__}: {e}"))
-            continue
+            return False
         status = "ok" if run.result is not None else "invalid"
         ratio = run.result.cohesive_area_ratio_percent if run.result else None
         ratio_text = f"ratio={ratio:.1f}%" if ratio is not None else "ratio=-"
         print(f"{tag}  {run.elapsed_s:.1f}s  {ratio_text}  {status}")
         rows.append(summary_row(image, args.variant, status, run, path, run.error))
+    return True
 
+
+def write_summary(config: ModelConfig, args, rows: list, n_images: int, batch_start: float, completed: bool) -> None:
+    out = args.out_dir
     stamp = datetime.now().strftime("%Y%m%dT%H%M%S")
     summary = out / f"summary__{safe_name(config.model_id)}__{stamp}.csv"
     summary.parent.mkdir(parents=True, exist_ok=True)
@@ -210,6 +234,11 @@ def run_model(config: ModelConfig, images: list[Path], prompt: str, args, exampl
         f"wall={time.perf_counter() - batch_start:.1f}s  mean/image={mean}"
     )
     print(f"--- summary: {summary}")
+    if not completed:
+        print(
+            f"--- STOPPED after {len(rows)} of {n_images} image(s). "
+            "Fix the problem, then rerun with --skip-done to continue."
+        )
 
 
 def main():
@@ -247,7 +276,11 @@ def main():
     prompt = load_prompt(args.prompt)
 
     for config in models:
-        run_model(config, images, prompt, args, examples, reference_prompt)
+        if not run_model(config, images, prompt, args, examples, reference_prompt):
+            rest = models[models.index(config) + 1 :]
+            if rest:
+                print(f"--- not started: {', '.join(c.model_id for c in rest)}")
+            sys.exit(1)
 
 
 if __name__ == "__main__":

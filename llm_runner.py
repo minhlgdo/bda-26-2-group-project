@@ -1,6 +1,9 @@
 """Send the analysis prompt plus one image to a vision LLM and time the call.
 
-Uses Pydantic AI with any OpenAI-compatible Chat Completions endpoint. The reply
+Uses Pydantic AI with OpenAI (or any OpenAI-compatible Chat Completions
+endpoint, such as the local server), Anthropic or Google, picked by
+`ModelConfig.provider`. API keys are read from the environment, which is
+filled from a .env file in the working folder if there is one. The reply
 is requested in JSON mode and validated against `CohesiveResult`. The model can
 call the `save_analysis_image` tool (analysis_tool.py) to save the overlay and
 masks and get exact pixel counts.
@@ -13,8 +16,9 @@ import re
 import time
 from datetime import datetime
 from pathlib import Path
-from typing import Any, Callable
+from typing import Any, Callable, Literal
 
+from dotenv import load_dotenv
 from pydantic import BaseModel, Field
 
 from pydantic_ai import (
@@ -25,21 +29,35 @@ from pydantic_ai import (
     UnexpectedModelBehavior,
     capture_run_messages,
 )
-from pydantic_ai.models.openai import OpenAIChatModel
+from pydantic_ai.models import Model
+from pydantic_ai.models.anthropic import AnthropicModel
+from pydantic_ai.models.google import GoogleModel
+from pydantic_ai.models.openai import OpenAIChatModel, OpenAIResponsesModel
+from pydantic_ai.providers.anthropic import AnthropicProvider
+from pydantic_ai.providers.google import GoogleProvider
 from pydantic_ai.providers.openai import OpenAIProvider
 
 from analysis_tool import TOOL, AnalysisDeps
 from schema import CohesiveResult
 
 
+load_dotenv()  # .env in the working folder
+
+
 class ModelConfig(BaseModel):
+    # "openai": Chat Completions; also covers the local server.
+    # "openai-responses": OpenAI's Responses API, needed by reasoning models
+    # (e.g. gpt-6.2-sol) that refuse tools over Chat Completions.
+    provider: Literal["openai", "openai-responses", "anthropic", "google"] = "openai"
     model_id: str = Field(min_length=1)  # model id, as the provider names it
-    base_url: str | None = None  # None = OpenAI's endpoint
-    api_key: str | None = None  # None = read OPENAI_API_KEY
+    base_url: str | None = None  # openai/openai-responses only; None = OpenAI's endpoint
+    # None = the provider's standard variable: OPENAI_API_KEY, ANTHROPIC_API_KEY,
+    # or GOOGLE_API_KEY (GEMINI_API_KEY also works)
+    api_key: str | None = None
     settings: dict[str, Any] = (
         {}
     )  # Pydantic AI ModelSettings, e.g. {"max_tokens": 8000}
-    json_mode: bool = True  # send response_format={"type": "json_object"}
+    json_mode: bool = True  # openai/openai-responses only: ask for a JSON object reply
     retries: int = 0  # re-ask this many times if the JSON fails validation
     analysis_tool: bool = True  # offer save_analysis_image; False for servers without tool calling
     overlay_feedback: bool = True  # send the rendered overlay back to the model as an image
@@ -121,8 +139,22 @@ def run_dir(image: str | Path, model: str) -> Path:
     return Path(Path(image).stem) / safe_name(model)
 
 
-def build_agent(config: ModelConfig) -> Agent[AnalysisDeps, CohesiveResult]:
-    model = OpenAIChatModel(
+def build_model(config: ModelConfig) -> Model:
+    """The Pydantic AI model for config.provider; a missing key fails here."""
+    if config.provider == "anthropic":
+        return AnthropicModel(
+            config.model_id,
+            provider=AnthropicProvider(api_key=config.api_key),
+            settings=config.settings,
+        )
+    if config.provider == "google":
+        return GoogleModel(
+            config.model_id,
+            provider=GoogleProvider(api_key=config.api_key),
+            settings=config.settings,
+        )
+    model_class = OpenAIResponsesModel if config.provider == "openai-responses" else OpenAIChatModel
+    return model_class(
         config.model_id,
         provider=OpenAIProvider(base_url=config.base_url, api_key=config.api_key),
         # Merged onto the provider's defaults; with PromptedOutput this sends
@@ -130,6 +162,10 @@ def build_agent(config: ModelConfig) -> Agent[AnalysisDeps, CohesiveResult]:
         profile={"supports_json_object_output": config.json_mode},
         settings=config.settings,
     )
+
+
+def build_agent(config: ModelConfig) -> Agent[AnalysisDeps, CohesiveResult]:
+    model = build_model(config)
     # PromptedOutput: the schema goes in the request and the reply is plain JSON
     # text, rather than a tool call, which many local models can't make.
     return Agent(

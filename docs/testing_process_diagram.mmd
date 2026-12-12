@@ -1,0 +1,89 @@
+%% Testing process: running the vision LLMs on the prepared images (data preparation and test.py left out)
+flowchart LR
+
+  %% ---------------- Inputs ----------------
+  subgraph DATA["Images"]
+    direction TB
+    PNG[("png/<br/>test images")]
+    PNGA[("png_augmented/<br/>5 copies per image")]
+    EX[("examples/<br/>original + marked PNGs<br/>examples.json")]
+  end
+
+  subgraph CFG["Configuration"]
+    direction TB
+    MC[("model_configs.json<br/>provider · model_id · settings")]
+    ENV[(".env<br/>API keys")]
+    PR[("prompts/prompt.md")]
+    RP[("prompts/reference_prompt.md<br/>few-shot only")]
+  end
+
+  %% ---------------- 1. Batch driver ----------------
+  subgraph RUN["1 · run.py — batch driver"]
+    direction TB
+    LM["load_models · select_models<br/>--model"]
+    LI["list_images<br/>--images · --only · --limit<br/>leave out example images"]
+    LOOP{{"for each model<br/>for each image"}}
+    SUM["write summary CSV"]
+    LM --> LOOP
+    LI --> LOOP
+    LOOP --> SUM
+  end
+
+  %% ---------------- 2. One run ----------------
+  subgraph RUNNER["2 · llm_runner.py"]
+    direction TB
+    BA["build_model · build_agent<br/>Pydantic AI Agent<br/>PromptedOutput(CohesiveResult)"]
+    MSG["run_on_image<br/>prompt<br/>+ reference prompt + 3 examples (few-shot)<br/>+ test image"]
+    SR["save_result<br/>RunResult: answer, time, tokens"]
+    BA --> MSG --> SR
+  end
+
+  SCHEMA["schema.py<br/>CohesiveResult<br/>JSON schema + validation"]
+
+  subgraph TOOLBOX["3 · analysis_tool.py"]
+    TOOL["save_analysis_image(shapes)<br/>rasterise B, S, conflict regions<br/>C = S ∩ grey ≤ 114<br/>verify C ⊆ S ⊆ V ⊆ B<br/>→ pixel counts, ratio, label, overlay"]
+  end
+
+  subgraph LLM["Vision LLM providers"]
+    direction TB
+    OAI["OpenAI<br/>Chat Completions · Responses"]
+    LOCAL["Local OpenAI-compatible server<br/>localhost:8000/v1"]
+    ANT["Anthropic Claude"]
+    GOO["Google Gemini"]
+  end
+
+  %% ---------------- Outputs ----------------
+  subgraph OUT["Outputs — results/#lt;variant#gt;/"]
+    direction TB
+    RJ[("#lt;image#gt;/#lt;model#gt;/result_*.json")]
+    MASKS[("#lt;image#gt;/#lt;model#gt;/<br/>overlay.png · B.png · S.png · C.png")]
+    CSV[("summary__#lt;model#gt;__#lt;time#gt;.csv")]
+  end
+
+  %% wiring
+  MC --> LM
+  ENV --> BA
+  PNG -->|"zero-shot · few-shot"| LI
+  PNGA -.->|"zero-shot-augmented"| LI
+  EX -.->|"exclude list"| LI
+  EX -->|"--examples (few-shot)"| MSG
+  PR --> MSG
+  RP --> MSG
+  LOOP --> BA
+  SCHEMA --> BA
+
+  MSG <-->|"images + text → JSON reply"| LLM
+  LLM -.->|"tool call: shapes"| TOOL
+  TOOL -.->|"counts + rendered overlay"| LLM
+
+  TOOL --> MASKS
+  SR --> RJ
+  SUM --> CSV
+
+  %% styling
+  classDef store fill:#f5f5f5,stroke:#888,color:#222
+  classDef code fill:#e8f0fe,stroke:#3b6fd8,color:#111
+  classDef ext fill:#fff4e5,stroke:#d98a1a,color:#111
+  class PNG,PNGA,EX,MC,ENV,PR,RP,RJ,MASKS,CSV store
+  class LM,LI,LOOP,SUM,BA,MSG,SR,SCHEMA,TOOL code
+  class OAI,LOCAL,ANT,GOO ext

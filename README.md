@@ -45,6 +45,7 @@ Entries without `provider` are `"openai"`, which also covers the local server (w
 
 ```
 png/                      test images (1536x1536, made from the TIFFs)
+png_augmented/            rotated / flipped / brighter / higher-contrast copies (made by augment.py)
 truth.csv                 true ratio (cohesive_ratio) and label for each image
 prompts/
   prompt.md               main prompt, used in both versions
@@ -75,6 +76,13 @@ python process_sem.py --dst ../png
 python image_processing/process_examples.py
 ```
 This resizes each overlay to the same scale as the PNGs, copies the original PNG, and writes `examples/examples.json` with the ratio and label from `truth.csv`.
+
+**Augmented images** (to test whether the answer holds when the image changes):
+```
+python image_processing/augment.py                                   # png/ -> png_augmented/
+python run.py --images png_augmented --variant zero-shot-augmented   # results/zero-shot-augmented/
+```
+Each test image gets 5 copies, named `<image>_augmented_<procedure>.png`: `rot90`, `rot180` (rotation), `fliph` (horizontal flip), `bright` (brightness ×1.2) and `contrast` (contrast ×1.2). That makes 37 × 5 = 185 images. `rot270` and `flipv` are also available through `--procedures`, and `--brightness` / `--contrast` change the factors. The few-shot example images are skipped. An augmented image has the same true ratio as its source image, so look it up in `truth.csv` under the name before `_augmented_`.
 
 ## 2. Run all images
 
