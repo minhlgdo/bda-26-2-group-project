@@ -2,8 +2,8 @@
 
 Fill in MODEL below, then:
     python run_one_image.py
-    python run_one_image.py --image "png/035_01_no pt.png"
-    python run_one_image.py --image png/008_01.png --examples examples/examples.json   # few-shot
+    python run_one_image.py --image "test_images/png/035_01_no pt.png"
+    python run_one_image.py --image test_images/png/008_01.png --examples examples/examples.json   # few-shot
 """
 import argparse
 
@@ -26,7 +26,7 @@ MODEL = ModelConfig(
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("--image", default="png/007_01.png")
+    p.add_argument("--image", default="test_images/png/007_01.png")
     p.add_argument("--prompt", default="prompts/prompt.md")
     p.add_argument("--out", default="results", help="results root; the run goes to <out>/<variant>/")
     p.add_argument("--examples", help="few-shot manifest, e.g. examples/examples.json; omit for zero-shot")

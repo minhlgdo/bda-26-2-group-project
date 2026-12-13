@@ -244,7 +244,7 @@ def write_summary(config: ModelConfig, args, rows: list, n_images: int, batch_st
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--configs", default="model_configs.json", help="JSON list of model configs")
-    p.add_argument("--images", default="png", help="folder of input images")
+    p.add_argument("--images", default="test_images/png", help="folder of input images")
     p.add_argument("--prompt", default="prompts/prompt.md")
     p.add_argument("--out", default="results", help="results root; each variant writes to <out>/<variant>/")
     p.add_argument("--examples", help="few-shot manifest, e.g. examples/examples.json; omit for zero-shot")

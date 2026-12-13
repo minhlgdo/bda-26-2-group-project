@@ -1,15 +1,18 @@
 """Crop the SEM info bar, resize to 1536x1536, and save as PNG.
 
-Usage:
-    python process_sem.py                 # sem/ -> png/, center-crop to square
-    python process_sem.py --mode stretch  # resize without keeping aspect ratio
-    python process_sem.py --bar 540       # use a fixed bar height instead of detecting it
+Usage (from any folder; default paths are relative to this script):
+    python image_processing/process_sem.py                 # image_processing/sem/ -> test_images/png/, center-crop to square
+    python image_processing/process_sem.py --mode stretch  # resize without keeping aspect ratio
+    python image_processing/process_sem.py --bar 540       # use a fixed bar height instead of detecting it
 """
 import argparse
 from pathlib import Path
 
 import numpy as np
 from PIL import Image
+
+HERE = Path(__file__).resolve().parent
+CODE = HERE.parent
 
 Image.MAX_IMAGE_PIXELS = None  # SEM images are ~8k x 8k
 
@@ -44,8 +47,8 @@ def to_square(img: Image.Image, mode: str) -> Image.Image:
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("--src", default="sem")
-    p.add_argument("--dst", default="png")
+    p.add_argument("--src", default=HERE / "sem", type=Path, help="folder of SEM TIFFs")
+    p.add_argument("--dst", default=CODE / "test_images" / "png", type=Path, help="output folder for the test PNGs")
     p.add_argument("--bar", type=int, default=None, help="fixed bar height in px (default: auto-detect)")
     p.add_argument("--mode", choices=["crop", "stretch"], default="crop",
                    help="crop: center-crop to square before resizing; stretch: resize directly")

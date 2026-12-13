@@ -44,8 +44,10 @@ Entries without `provider` are `"openai"`, which also covers the local server (w
 ## Folders
 
 ```
-png/                      test images (1536x1536, made from the TIFFs)
-png_augmented/            rotated / flipped / brighter / higher-contrast copies (made by augment.py)
+test_images/
+  png/                    test images (1536x1536, made from the TIFFs)
+  png_augmented/          rotated / flipped / brighter / higher-contrast copies (made by augment.py)
+  png_augmented_subset/   subset of png_augmented
 truth.csv                 true ratio (cohesive_ratio) and label for each image
 prompts/
   prompt.md               main prompt, used in both versions
@@ -54,7 +56,7 @@ examples/                 few-shot examples (made by process_examples.py)
 image_processing/
   sem/                    original TIFFs
   examples/               QuPath overlays for the examples
-  process_sem.py          TIFF -> png/
+  process_sem.py          TIFF -> test_images/png/
   process_examples.py     QuPath overlays -> examples/
 results/
   zero-shot/              zero-shot results
@@ -67,8 +69,7 @@ Only needed if the TIFFs or the examples change.
 
 **Test images** (TIFF → PNG):
 ```
-cd image_processing
-python process_sem.py --dst ../png
+python image_processing/process_sem.py
 ```
 
 **Few-shot examples**: put the QuPath overlays in `image_processing/examples/`, then:
@@ -79,8 +80,8 @@ This resizes each overlay to the same scale as the PNGs, copies the original PNG
 
 **Augmented images** (to test whether the answer holds when the image changes):
 ```
-python image_processing/augment.py                                   # png/ -> png_augmented/
-python run.py --images png_augmented --variant zero-shot-augmented   # results/zero-shot-augmented/
+python image_processing/augment.py                                               # test_images/png/ -> test_images/png_augmented/
+python run.py --images test_images/png_augmented --variant zero-shot-augmented   # results/zero-shot-augmented/
 ```
 Each test image gets 5 copies, named `<image>_augmented_<procedure>.png`: `rot90`, `rot180` (rotation), `fliph` (horizontal flip), `bright` (brightness ×1.2) and `contrast` (contrast ×1.2). That makes 37 × 5 = 185 images. `rot270` and `flipv` are also available through `--procedures`, and `--brightness` / `--contrast` change the factors. The few-shot example images are skipped. An augmented image has the same true ratio as its source image, so look it up in `truth.csv` under the name before `_augmented_`.
 
@@ -106,13 +107,13 @@ Useful options:
 ## 3. Test one image
 
 ```
-python test.py --image png/010_02.png                                      # zero-shot
-python test.py --image png/010_02.png --examples examples/examples.json    # few-shot
+python test.py --image test_images/png/010_02.png                                      # zero-shot
+python test.py --image test_images/png/010_02.png --examples examples/examples.json    # few-shot
 ```
 
 `test.py` uses the model in its `MODEL` block, not `model_configs.json`. It prints the time, tokens and the full result.
 
-Don't test an example image in few-shot: the model has already seen its answer. Put quotes around names with spaces: `--image "png/035_01_no pt.png"`.
+Don't test an example image in few-shot: the model has already seen its answer. Put quotes around names with spaces: `--image "test_images/png/035_01_no pt.png"`.
 
 ## Results
 

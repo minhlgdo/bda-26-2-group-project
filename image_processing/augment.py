@@ -1,8 +1,8 @@
 """Make augmented copies of the test images: rotation, flipping, brighter, higher contrast.
 
 Each procedure writes its own file, one change per image:
-    png/010_02.png -> png_augmented/010_02_augmented_rot90.png
-                      png_augmented/010_02_augmented_fliph.png  ...
+    test_images/png/010_02.png -> test_images/png_augmented/010_02_augmented_rot90.png
+                                  test_images/png_augmented/010_02_augmented_fliph.png  ...
 
 Rotation is in steps of 90 degrees only: lossless, keeps the image square and adds
 no black corners, so the true cohesive ratio stays that of the source image.
@@ -12,11 +12,11 @@ augmented copies would have new names, slip past run.py's exclusion and leak the
 answers into the few-shot run.
 
 Usage:
-    python image_processing/augment.py                          # png/ -> png_augmented/, 5 procedures
+    python image_processing/augment.py                          # test_images/png/ -> test_images/png_augmented/, 5 procedures
     python image_processing/augment.py --only "010_02*"
     python image_processing/augment.py --procedures rot90 flipv --brightness 1.3
 Then:
-    python run.py --images png_augmented --variant zero-shot-augmented
+    python run.py --images test_images/png_augmented --variant zero-shot-augmented
 """
 import argparse
 import json
@@ -61,8 +61,8 @@ def example_names(manifest: Path) -> set[str]:
 
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("--src", default=CODE / "png", type=Path, help="folder of test images (top-level *.png)")
-    p.add_argument("--dst", default=CODE / "png_augmented", type=Path, help="output folder")
+    p.add_argument("--src", default=CODE / "test_images" / "png", type=Path, help="folder of test images (top-level *.png)")
+    p.add_argument("--dst", default=CODE / "test_images" / "png_augmented", type=Path, help="output folder")
     p.add_argument("--procedures", nargs="+", choices=ALL_PROCEDURES, default=DEFAULT_PROCEDURES,
                    help=f"default: {' '.join(DEFAULT_PROCEDURES)}")
     p.add_argument("--brightness", type=float, default=1.2, help="brightness factor, > 1 is brighter (default 1.2)")

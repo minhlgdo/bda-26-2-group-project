@@ -3,10 +3,10 @@
 For each QuPath overlay in image_processing/examples/ (e.g.
 "007_01.tiff_20261123_200734_854_overlay.png"), this:
   - finds the source TIFF in sem/ whose name the file starts with,
-  - resizes the overlay to the scale of the test PNGs in png/, so a feature is the
+  - resizes the overlay to the scale of the test PNGs in test_images/png/, so a feature is the
     same size in both (the overlay is exported at downsample 2; the PNGs shrink
     the TIFF's square crop to 1536 px),
-  - writes examples/<stem>_marked.png and copies png/<stem>.png to
+  - writes examples/<stem>_marked.png and copies test_images/png/<stem>.png to
     examples/<stem>_original.png,
   - rewrites examples/examples.json with each example's ratio and label from truth.csv.
 
@@ -65,7 +65,7 @@ def main():
     p.add_argument("--src", default=HERE / "examples", type=Path, help="QuPath overlays")
     p.add_argument("--dst", default=CODE / "examples", type=Path, help="output folder for the prompt")
     p.add_argument("--sem", default=HERE / "sem", type=Path, help="source TIFFs")
-    p.add_argument("--png", default=CODE / "png", type=Path, help="test PNGs (the unmarked originals)")
+    p.add_argument("--png", default=CODE / "test_images" / "png", type=Path, help="test PNGs (the unmarked originals)")
     p.add_argument("--truth", default=CODE / "truth.csv", type=Path)
     p.add_argument("--downsample", type=float, default=2.0, help="downsample the QuPath overlay was exported at")
     args = p.parse_args()
