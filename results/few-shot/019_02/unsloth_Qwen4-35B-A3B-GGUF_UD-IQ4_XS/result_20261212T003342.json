@@ -1,0 +1,282 @@
+{
+  "image": "019_02.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "few-shot",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-12T00:33:42",
+  "elapsed_s": 113.9287281249999,
+  "requests": 5,
+  "input_tokens": 110064,
+  "output_tokens": 5018,
+  "result": {
+    "sample": "019",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "019_02.png",
+    "analysis_image": "019_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1035005,
+    "visible_pixels": 1035005,
+    "dark_pixels": 81654,
+    "dark_percent": 7.889237,
+    "cohesive_area_ratio_percent": 7.889237,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "The total bonded area B was fitted as an ellipse to the four visible rim arcs of the resin button (top arc near (850,275), left rim near (208,820), right rim near (1350,870), bottom rim near (800,1430)); the whole button is inside the image, so nothing is cropped and no missing area M exists. The upper half of the button shows a distinctly darker, mottled, fine-grained texture with abundant dark elongated speckles (residual-resin candidates on the fracture surface), whereas the lower half is a uniformly brighter surface with only sparse tiny dark specks (resin-covered region). The search area S was therefore drawn as the polygon covering this dark mottled band from the top bonding rim down to the bright transition line at about y=790-880. Within S the fixed threshold T=114 was applied to the original 8-bit grey values; the counted dark pixels are the discrete dark elongated speckles and dark patches (red) inside S, consistent with the reference examples where dark speckled residual-resin candidates inside the search area were counted as cohesive failure.",
+    "review_locations": [
+      "Transition zone between the dark mottled band and the bright lower region around (600-1000, 800-880), where the search-area border was drawn",
+      "Bright circular patch near (700, 350) inside S (bright feature excluded by threshold; verify it is not cohesive failure)",
+      "Dark mottled band at the far left of S near (280-350, 550-800), close to the bonding rim",
+      "Bright island near (860, 430) at the top of S"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"019\", \"cylinder\": \"02\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"019_02.png\", \"analysis_image\": \"019_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 1035005, \"visible_pixels\": 1035005, \"dark_pixels\": 81654, \"dark_percent\": 7.889237, \"cohesive_area_ratio_percent\": 7.889237, \"label\": 1, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": null, \"expanded_percent\": null}, \"roi_rationale\": \"The total bonded area B was fitted as an ellipse to the four visible rim arcs of the resin button (top arc near (850,275), left rim near (208,820), right rim near (1350,870), bottom rim near (800,1430)); the whole button is inside the image, so nothing is cropped and no missing area M exists. The upper half of the button shows a distinctly darker, mottled, fine-grained texture with abundant dark elongated speckles (residual-resin candidates on the fracture surface), whereas the lower half is a uniformly brighter surface with only sparse tiny dark specks (resin-covered region). The search area S was therefore drawn as the polygon covering this dark mottled band from the top bonding rim down to the bright transition line at about y=790-880. Within S the fixed threshold T=114 was applied to the original 8-bit grey values; the counted dark pixels are the discrete dark elongated speckles and dark patches (red) inside S, consistent with the reference examples where dark speckled residual-resin candidates inside the search area were counted as cohesive failure.\", \"review_locations\": [\"Transition zone between the dark mottled band and the bright lower region around (600-1000, 800-880), where the search-area border was drawn\", \"Bright circular patch near (700, 350) inside S (bright feature excluded by threshold; verify it is not cohesive failure)\", \"Dark mottled band at the far left of S near (280-350, 550-800), close to the bonding rim\", \"Bright island near (860, 430) at the top of S\"]}",
+  "analysis_dir": "results/few-shot/019_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 795.0,
+          "cy": 850.0,
+          "rx": 552.0,
+          "ry": 572.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                300.0,
+                700.0
+              ],
+              [
+                330.0,
+                520.0
+              ],
+              [
+                430.0,
+                380.0
+              ],
+              [
+                600.0,
+                300.0
+              ],
+              [
+                800.0,
+                270.0
+              ],
+              [
+                1000.0,
+                300.0
+              ],
+              [
+                1150.0,
+                380.0
+              ],
+              [
+                1250.0,
+                520.0
+              ],
+              [
+                1290.0,
+                700.0
+              ],
+              [
+                1260.0,
+                800.0
+              ],
+              [
+                1100.0,
+                850.0
+              ],
+              [
+                900.0,
+                800.0
+              ],
+              [
+                750.0,
+                830.0
+              ],
+              [
+                600.0,
+                860.0
+              ],
+              [
+                450.0,
+                850.0
+              ],
+              [
+                350.0,
+                800.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Ellipse fitted to the full visible bonding rim: upper debris-crowned arc (y~300), left rim near x~250 at y~800, right rim near x~1345 at y~850, and lower rim near y~1420. No part of B is cropped; only minor info-bar remnants at image corners."
+      },
+      "result": {
+        "analysis_image": "019_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 991861,
+        "visible_pixels": 991861,
+        "missing_pixels": 0,
+        "search_pixels": 448744,
+        "conflict_pixels": 0,
+        "dark_pixels": 76817,
+        "dark_percent": 7.744734,
+        "cohesive_area_ratio_percent": 7.744734,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 780.0,
+          "cy": 850.0,
+          "rx": 572.0,
+          "ry": 576.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                280.0,
+                780.0
+              ],
+              [
+                270.0,
+                600.0
+              ],
+              [
+                330.0,
+                450.0
+              ],
+              [
+                450.0,
+                340.0
+              ],
+              [
+                620.0,
+                290.0
+              ],
+              [
+                820.0,
+                265.0
+              ],
+              [
+                1020.0,
+                295.0
+              ],
+              [
+                1170.0,
+                370.0
+              ],
+              [
+                1270.0,
+                500.0
+              ],
+              [
+                1300.0,
+                680.0
+              ],
+              [
+                1270.0,
+                790.0
+              ],
+              [
+                1150.0,
+                840.0
+              ],
+              [
+                980.0,
+                810.0
+              ],
+              [
+                820.0,
+                840.0
+              ],
+              [
+                680.0,
+                870.0
+              ],
+              [
+                520.0,
+                880.0
+              ],
+              [
+                380.0,
+                860.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Ellipse fitted to the full visible bonding rim: top arc near (850,275), left rim near (208,820), right rim near (1350,870), bottom rim near (800,1430). No cropping of B; only small info-bar remnants at image corners."
+      },
+      "result": {
+        "analysis_image": "019_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1035005,
+        "visible_pixels": 1035005,
+        "missing_pixels": 0,
+        "search_pixels": 484810,
+        "conflict_pixels": 0,
+        "dark_pixels": 81654,
+        "dark_percent": 7.889237,
+        "cohesive_area_ratio_percent": 7.889237,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

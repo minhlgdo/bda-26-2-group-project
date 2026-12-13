@@ -1,0 +1,214 @@
+{
+  "image": "008_01_augmented_rot90.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "few-shot-augmented",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-13T01:44:26",
+  "elapsed_s": 73.9046269169994,
+  "requests": 2,
+  "input_tokens": 39635,
+  "output_tokens": 3075,
+  "result": {
+    "sample": "008",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "008_01_augmented_rot90.png",
+    "analysis_image": "008_01_augmented_rot90/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 929551,
+    "visible_pixels": 929551,
+    "dark_pixels": 192483,
+    "dark_percent": 20.707094,
+    "cohesive_area_ratio_percent": 20.707094,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "The dark rim line of the resin button is visible on all sides, so B was traced as a polygon along that rim (large outer circle excluded); no part of B is cropped, hence no missing area M. Reference patches: dense dark speckled zone on the left of the button interior (mean grey well below T, rough speckle morphology = residual-resin candidate) and the smooth, homogeneous mid-grey zone on the right half of the button interior (brighter, few dark features = resin-coated/exposed smooth surface). The search area S was set to the left-central lobe of the button that shows the speckled texture and the central vertical dark streaks (linear dark bands adjacent to brighter areas), excluding the smooth right half which carries only sparse isolated dark pits similar to the reference smooth patch. Within S, pixels with uncorrected 8-bit grey value <= 114 were counted as cohesive failure C.",
+    "review_locations": [
+      "Left margin of S near x~330-400 where the dense dark speckle band meets the boundary rim (x 300-400, y 400-950)",
+      "Central vertical streak zone (x 600-900, y 500-1000): confirm the dark streaks are residual-resin candidates and not shading lines",
+      "Right smooth half of the button (x 950-1400, y 250-1100): excluded from S; verify no continuous dark resin patches are present there",
+      "Faint rim at upper-left (x 300-500, y 220-450) where the boundary arc is subtle"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"008\", \"cylinder\": \"01\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"008_01_augmented_rot90.png\", \"analysis_image\": \"008_01_augmented_rot90/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 929551, \"visible_pixels\": 929551, \"dark_pixels\": 192483, \"dark_percent\": 20.707094, \"cohesive_area_ratio_percent\": 20.707094, \"label\": 1, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": null, \"expanded_percent\": null}, \"roi_rationale\": \"The dark rim line of the resin button is visible on all sides, so B was traced as a polygon along that rim (large outer circle excluded); no part of B is cropped, hence no missing area M. Reference patches: dense dark speckled zone on the left of the button interior (mean grey well below T, rough speckle morphology = residual-resin candidate) and the smooth, homogeneous mid-grey zone on the right half of the button interior (brighter, few dark features = resin-coated/exposed smooth surface). The search area S was set to the left-central lobe of the button that shows the speckled texture and the central vertical dark streaks (linear dark bands adjacent to brighter areas), excluding the smooth right half which carries only sparse isolated dark pits similar to the reference smooth patch. Within S, pixels with uncorrected 8-bit grey value <= 114 were counted as cohesive failure C.\", \"review_locations\": [\"Left margin of S near x~330-400 where the dense dark speckle band meets the boundary rim (x 300-400, y 400-950)\", \"Central vertical streak zone (x 600-900, y 500-1000): confirm the dark streaks are residual-resin candidates and not shading lines\", \"Right smooth half of the button (x 950-1400, y 250-1100): excluded from S; verify no continuous dark resin patches are present there\", \"Faint rim at upper-left (x 300-500, y 220-450) where the boundary arc is subtle\"]}",
+  "analysis_dir": "results/few-shot-augmented/008_01_augmented_rot90/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "polygon",
+          "points": [
+            [
+              600.0,
+              190.0
+            ],
+            [
+              1000.0,
+              185.0
+            ],
+            [
+              1200.0,
+              230.0
+            ],
+            [
+              1330.0,
+              330.0
+            ],
+            [
+              1420.0,
+              480.0
+            ],
+            [
+              1445.0,
+              600.0
+            ],
+            [
+              1400.0,
+              800.0
+            ],
+            [
+              1300.0,
+              950.0
+            ],
+            [
+              1150.0,
+              1080.0
+            ],
+            [
+              950.0,
+              1170.0
+            ],
+            [
+              800.0,
+              1200.0
+            ],
+            [
+              600.0,
+              1150.0
+            ],
+            [
+              420.0,
+              1030.0
+            ],
+            [
+              320.0,
+              850.0
+            ],
+            [
+              285.0,
+              650.0
+            ],
+            [
+              310.0,
+              450.0
+            ],
+            [
+              400.0,
+              300.0
+            ],
+            [
+              500.0,
+              220.0
+            ]
+          ]
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                330.0,
+                430.0
+              ],
+              [
+                430.0,
+                290.0
+              ],
+              [
+                620.0,
+                200.0
+              ],
+              [
+                880.0,
+                200.0
+              ],
+              [
+                920.0,
+                450.0
+              ],
+              [
+                900.0,
+                750.0
+              ],
+              [
+                880.0,
+                1050.0
+              ],
+              [
+                700.0,
+                1130.0
+              ],
+              [
+                520.0,
+                1080.0
+              ],
+              [
+                380.0,
+                900.0
+              ],
+              [
+                330.0,
+                650.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Full dark boundary rim of the resin button is visible on all sides (top, right, bottom, left); polygon traced along the visible rim. Large outer circle excluded."
+      },
+      "result": {
+        "analysis_image": "008_01_augmented_rot90/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 929551,
+        "visible_pixels": 929551,
+        "missing_pixels": 0,
+        "search_pixels": 455951,
+        "conflict_pixels": 0,
+        "dark_pixels": 192483,
+        "dark_percent": 20.707094,
+        "cohesive_area_ratio_percent": 20.707094,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

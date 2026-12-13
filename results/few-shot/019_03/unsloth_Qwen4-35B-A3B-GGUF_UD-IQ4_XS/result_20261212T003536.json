@@ -1,0 +1,99 @@
+{
+  "image": "019_03.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "few-shot",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-12T00:35:36",
+  "elapsed_s": 69.65442358300061,
+  "requests": 3,
+  "input_tokens": 56467,
+  "output_tokens": 2722,
+  "result": {
+    "sample": "019",
+    "cylinder": "03",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "019_03.png",
+    "analysis_image": "019_03/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1100929,
+    "visible_pixels": 1100929,
+    "dark_pixels": 68579,
+    "dark_percent": 6.229194,
+    "cohesive_area_ratio_percent": 6.229194,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "The inner bonding boundary of the resin button is fully visible and roughly circular; a circle (centre ~[768, 838], r ~592 px) was fitted to the continuous dark boundary groove observed on the top, left, right and bottom arcs, excluding the brighter outer halo ring. The search area S was taken as the whole inner surface of the button (same centre, r ~575 px, slightly inside B to avoid the boundary groove and the surrounding mounting/debris ring). Within the button, the BSE surface shows a light residual-resin matrix (bright) with dark linear, band-shaped and speckled dark features (dark-resin candidates); a small interior reference patch (~[600, 950], bright uniform matrix) and a dark streak reference (~[850, 760], dark linear feature) were compared, confirming that dark features at grey values <= 114 qualify under the fixed threshold and that the entire inner surface is a valid search area for residual-resin candidates. No part of the specimen surface is cropped or hidden, so the whole-surface formula applies.",
+    "review_locations": [
+      "Dense granular dark speckle band along the upper-right inner edge of the button (~x 900-1300, y 280-850) - verify these fine dark speckles are residual resin and not contrast from sandblast relief",
+      "Dark linear streaks crossing the centre of the button (~x 500-1000, y 700-1100) - verify they are genuine dark cohesive-failure candidates rather than surface scratches or charging artifacts",
+      "Dark mottled band adjacent to the upper boundary arc (~x 550-1050, y 260-420)"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"019\", \"cylinder\": \"03\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"019_03.png\", \"analysis_image\": \"019_03/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 1100929, \"visible_pixels\": 1100929, \"dark_pixels\": 68579, \"dark_percent\": 6.229194, \"cohesive_area_ratio_percent\": 6.229194, \"label\": 1, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": null, \"expanded_percent\": null}, \"roi_rationale\": \"The inner bonding boundary of the resin button is fully visible and roughly circular; a circle (centre ~[768, 838], r ~592 px) was fitted to the continuous dark boundary groove observed on the top, left, right and bottom arcs, excluding the brighter outer halo ring. The search area S was taken as the whole inner surface of the button (same centre, r ~575 px, slightly inside B to avoid the boundary groove and the surrounding mounting/debris ring). Within the button, the BSE surface shows a light residual-resin matrix (bright) with dark linear, band-shaped and speckled dark features (dark-resin candidates); a small interior reference patch (~[600, 950], bright uniform matrix) and a dark streak reference (~[850, 760], dark linear feature) were compared, confirming that dark features at grey values <= 114 qualify under the fixed threshold and that the entire inner surface is a valid search area for residual-resin candidates. No part of the specimen surface is cropped or hidden, so the whole-surface formula applies.\", \"review_locations\": [\"Dense granular dark speckle band along the upper-right inner edge of the button (~x 900-1300, y 280-850) - verify these fine dark speckles are residual resin and not contrast from sandblast relief\", \"Dark linear streaks crossing the centre of the button (~x 500-1000, y 700-1100) - verify they are genuine dark cohesive-failure candidates rather than surface scratches or charging artifacts\", \"Dark mottled band adjacent to the upper boundary arc (~x 550-1050, y 260-420)\"]}",
+  "analysis_dir": "results/few-shot/019_03/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 768.0,
+          "cy": 838.0,
+          "r": 592.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 768.0,
+            "cy": 838.0,
+            "r": 575.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "019_03/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1100929,
+        "visible_pixels": 1100929,
+        "missing_pixels": 0,
+        "search_pixels": 1038597,
+        "conflict_pixels": 0,
+        "dark_pixels": 68579,
+        "dark_percent": 6.229194,
+        "cohesive_area_ratio_percent": 6.229194,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

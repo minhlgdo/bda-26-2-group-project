@@ -1,0 +1,873 @@
+{
+  "image": "008_03.png",
+  "model": "gemini-4-neon",
+  "variant": "zero-shot",
+  "example_images": [],
+  "started_at": "2026-12-12T01:08:57",
+  "elapsed_s": 275.790032375,
+  "requests": 5,
+  "input_tokens": 113601,
+  "output_tokens": 25539,
+  "result": {
+    "sample": "008",
+    "cylinder": "03",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "008_03.png",
+    "analysis_image": "008_03/gemini-4-neon/overlay.png",
+    "circle_pixels": 1031393,
+    "visible_pixels": 1031393,
+    "dark_pixels": 42780,
+    "dark_percent": 4.147788,
+    "cohesive_area_ratio_percent": 4.147788,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": 4.147788,
+      "expanded_percent": 4.734374
+    },
+    "roi_rationale": "Total bonded area B was fitted as a circle (cx=872, cy=793, r=573 px) to the clearly visible inner bonding boundary arcs along the top, upper-left, left, lower-left, and bottom-right rim, excluding the larger outer halo/flash circle; the fainter right-side inner boundary inside the outer halo was completed geometrically by the circle fit, and the entire surface inside B is visible (0 missing pixels). Reference patches for residual-resin candidates were taken in the darker rough/granular upper-left rim and torn flap (x=485-555, y=345-435) and the rough dark-speckled lower-left crescent (x=350-480, y=1050-1200), where BSE contrast is noticeably darker with dense pixels <= 114. Reference patches for exposed-zirconia candidates were taken in the bright smooth right half (x=1180-1380, y=600-900) and the bright parallel-striated center-left interior (x=520-680, y=680-920), where grey values are uniformly bright and well above 114. Search area S was drawn over the peripheral crescent showing rough/granular texture, darker BSE contrast, and torn rim remnants along the top/top-right, upper-left, left, lower-left, and bottom inner boundary, and threshold T=114 was applied inside S. Three ambiguous regions were marked as conflict regions (excluded in the conservative/representative ratio and included in the expanded ratio): (1) a central curved linear dark area adjacent to a bright line (x=730-830, y=515-700), (2) a bottom-right linear dark area adjacent to a bright line near the rim (x=980-1045, y=1250-1360), and (3) a central-lower-right bright striated band containing sparse small dark speckles (x=740-1070, y=720-1265). Isolated small particles on the bright smooth right exposed-zirconia surface (around x=1035, y=445 and x=1190, y=650) were excluded from S.",
+    "review_locations": [
+      "Right-side inner bonding boundary arc (x=1200-1445, y=350-1200), which is faint inside the outer halo and completed by the circle fit",
+      "Upper-left curled dark flap intersecting the inner rim boundary (x=480-555, y=340-435)",
+      "Central curved linear dark area adjacent to a bright line on striated zirconia (x=730-830, y=515-700; conflict region)",
+      "Bottom-right linear dark area adjacent to a bright line extending inward from the rim (x=980-1045, y=1250-1360; conflict region)",
+      "Central-lower-right bright striated zone with sparse micro-speckles (x=740-1070, y=720-1265; conflict region)"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"008\", \"cylinder\": \"03\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"008_03.png\", \"analysis_image\": \"008_03/gemini-4-neon/overlay.png\", \"circle_pixels\": 1031393, \"visible_pixels\": 1031393, \"dark_pixels\": 42780, \"dark_percent\": 4.147788, \"cohesive_area_ratio_percent\": 4.147788, \"label\": 1, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": 4.147788, \"expanded_percent\": 4.734374}, \"roi_rationale\": \"Total bonded area B was fitted as a circle (cx=872, cy=793, r=573 px) to the clearly visible inner bonding boundary arcs along the top, upper-left, left, lower-left, and bottom-right rim, excluding the larger outer halo/flash circle; the fainter right-side inner boundary inside the outer halo was completed geometrically by the circle fit, and the entire surface inside B is visible (0 missing pixels). Reference patches for residual-resin candidates were taken in the darker rough/granular upper-left rim and torn flap (x=485-555, y=345-435) and the rough dark-speckled lower-left crescent (x=350-480, y=1050-1200), where BSE contrast is noticeably darker with dense pixels <= 114. Reference patches for exposed-zirconia candidates were taken in the bright smooth right half (x=1180-1380, y=600-900) and the bright parallel-striated center-left interior (x=520-680, y=680-920), where grey values are uniformly bright and well above 114. Search area S was drawn over the peripheral crescent showing rough/granular texture, darker BSE contrast, and torn rim remnants along the top/top-right, upper-left, left, lower-left, and bottom inner boundary, and threshold T=114 was applied inside S. Three ambiguous regions were marked as conflict regions (excluded in the conservative/representative ratio and included in the expanded ratio): (1) a central curved linear dark area adjacent to a bright line (x=730-830, y=515-700), (2) a bottom-right linear dark area adjacent to a bright line near the rim (x=980-1045, y=1250-1360), and (3) a central-lower-right bright striated band containing sparse small dark speckles (x=740-1070, y=720-1265). Isolated small particles on the bright smooth right exposed-zirconia surface (around x=1035, y=445 and x=1190, y=650) were excluded from S.\", \"review_locations\": [\"Right-side inner bonding boundary arc (x=1200-1445, y=350-1200), which is faint inside the outer halo and completed by the circle fit\", \"Upper-left curled dark flap intersecting the inner rim boundary (x=480-555, y=340-435)\", \"Central curved linear dark area adjacent to a bright line on striated zirconia (x=730-830, y=515-700; conflict region)\", \"Bottom-right linear dark area adjacent to a bright line extending inward from the rim (x=980-1045, y=1250-1360; conflict region)\", \"Central-lower-right bright striated zone with sparse micro-speckles (x=740-1070, y=720-1265; conflict region)\"]}",
+  "analysis_dir": "results/zero-shot/008_03/gemini-4-neon",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 875.0,
+          "cy": 790.0,
+          "r": 575.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 875.0,
+            "cy": 790.0,
+            "r": 575.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Initial fit to left, upper-left, top, and lower-left inner boundary arcs."
+      },
+      "result": {
+        "analysis_image": "008_03/gemini-4-neon/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1038597,
+        "visible_pixels": 1038597,
+        "missing_pixels": 0,
+        "search_pixels": 1038597,
+        "conflict_pixels": 0,
+        "dark_pixels": 55124,
+        "dark_percent": 5.307545,
+        "cohesive_area_ratio_percent": 5.307545,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 872.0,
+          "cy": 793.0,
+          "r": 573.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                1180.0,
+                310.0
+              ],
+              [
+                1120.0,
+                315.0
+              ],
+              [
+                1030.0,
+                295.0
+              ],
+              [
+                930.0,
+                285.0
+              ],
+              [
+                830.0,
+                285.0
+              ],
+              [
+                765.0,
+                335.0
+              ],
+              [
+                765.0,
+                480.0
+              ],
+              [
+                690.0,
+                520.0
+              ],
+              [
+                580.0,
+                535.0
+              ],
+              [
+                480.0,
+                565.0
+              ],
+              [
+                430.0,
+                655.0
+              ],
+              [
+                410.0,
+                775.0
+              ],
+              [
+                425.0,
+                905.0
+              ],
+              [
+                470.0,
+                1015.0
+              ],
+              [
+                545.0,
+                1095.0
+              ],
+              [
+                655.0,
+                1145.0
+              ],
+              [
+                780.0,
+                1175.0
+              ],
+              [
+                880.0,
+                1225.0
+              ],
+              [
+                955.0,
+                1285.0
+              ],
+              [
+                970.0,
+                1370.0
+              ],
+              [
+                800.0,
+                1380.0
+              ],
+              [
+                580.0,
+                1320.0
+              ],
+              [
+                400.0,
+                1170.0
+              ],
+              [
+                290.0,
+                950.0
+              ],
+              [
+                285.0,
+                720.0
+              ],
+              [
+                360.0,
+                480.0
+              ],
+              [
+                510.0,
+                320.0
+              ],
+              [
+                720.0,
+                220.0
+              ],
+              [
+                960.0,
+                210.0
+              ],
+              [
+                1150.0,
+                260.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                725.0,
+                520.0
+              ],
+              [
+                775.0,
+                520.0
+              ],
+              [
+                835.0,
+                630.0
+              ],
+              [
+                765.0,
+                700.0
+              ],
+              [
+                735.0,
+                685.0
+              ],
+              [
+                780.0,
+                625.0
+              ],
+              [
+                725.0,
+                550.0
+              ]
+            ]
+          },
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                980.0,
+                1245.0
+              ],
+              [
+                1025.0,
+                1255.0
+              ],
+              [
+                1050.0,
+                1360.0
+              ],
+              [
+                1000.0,
+                1365.0
+              ],
+              [
+                975.0,
+                1285.0
+              ]
+            ]
+          }
+        ],
+        "boundary_note": "Fitted to the visible inner bonding boundary arcs along the top, upper-left, left, lower-left, and bottom-right inner rim; the right-side inner boundary is faint inside the outer halo and completed geometrically by the circle fit."
+      },
+      "result": {
+        "analysis_image": "008_03/gemini-4-neon/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1031393,
+        "visible_pixels": 1031393,
+        "missing_pixels": 0,
+        "search_pixels": 255196,
+        "conflict_pixels": 15097,
+        "dark_pixels": 42517,
+        "dark_percent": 4.122289,
+        "cohesive_area_ratio_percent": 4.122289,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 4.122289,
+          "expanded_percent": 4.30447
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 3,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 872.0,
+          "cy": 793.0,
+          "r": 573.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                1195.0,
+                320.0
+              ],
+              [
+                1120.0,
+                315.0
+              ],
+              [
+                1030.0,
+                295.0
+              ],
+              [
+                930.0,
+                285.0
+              ],
+              [
+                835.0,
+                285.0
+              ],
+              [
+                800.0,
+                320.0
+              ],
+              [
+                785.0,
+                415.0
+              ],
+              [
+                755.0,
+                485.0
+              ],
+              [
+                685.0,
+                520.0
+              ],
+              [
+                580.0,
+                535.0
+              ],
+              [
+                480.0,
+                565.0
+              ],
+              [
+                430.0,
+                655.0
+              ],
+              [
+                410.0,
+                775.0
+              ],
+              [
+                425.0,
+                905.0
+              ],
+              [
+                470.0,
+                1015.0
+              ],
+              [
+                545.0,
+                1095.0
+              ],
+              [
+                655.0,
+                1145.0
+              ],
+              [
+                780.0,
+                1170.0
+              ],
+              [
+                880.0,
+                1220.0
+              ],
+              [
+                955.0,
+                1280.0
+              ],
+              [
+                975.0,
+                1370.0
+              ],
+              [
+                800.0,
+                1380.0
+              ],
+              [
+                580.0,
+                1320.0
+              ],
+              [
+                400.0,
+                1170.0
+              ],
+              [
+                290.0,
+                950.0
+              ],
+              [
+                285.0,
+                720.0
+              ],
+              [
+                360.0,
+                480.0
+              ],
+              [
+                510.0,
+                320.0
+              ],
+              [
+                720.0,
+                220.0
+              ],
+              [
+                960.0,
+                210.0
+              ],
+              [
+                1160.0,
+                260.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                722.0,
+                512.0
+              ],
+              [
+                775.0,
+                512.0
+              ],
+              [
+                835.0,
+                630.0
+              ],
+              [
+                768.0,
+                708.0
+              ],
+              [
+                735.0,
+                692.0
+              ],
+              [
+                778.0,
+                625.0
+              ],
+              [
+                722.0,
+                548.0
+              ]
+            ]
+          },
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                978.0,
+                1245.0
+              ],
+              [
+                1025.0,
+                1255.0
+              ],
+              [
+                1052.0,
+                1360.0
+              ],
+              [
+                998.0,
+                1368.0
+              ],
+              [
+                974.0,
+                1285.0
+              ]
+            ]
+          },
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                800.0,
+                720.0
+              ],
+              [
+                960.0,
+                720.0
+              ],
+              [
+                1070.0,
+                950.0
+              ],
+              [
+                1060.0,
+                1240.0
+              ],
+              [
+                975.0,
+                1240.0
+              ],
+              [
+                955.0,
+                1275.0
+              ],
+              [
+                880.0,
+                1220.0
+              ],
+              [
+                780.0,
+                1170.0
+              ],
+              [
+                740.0,
+                1040.0
+              ],
+              [
+                770.0,
+                840.0
+              ]
+            ]
+          }
+        ],
+        "boundary_note": "Fitted to the visible inner bonding boundary arcs along the top, upper-left, left, lower-left, and bottom-right inner rim; the right-side inner boundary is faint inside the outer halo and completed geometrically by the circle fit."
+      },
+      "result": {
+        "analysis_image": "008_03/gemini-4-neon/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1031393,
+        "visible_pixels": 1031393,
+        "missing_pixels": 0,
+        "search_pixels": 259994,
+        "conflict_pixels": 157528,
+        "dark_pixels": 42780,
+        "dark_percent": 4.147788,
+        "cohesive_area_ratio_percent": 4.147788,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 4.147692,
+          "expanded_percent": 4.742421
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 4,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 872.0,
+          "cy": 793.0,
+          "r": 573.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                1195.0,
+                320.0
+              ],
+              [
+                1120.0,
+                315.0
+              ],
+              [
+                1030.0,
+                295.0
+              ],
+              [
+                930.0,
+                285.0
+              ],
+              [
+                835.0,
+                285.0
+              ],
+              [
+                800.0,
+                320.0
+              ],
+              [
+                785.0,
+                415.0
+              ],
+              [
+                755.0,
+                485.0
+              ],
+              [
+                685.0,
+                520.0
+              ],
+              [
+                580.0,
+                535.0
+              ],
+              [
+                480.0,
+                565.0
+              ],
+              [
+                430.0,
+                655.0
+              ],
+              [
+                410.0,
+                775.0
+              ],
+              [
+                425.0,
+                905.0
+              ],
+              [
+                470.0,
+                1015.0
+              ],
+              [
+                545.0,
+                1095.0
+              ],
+              [
+                655.0,
+                1145.0
+              ],
+              [
+                780.0,
+                1170.0
+              ],
+              [
+                880.0,
+                1220.0
+              ],
+              [
+                955.0,
+                1280.0
+              ],
+              [
+                975.0,
+                1370.0
+              ],
+              [
+                800.0,
+                1380.0
+              ],
+              [
+                580.0,
+                1320.0
+              ],
+              [
+                400.0,
+                1170.0
+              ],
+              [
+                290.0,
+                950.0
+              ],
+              [
+                285.0,
+                720.0
+              ],
+              [
+                360.0,
+                480.0
+              ],
+              [
+                510.0,
+                320.0
+              ],
+              [
+                720.0,
+                220.0
+              ],
+              [
+                960.0,
+                210.0
+              ],
+              [
+                1160.0,
+                260.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                722.0,
+                512.0
+              ],
+              [
+                775.0,
+                512.0
+              ],
+              [
+                835.0,
+                630.0
+              ],
+              [
+                768.0,
+                708.0
+              ],
+              [
+                735.0,
+                692.0
+              ],
+              [
+                778.0,
+                625.0
+              ],
+              [
+                722.0,
+                548.0
+              ]
+            ]
+          },
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                978.0,
+                1245.0
+              ],
+              [
+                1025.0,
+                1255.0
+              ],
+              [
+                1052.0,
+                1360.0
+              ],
+              [
+                998.0,
+                1368.0
+              ],
+              [
+                974.0,
+                1285.0
+              ]
+            ]
+          },
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                800.0,
+                720.0
+              ],
+              [
+                960.0,
+                720.0
+              ],
+              [
+                1070.0,
+                950.0
+              ],
+              [
+                1060.0,
+                1235.0
+              ],
+              [
+                970.0,
+                1235.0
+              ],
+              [
+                955.0,
+                1268.0
+              ],
+              [
+                882.0,
+                1215.0
+              ],
+              [
+                784.0,
+                1165.0
+              ],
+              [
+                740.0,
+                1040.0
+              ],
+              [
+                770.0,
+                840.0
+              ]
+            ]
+          }
+        ],
+        "boundary_note": "Fitted to the visible inner bonding boundary arcs along the top, upper-left, left, lower-left, and bottom-right inner rim; the right-side inner boundary is faint inside the outer halo and completed geometrically by the circle fit."
+      },
+      "result": {
+        "analysis_image": "008_03/gemini-4-neon/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1031393,
+        "visible_pixels": 1031393,
+        "missing_pixels": 0,
+        "search_pixels": 259994,
+        "conflict_pixels": 155368,
+        "dark_pixels": 42780,
+        "dark_percent": 4.147788,
+        "cohesive_area_ratio_percent": 4.147788,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 4.147788,
+          "expanded_percent": 4.734374
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

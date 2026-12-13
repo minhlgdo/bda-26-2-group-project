@@ -1,0 +1,244 @@
+{
+  "image": "011_02_augmented_rot180.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "few-shot-augmented",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-13T01:57:15",
+  "elapsed_s": 99.4971572909999,
+  "requests": 4,
+  "input_tokens": 86136,
+  "output_tokens": 4258,
+  "result": {
+    "sample": "011",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "011_02_augmented_rot180.png",
+    "analysis_image": "011_02_augmented_rot180/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1286445,
+    "visible_pixels": 1286445,
+    "dark_pixels": 195379,
+    "dark_percent": 15.187513,
+    "cohesive_area_ratio_percent": 15.187513,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": 15.187513,
+      "expanded_percent": 16.562776
+    },
+    "roi_rationale": "B is the inner resin-button boundary: the full bonding line is visible on all four sides (top arc ~y=90, bottom arc ~y=1390, left ~x=55, right ~x=1320), fitted as an ellipse (cx=690, cy=740, rx=630, ry=650); the large outer circle of the mount was excluded. Reference brightness patches: the dark mottled upper-left band (e.g. around x=400-700, y=300-600) shows dense dark elongated features consistent with residual-resin candidates, while the smoother central/lower-right surface (e.g. around x=800-1000, y=900-1100) is a brighter exposed-ceramic candidate. Search area S is therefore the upper-left dark-textured band inside B (polygon spanning roughly x=120-1100, y=100-760), trimmed against the bonding rim; the smooth bright lower/central surface and the large dark hole at the right rim (~1200, 740) were excluded from S. A cluster of isolated dark spots on the otherwise bright surface near (830, 960) was treated as a conflicting region: conservative reading excludes it, expanded reading includes it if its pixels meet T=114.",
+    "review_locations": [
+      "Conflicting dark-spot cluster near (830, 960): isolated spots on bright smooth surface - residual resin or debris/pores?",
+      "Upper edge of S where the mottled texture meets the bonding rim (x~450-1000, y~100-260)",
+      "Lower-right transition between the dark textured band and the smooth bright surface (~y=600-760)",
+      "Large dark hole at the right bonding rim (~1200, 740), excluded from S as a void rather than residual resin"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"011\", \"cylinder\": \"02\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"011_02_augmented_rot180.png\", \"analysis_image\": \"011_02_augmented_rot180/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 1286445, \"visible_pixels\": 1286445, \"dark_pixels\": 195379, \"dark_percent\": 15.187513, \"cohesive_area_ratio_percent\": 15.187513, \"label\": 1, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": 15.187513, \"expanded_percent\": 16.562776}, \"roi_rationale\": \"B is the inner resin-button boundary: the full bonding line is visible on all four sides (top arc ~y=90, bottom arc ~y=1390, left ~x=55, right ~x=1320), fitted as an ellipse (cx=690, cy=740, rx=630, ry=650); the large outer circle of the mount was excluded. Reference brightness patches: the dark mottled upper-left band (e.g. around x=400-700, y=300-600) shows dense dark elongated features consistent with residual-resin candidates, while the smoother central/lower-right surface (e.g. around x=800-1000, y=900-1100) is a brighter exposed-ceramic candidate. Search area S is therefore the upper-left dark-textured band inside B (polygon spanning roughly x=120-1100, y=100-760), trimmed against the bonding rim; the smooth bright lower/central surface and the large dark hole at the right rim (~1200, 740) were excluded from S. A cluster of isolated dark spots on the otherwise bright surface near (830, 960) was treated as a conflicting region: conservative reading excludes it, expanded reading includes it if its pixels meet T=114.\", \"review_locations\": [\"Conflicting dark-spot cluster near (830, 960): isolated spots on bright smooth surface - residual resin or debris/pores?\", \"Upper edge of S where the mottled texture meets the bonding rim (x~450-1000, y~100-260)\", \"Lower-right transition between the dark textured band and the smooth bright surface (~y=600-760)\", \"Large dark hole at the right bonding rim (~1200, 740), excluded from S as a void rather than residual resin\"]}",
+  "analysis_dir": "results/few-shot-augmented/011_02_augmented_rot180/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 690.0,
+          "cy": 740.0,
+          "rx": 630.0,
+          "ry": 650.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                120.0,
+                450.0
+              ],
+              [
+                200.0,
+                200.0
+              ],
+              [
+                450.0,
+                110.0
+              ],
+              [
+                750.0,
+                100.0
+              ],
+              [
+                1000.0,
+                190.0
+              ],
+              [
+                1100.0,
+                400.0
+              ],
+              [
+                1000.0,
+                570.0
+              ],
+              [
+                720.0,
+                700.0
+              ],
+              [
+                420.0,
+                760.0
+              ],
+              [
+                180.0,
+                650.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "circle",
+            "cx": 830.0,
+            "cy": 960.0,
+            "r": 160.0
+          }
+        ],
+        "boundary_note": "Full inner bonding boundary visible on all sides (top arc ~y=90, bottom arc ~y=1390, left ~x=55, right ~x=1320); ellipse fitted to these four visible arcs. No cropping of the bonded area by the image edge, so missing area M is nil."
+      },
+      "result": {
+        "analysis_image": "011_02_augmented_rot180/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1286445,
+        "visible_pixels": 1286445,
+        "missing_pixels": 0,
+        "search_pixels": 463567,
+        "conflict_pixels": 80381,
+        "dark_pixels": 195379,
+        "dark_percent": 15.187513,
+        "cohesive_area_ratio_percent": 15.187513,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 15.187513,
+          "expanded_percent": 16.562776
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 690.0,
+          "cy": 740.0,
+          "rx": 630.0,
+          "ry": 650.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                120.0,
+                450.0
+              ],
+              [
+                200.0,
+                200.0
+              ],
+              [
+                450.0,
+                110.0
+              ],
+              [
+                750.0,
+                100.0
+              ],
+              [
+                1000.0,
+                190.0
+              ],
+              [
+                1100.0,
+                400.0
+              ],
+              [
+                1000.0,
+                570.0
+              ],
+              [
+                720.0,
+                700.0
+              ],
+              [
+                420.0,
+                760.0
+              ],
+              [
+                180.0,
+                650.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "circle",
+            "cx": 830.0,
+            "cy": 960.0,
+            "r": 160.0
+          }
+        ],
+        "boundary_note": "Full inner bonding boundary visible on all sides (top arc ~y=90, bottom arc ~y=1390, left ~x=55, right ~x=1320); ellipse fitted to these four visible arcs. No cropping of the bonded area by the image edge, so missing area M is nil. S covers the dark mottled residual-resin candidate band in the upper-left of the button, trimmed at the bonding rim; the smoother brighter lower/central surface and the dark hole at the right rim were left out of S."
+      },
+      "result": {
+        "analysis_image": "011_02_augmented_rot180/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1286445,
+        "visible_pixels": 1286445,
+        "missing_pixels": 0,
+        "search_pixels": 463567,
+        "conflict_pixels": 80381,
+        "dark_pixels": 195379,
+        "dark_percent": 15.187513,
+        "cohesive_area_ratio_percent": 15.187513,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 15.187513,
+          "expanded_percent": 16.562776
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

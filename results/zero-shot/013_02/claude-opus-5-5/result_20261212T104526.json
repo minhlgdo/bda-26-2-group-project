@@ -1,0 +1,388 @@
+{
+  "image": "013_02.png",
+  "model": "claude-opus-5-5",
+  "variant": "zero-shot",
+  "example_images": [],
+  "started_at": "2026-12-12T10:45:26",
+  "elapsed_s": 55.80023716700089,
+  "requests": 3,
+  "input_tokens": 43183,
+  "output_tokens": 3181,
+  "result": {
+    "sample": "013",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "013_02.png",
+    "analysis_image": "013_02/claude-opus-5-5/overlay.png",
+    "circle_pixels": 1188283,
+    "visible_pixels": 1188283,
+    "dark_pixels": 43699,
+    "dark_percent": 3.677491,
+    "cohesive_area_ratio_percent": 3.677491,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "The bonded area B is a polygon traced along the visible fracture-surface edge: the top at y≈120, the left at x≈168, the right at x≈1325 and the bottom at y≈1415. The large outer circle arc in the lower left (y≈1700) and the smooth band outside the button were left out. The first attempt used an ellipse that took in the outer band and ran off the bottom of the image, so I replaced it with this polygon. The whole surface is visible, so nothing is counted as missing. Residual-resin reference: the darker grey zone on the lower right, around (1100,900), which has scattered dark pits. Exposed-zirconia reference: the brighter, evenly textured upper-left and central surface, around (600,450), and the band-ridged lower-left area. I set S as the lower-right darker zone. It runs from a diagonal boundary near (820,800) to (1250,620) down to the bottom-right edge of B, and includes the debris and flake area near (870,1250). Only pixels with grey value ≤114 inside S were counted as C. Most of these are linear and point-like dark areas next to bright rims.",
+    "review_locations": [
+      "Diagonal boundary of the darker zone, from (820,800) to (1250,620): check where S should start",
+      "Dark flake and debris cluster near (840–930, 1130–1330), inside S",
+      "Dark band along the bottom edge near (600–820, 1270–1310), left outside S; it may be residual resin",
+      "Triangular fragment near (880,260) at the top, left outside S",
+      "Exact lower-right boundary of B between (1300,1050) and (980,1395), where it meets the smooth outer band"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"013\",\"cylinder\":\"02\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"013_02.png\",\"analysis_image\":\"013_02/claude-opus-5-5/overlay.png\",\"circle_pixels\":1188283,\"visible_pixels\":1188283,\"dark_pixels\":43699,\"dark_percent\":3.677491,\"cohesive_area_ratio_percent\":3.677491,\"label\":1,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":null,\"expanded_percent\":null},\"roi_rationale\":\"The bonded area B is a polygon traced along the visible fracture-surface edge: the top at y≈120, the left at x≈168, the right at x≈1325 and the bottom at y≈1415. The large outer circle arc in the lower left (y≈1700) and the smooth band outside the button were left out. The first attempt used an ellipse that took in the outer band and ran off the bottom of the image, so I replaced it with this polygon. The whole surface is visible, so nothing is counted as missing. Residual-resin reference: the darker grey zone on the lower right, around (1100,900), which has scattered dark pits. Exposed-zirconia reference: the brighter, evenly textured upper-left and central surface, around (600,450), and the band-ridged lower-left area. I set S as the lower-right darker zone. It runs from a diagonal boundary near (820,800) to (1250,620) down to the bottom-right edge of B, and includes the debris and flake area near (870,1250). Only pixels with grey value ≤114 inside S were counted as C. Most of these are linear and point-like dark areas next to bright rims.\",\"review_locations\":[\"Diagonal boundary of the darker zone, from (820,800) to (1250,620): check where S should start\",\"Dark flake and debris cluster near (840–930, 1130–1330), inside S\",\"Dark band along the bottom edge near (600–820, 1270–1310), left outside S; it may be residual resin\",\"Triangular fragment near (880,260) at the top, left outside S\",\"Exact lower-right boundary of B between (1300,1050) and (980,1395), where it meets the smooth outer band\"]}",
+  "analysis_dir": "results/zero-shot/013_02/claude-opus-5-5",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 748.0,
+          "cy": 920.0,
+          "rx": 580.0,
+          "ry": 800.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                820.0,
+                800.0
+              ],
+              [
+                950.0,
+                700.0
+              ],
+              [
+                1100.0,
+                640.0
+              ],
+              [
+                1250.0,
+                620.0
+              ],
+              [
+                1300.0,
+                750.0
+              ],
+              [
+                1320.0,
+                950.0
+              ],
+              [
+                1300.0,
+                1150.0
+              ],
+              [
+                1230.0,
+                1350.0
+              ],
+              [
+                1100.0,
+                1550.0
+              ],
+              [
+                950.0,
+                1680.0
+              ],
+              [
+                750.0,
+                1715.0
+              ],
+              [
+                600.0,
+                1690.0
+              ],
+              [
+                480.0,
+                1620.0
+              ],
+              [
+                600.0,
+                1560.0
+              ],
+              [
+                800.0,
+                1450.0
+              ],
+              [
+                850.0,
+                1200.0
+              ],
+              [
+                800.0,
+                1000.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Ellipse fitted to the visible top arc (y~120), left arc (x~165), right arc (x~1325) and bottom arc (y~1720); the large outer arc at the lower left was left out."
+      },
+      "result": {
+        "analysis_image": "013_02/claude-opus-5-5/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1457641,
+        "visible_pixels": 1364170,
+        "missing_pixels": 93471,
+        "search_pixels": 392054,
+        "conflict_pixels": 0,
+        "dark_pixels": 43883,
+        "dark_percent": 3.216828,
+        "cohesive_area_ratio_percent": 3.216828,
+        "label": 1,
+        "calculation_method": "estimated from visible-area ratio",
+        "occlusion_ratio_percent": 6.412484,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "polygon",
+          "points": [
+            [
+              455.0,
+              160.0
+            ],
+            [
+              600.0,
+              120.0
+            ],
+            [
+              780.0,
+              125.0
+            ],
+            [
+              900.0,
+              175.0
+            ],
+            [
+              1050.0,
+              210.0
+            ],
+            [
+              1180.0,
+              280.0
+            ],
+            [
+              1245.0,
+              380.0
+            ],
+            [
+              1250.0,
+              480.0
+            ],
+            [
+              1290.0,
+              600.0
+            ],
+            [
+              1320.0,
+              720.0
+            ],
+            [
+              1325.0,
+              880.0
+            ],
+            [
+              1310.0,
+              1020.0
+            ],
+            [
+              1270.0,
+              1150.0
+            ],
+            [
+              1200.0,
+              1260.0
+            ],
+            [
+              1100.0,
+              1340.0
+            ],
+            [
+              980.0,
+              1395.0
+            ],
+            [
+              820.0,
+              1415.0
+            ],
+            [
+              650.0,
+              1395.0
+            ],
+            [
+              500.0,
+              1330.0
+            ],
+            [
+              380.0,
+              1240.0
+            ],
+            [
+              280.0,
+              1120.0
+            ],
+            [
+              220.0,
+              1000.0
+            ],
+            [
+              180.0,
+              880.0
+            ],
+            [
+              168.0,
+              720.0
+            ],
+            [
+              190.0,
+              560.0
+            ],
+            [
+              240.0,
+              440.0
+            ],
+            [
+              320.0,
+              400.0
+            ],
+            [
+              380.0,
+              290.0
+            ],
+            [
+              410.0,
+              230.0
+            ]
+          ]
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                820.0,
+                800.0
+              ],
+              [
+                950.0,
+                700.0
+              ],
+              [
+                1100.0,
+                640.0
+              ],
+              [
+                1250.0,
+                620.0
+              ],
+              [
+                1300.0,
+                750.0
+              ],
+              [
+                1320.0,
+                950.0
+              ],
+              [
+                1300.0,
+                1050.0
+              ],
+              [
+                1265.0,
+                1150.0
+              ],
+              [
+                1195.0,
+                1255.0
+              ],
+              [
+                1095.0,
+                1335.0
+              ],
+              [
+                975.0,
+                1390.0
+              ],
+              [
+                820.0,
+                1410.0
+              ],
+              [
+                800.0,
+                1300.0
+              ],
+              [
+                840.0,
+                1150.0
+              ],
+              [
+                800.0,
+                1000.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Polygon traced along the visible fracture-surface edge all the way round (top edge at y~120, left at x~168, right at x~1325, bottom at y~1415); the outer circle arc at the lower left (y~1700) was left out."
+      },
+      "result": {
+        "analysis_image": "013_02/claude-opus-5-5/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1188283,
+        "visible_pixels": 1188283,
+        "missing_pixels": 0,
+        "search_pixels": 312707,
+        "conflict_pixels": 0,
+        "dark_pixels": 43699,
+        "dark_percent": 3.677491,
+        "cohesive_area_ratio_percent": 3.677491,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "image": "025_01.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "few-shot",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-12T00:43:43",
+  "elapsed_s": 86.41006320799352,
+  "requests": 3,
+  "input_tokens": 63846,
+  "output_tokens": 3180,
+  "result": {
+    "sample": "025",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "025_01.png",
+    "analysis_image": "025_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1075105,
+    "visible_pixels": 1075105,
+    "dark_pixels": 105427,
+    "dark_percent": 9.806205,
+    "cohesive_area_ratio_percent": 9.806205,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "B was fitted as a circle (centre ~765,800; r~585 px) to the observable inner bonding-edge arcs: the rough inner rim at the top (y~200), the jagged cracked rim on the right (x~1290), the dark boundary line at the bottom (y~1390) and the inner edge on the left (x~200); the larger outer circle (x~110-1410) was excluded. Reference-patch reading: the upper/central region is a rough, pitted, medium-grey surface with abundant fine dark pits and linear dark crack traces (residual-resin candidate), whereas the lower-left and lower regions are a smoother, brighter, uniformly speckled surface consistent with exposed zirconia (like the excluded smooth zones in examples 1-3). S was therefore drawn as a polygon covering only the rough resin region inside B (roughly y 190-1010, x 270-1290), excluding the smooth zirconia area in the lower-left/centre and the peeled flake at lower right. Within S, all pixels with grey value <= 114 (dark pits, crack lines and band-shaped dark traces) were counted as cohesive failure; the rest of S is shown light blue.",
+    "review_locations": [
+      "Boundary between the rough resin region and the smooth zirconia surface, running diagonally from ~(300,850) to ~(1150,950) - confirm no residual resin remains on the smooth side",
+      "Dark jagged crack band along the right rim (x~1200-1330, y~550-1000) and the detached flake region at lower right (~(1000-1300, 1150-1330)) - these lie partly outside S and were not counted",
+      "Dark linear crack at upper left (~300-450, 250-420) inside S is counted as cohesive failure"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"025\", \"cylinder\": \"01\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"025_01.png\", \"analysis_image\": \"025_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 1075105, \"visible_pixels\": 1075105, \"dark_pixels\": 105427, \"dark_percent\": 9.806205, \"cohesive_area_ratio_percent\": 9.806205, \"label\": 1, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": null, \"expanded_percent\": null}, \"roi_rationale\": \"B was fitted as a circle (centre ~765,800; r~585 px) to the observable inner bonding-edge arcs: the rough inner rim at the top (y~200), the jagged cracked rim on the right (x~1290), the dark boundary line at the bottom (y~1390) and the inner edge on the left (x~200); the larger outer circle (x~110-1410) was excluded. Reference-patch reading: the upper/central region is a rough, pitted, medium-grey surface with abundant fine dark pits and linear dark crack traces (residual-resin candidate), whereas the lower-left and lower regions are a smoother, brighter, uniformly speckled surface consistent with exposed zirconia (like the excluded smooth zones in examples 1-3). S was therefore drawn as a polygon covering only the rough resin region inside B (roughly y 190-1010, x 270-1290), excluding the smooth zirconia area in the lower-left/centre and the peeled flake at lower right. Within S, all pixels with grey value <= 114 (dark pits, crack lines and band-shaped dark traces) were counted as cohesive failure; the rest of S is shown light blue.\", \"review_locations\": [\"Boundary between the rough resin region and the smooth zirconia surface, running diagonally from ~(300,850) to ~(1150,950) - confirm no residual resin remains on the smooth side\", \"Dark jagged crack band along the right rim (x~1200-1330, y~550-1000) and the detached flake region at lower right (~(1000-1300, 1150-1330)) - these lie partly outside S and were not counted\", \"Dark linear crack at upper left (~300-450, 250-420) inside S is counted as cohesive failure\"]}",
+  "analysis_dir": "results/few-shot/025_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 765.0,
+          "cy": 800.0,
+          "r": 585.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                300.0,
+                320.0
+              ],
+              [
+                560.0,
+                200.0
+              ],
+              [
+                900.0,
+                190.0
+              ],
+              [
+                1180.0,
+                280.0
+              ],
+              [
+                1290.0,
+                560.0
+              ],
+              [
+                1270.0,
+                900.0
+              ],
+              [
+                1000.0,
+                1010.0
+              ],
+              [
+                640.0,
+                990.0
+              ],
+              [
+                380.0,
+                850.0
+              ],
+              [
+                270.0,
+                620.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "025_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1075105,
+        "visible_pixels": 1075105,
+        "missing_pixels": 0,
+        "search_pixels": 643863,
+        "conflict_pixels": 0,
+        "dark_pixels": 105427,
+        "dark_percent": 9.806205,
+        "cohesive_area_ratio_percent": 9.806205,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 765.0,
+          "cy": 800.0,
+          "r": 585.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                300.0,
+                320.0
+              ],
+              [
+                560.0,
+                200.0
+              ],
+              [
+                900.0,
+                190.0
+              ],
+              [
+                1180.0,
+                280.0
+              ],
+              [
+                1290.0,
+                560.0
+              ],
+              [
+                1270.0,
+                900.0
+              ],
+              [
+                1000.0,
+                1010.0
+              ],
+              [
+                640.0,
+                990.0
+              ],
+              [
+                380.0,
+                850.0
+              ],
+              [
+                270.0,
+                620.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "025_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1075105,
+        "visible_pixels": 1075105,
+        "missing_pixels": 0,
+        "search_pixels": 643863,
+        "conflict_pixels": 0,
+        "dark_pixels": 105427,
+        "dark_percent": 9.806205,
+        "cohesive_area_ratio_percent": 9.806205,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

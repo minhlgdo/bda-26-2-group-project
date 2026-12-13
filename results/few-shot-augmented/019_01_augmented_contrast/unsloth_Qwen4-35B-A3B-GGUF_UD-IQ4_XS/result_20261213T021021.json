@@ -1,0 +1,266 @@
+{
+  "image": "019_01_augmented_contrast.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "few-shot-augmented",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-13T02:10:21",
+  "elapsed_s": 79.95592758299972,
+  "requests": 3,
+  "input_tokens": 63219,
+  "output_tokens": 2875,
+  "result": {
+    "sample": "019",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "019_01_augmented_contrast.png",
+    "analysis_image": "019_01_augmented_contrast/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1075105,
+    "visible_pixels": 1075105,
+    "dark_pixels": 102302,
+    "dark_percent": 9.515536,
+    "cohesive_area_ratio_percent": 9.515536,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "Total bonded area B was taken as a circle (centre ~775,895 px; r ~585 px) fitted to the visible resin-button edge (top, left and bottom arcs); the button is fully inside the frame, so no missing area M. The search area S was chosen from the BSE contrast: the upper half of the button and the mottled dark patch on the mid-left (approx. x 250-560, y 600-850) are darker, irregular and speckled — consistent with residual-resin candidates — whereas the lower and right-lower portions are a uniform bright grey texture consistent with exposed zirconia and were excluded from S. Within S, pixels of original grey value <= 114 (T = 114) were counted as cohesive-failure region C; these correspond to the dark elongated streaks and linear dark marks visible against the brighter resin background inside S.",
+    "review_locations": [
+      "Boundary of the search area along the diagonal transition between the dark upper region and the bright lower region (approx. y 750-870, x 600-1000)",
+      "Dark mottled patch on the mid-left (approx. x 250-560, y 600-850), included in S because its darkness resembles residual resin but its morphology differs from the upper streaky region",
+      "Resin flap/lip protruding beyond the fitted circle at the bottom-right (approx. x 1150-1350, y 1250-1450) — excluded from B as edge irregularity rather than bonded interface"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"019\", \"cylinder\": \"01\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"019_01_augmented_contrast.png\", \"analysis_image\": \"019_01_augmented_contrast/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 1075105, \"visible_pixels\": 1075105, \"dark_pixels\": 102302, \"dark_percent\": 9.515536, \"cohesive_area_ratio_percent\": 9.515536, \"label\": 1, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": null, \"expanded_percent\": null}, \"roi_rationale\": \"Total bonded area B was taken as a circle (centre ~775,895 px; r ~585 px) fitted to the visible resin-button edge (top, left and bottom arcs); the button is fully inside the frame, so no missing area M. The search area S was chosen from the BSE contrast: the upper half of the button and the mottled dark patch on the mid-left (approx. x 250-560, y 600-850) are darker, irregular and speckled — consistent with residual-resin candidates — whereas the lower and right-lower portions are a uniform bright grey texture consistent with exposed zirconia and were excluded from S. Within S, pixels of original grey value <= 114 (T = 114) were counted as cohesive-failure region C; these correspond to the dark elongated streaks and linear dark marks visible against the brighter resin background inside S.\", \"review_locations\": [\"Boundary of the search area along the diagonal transition between the dark upper region and the bright lower region (approx. y 750-870, x 600-1000)\", \"Dark mottled patch on the mid-left (approx. x 250-560, y 600-850), included in S because its darkness resembles residual resin but its morphology differs from the upper streaky region\", \"Resin flap/lip protruding beyond the fitted circle at the bottom-right (approx. x 1150-1350, y 1250-1450) — excluded from B as edge irregularity rather than bonded interface\"]}",
+  "analysis_dir": "results/few-shot-augmented/019_01_augmented_contrast/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 775.0,
+          "cy": 895.0,
+          "r": 585.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                300.0,
+                470.0
+              ],
+              [
+                430.0,
+                330.0
+              ],
+              [
+                700.0,
+                300.0
+              ],
+              [
+                1000.0,
+                310.0
+              ],
+              [
+                1260.0,
+                420.0
+              ],
+              [
+                1310.0,
+                560.0
+              ],
+              [
+                1180.0,
+                700.0
+              ],
+              [
+                980.0,
+                870.0
+              ],
+              [
+                760.0,
+                800.0
+              ],
+              [
+                520.0,
+                720.0
+              ],
+              [
+                360.0,
+                620.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "019_01_augmented_contrast/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1075105,
+        "visible_pixels": 1075105,
+        "missing_pixels": 0,
+        "search_pixels": 347775,
+        "conflict_pixels": 0,
+        "dark_pixels": 92150,
+        "dark_percent": 8.571256,
+        "cohesive_area_ratio_percent": 8.571256,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 775.0,
+          "cy": 895.0,
+          "r": 585.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                300.0,
+                470.0
+              ],
+              [
+                430.0,
+                330.0
+              ],
+              [
+                700.0,
+                300.0
+              ],
+              [
+                1000.0,
+                310.0
+              ],
+              [
+                1260.0,
+                420.0
+              ],
+              [
+                1310.0,
+                560.0
+              ],
+              [
+                1180.0,
+                700.0
+              ],
+              [
+                980.0,
+                870.0
+              ],
+              [
+                760.0,
+                800.0
+              ],
+              [
+                600.0,
+                740.0
+              ],
+              [
+                560.0,
+                850.0
+              ],
+              [
+                300.0,
+                840.0
+              ],
+              [
+                250.0,
+                620.0
+              ]
+            ]
+          },
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                250.0,
+                600.0
+              ],
+              [
+                560.0,
+                600.0
+              ],
+              [
+                560.0,
+                850.0
+              ],
+              [
+                300.0,
+                840.0
+              ],
+              [
+                250.0,
+                620.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "019_01_augmented_contrast/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1075105,
+        "visible_pixels": 1075105,
+        "missing_pixels": 0,
+        "search_pixels": 406209,
+        "conflict_pixels": 0,
+        "dark_pixels": 102302,
+        "dark_percent": 9.515536,
+        "cohesive_area_ratio_percent": 9.515536,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

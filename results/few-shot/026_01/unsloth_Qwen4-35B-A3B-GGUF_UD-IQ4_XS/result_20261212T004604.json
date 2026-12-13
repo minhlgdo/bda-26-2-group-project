@@ -1,0 +1,100 @@
+{
+  "image": "026_01.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "few-shot",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-12T00:46:04",
+  "elapsed_s": 65.27939770800003,
+  "requests": 2,
+  "input_tokens": 38720,
+  "output_tokens": 2466,
+  "result": {
+    "sample": "026",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "026_01.png",
+    "analysis_image": "026_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 849453,
+    "visible_pixels": 849453,
+    "dark_pixels": 40333,
+    "dark_percent": 4.748114,
+    "cohesive_area_ratio_percent": 4.748114,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "B was fitted as a circle to the visible inner bonding arcs (upper dark interface arc ~ (700,240)-(1300,300), left arc near x~290/y 600-950, lower arc near y~1250-1300); the large jagged outer button edge was excluded. Within B the surface is bright, fairly uniform grey (background ~150-180), consistent with an exposed-zirconia-dominated interface, and contains a speckled darker region in the upper-left/upper-central part that is darker but still mostly above T. Following the study basis (dark = residual-resin candidate, bright = exposed zirconia), the entire inner bonded surface was taken as the search area S so that all linear, band-shaped and speckled dark features (pits, voids, dark specks adjacent to bright areas) were tested against the fixed threshold T = 114. Pixels <= 114 within S were counted as cohesive failure C.",
+    "review_locations": [
+      "Upper-central dark speckled band around (820-900, 250-500): highest density of sub-threshold pixels; verify whether these are resin remnants or deep pits in zirconia",
+      "Left edge of B near (300-380, 550-1000): dark linear/crevice-like features along the fitted boundary",
+      "Lower-left dark cluster near (450-480, 1130-1160) and scattered dark specks near (560-680, 1080-1220)",
+      "Fit of the inner bonding boundary on the right side (x~1250-1300): if the true interface lies further out, the denominator and ratio would change"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"026\", \"cylinder\": \"01\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"026_01.png\", \"analysis_image\": \"026_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 849453, \"visible_pixels\": 849453, \"dark_pixels\": 40333, \"dark_percent\": 4.748114, \"cohesive_area_ratio_percent\": 4.748114, \"label\": 1, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": null, \"expanded_percent\": null}, \"roi_rationale\": \"B was fitted as a circle to the visible inner bonding arcs (upper dark interface arc ~ (700,240)-(1300,300), left arc near x~290/y 600-950, lower arc near y~1250-1300); the large jagged outer button edge was excluded. Within B the surface is bright, fairly uniform grey (background ~150-180), consistent with an exposed-zirconia-dominated interface, and contains a speckled darker region in the upper-left/upper-central part that is darker but still mostly above T. Following the study basis (dark = residual-resin candidate, bright = exposed zirconia), the entire inner bonded surface was taken as the search area S so that all linear, band-shaped and speckled dark features (pits, voids, dark specks adjacent to bright areas) were tested against the fixed threshold T = 114. Pixels <= 114 within S were counted as cohesive failure C.\", \"review_locations\": [\"Upper-central dark speckled band around (820-900, 250-500): highest density of sub-threshold pixels; verify whether these are resin remnants or deep pits in zirconia\", \"Left edge of B near (300-380, 550-1000): dark linear/crevice-like features along the fitted boundary\", \"Lower-left dark cluster near (450-480, 1130-1160) and scattered dark specks near (560-680, 1080-1220)\", \"Fit of the inner bonding boundary on the right side (x~1250-1300): if the true interface lies further out, the denominator and ratio would change\"]}",
+  "analysis_dir": "results/few-shot/026_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 790.0,
+          "cy": 770.0,
+          "r": 520.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 790.0,
+            "cy": 770.0,
+            "r": 520.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Boundary fitted to observable inner arcs: upper arc from ~(700,240) to ~(1300,300) (dark line arc), left arc near x~290 at y~600-950, and lower arc near y~1250-1300 between x~600-1150. Full inner circle reconstructed; outer jagged button edge excluded."
+      },
+      "result": {
+        "analysis_image": "026_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 849453,
+        "visible_pixels": 849453,
+        "missing_pixels": 0,
+        "search_pixels": 849453,
+        "conflict_pixels": 0,
+        "dark_pixels": 40333,
+        "dark_percent": 4.748114,
+        "cohesive_area_ratio_percent": 4.748114,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

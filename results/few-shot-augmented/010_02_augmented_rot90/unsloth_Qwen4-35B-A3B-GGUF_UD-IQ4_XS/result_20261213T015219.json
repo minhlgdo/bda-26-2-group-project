@@ -1,0 +1,103 @@
+{
+  "image": "010_02_augmented_rot90.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "few-shot-augmented",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-13T01:52:19",
+  "elapsed_s": 58.87150641600056,
+  "requests": 2,
+  "input_tokens": 38587,
+  "output_tokens": 2092,
+  "result": {
+    "sample": "010",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "010_02_augmented_rot90.png",
+    "analysis_image": "010_02_augmented_rot90/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1313771,
+    "visible_pixels": 1313771,
+    "dark_pixels": 83507,
+    "dark_percent": 6.356283,
+    "cohesive_area_ratio_percent": 6.356283,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "The inner bonding boundary of the resin button is fully visible as an irregular rim; an ellipse (centre ~887,700; rx 615, ry 680) was fitted to the observable left, right, top and bottom arcs. Reference-patch comparison: the smooth mid-grey plateau in the button centre (e.g. around 1000,450, grey mostly >114 with only sparse dark pits) reads as exposed/smooth surface, whereas the lower-left patch around (655,1020) shows the dense, coarse dark elongated-pit texture characteristic of residual resin with cohesive failure (as in reference examples 007_01 and 012_01). The search area S was therefore set to that dense dark-textured patch (ellipse centre 655,1020, rx 235, ry 265), which lies entirely inside B; within S all pixels with original grey value <=114 were counted as cohesive failure C. No region gave conflicting include/exclude evidence strong enough to warrant a conflict pair.",
+    "review_locations": [
+      "Central smooth region around (1000,450) to (1200,700): confirm it is exposed/smooth surface rather than resin, since it contains only sparse dark pits",
+      "Upper speckled band along the boundary around (900,250)-(1200,250): dark elongated features could be resin remnants if this band were included in S",
+      "Boundary rim at bottom around (850,1250)-(1050,1300): dark debris band just inside the yellow line was excluded from S"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"010\", \"cylinder\": \"02\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"010_02_augmented_rot90.png\", \"analysis_image\": \"010_02_augmented_rot90/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 1313771, \"visible_pixels\": 1313771, \"dark_pixels\": 83507, \"dark_percent\": 6.356283, \"cohesive_area_ratio_percent\": 6.356283, \"label\": 1, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": null, \"expanded_percent\": null}, \"roi_rationale\": \"The inner bonding boundary of the resin button is fully visible as an irregular rim; an ellipse (centre ~887,700; rx 615, ry 680) was fitted to the observable left, right, top and bottom arcs. Reference-patch comparison: the smooth mid-grey plateau in the button centre (e.g. around 1000,450, grey mostly >114 with only sparse dark pits) reads as exposed/smooth surface, whereas the lower-left patch around (655,1020) shows the dense, coarse dark elongated-pit texture characteristic of residual resin with cohesive failure (as in reference examples 007_01 and 012_01). The search area S was therefore set to that dense dark-textured patch (ellipse centre 655,1020, rx 235, ry 265), which lies entirely inside B; within S all pixels with original grey value <=114 were counted as cohesive failure C. No region gave conflicting include/exclude evidence strong enough to warrant a conflict pair.\", \"review_locations\": [\"Central smooth region around (1000,450) to (1200,700): confirm it is exposed/smooth surface rather than resin, since it contains only sparse dark pits\", \"Upper speckled band along the boundary around (900,250)-(1200,250): dark elongated features could be resin remnants if this band were included in S\", \"Boundary rim at bottom around (850,1250)-(1050,1300): dark debris band just inside the yellow line was excluded from S\"]}",
+  "analysis_dir": "results/few-shot-augmented/010_02_augmented_rot90/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 887.0,
+          "cy": 700.0,
+          "rx": 615.0,
+          "ry": 680.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 655.0,
+            "cy": 1020.0,
+            "rx": 235.0,
+            "ry": 265.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "010_02_augmented_rot90/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1313771,
+        "visible_pixels": 1313771,
+        "missing_pixels": 0,
+        "search_pixels": 195609,
+        "conflict_pixels": 0,
+        "dark_pixels": 83507,
+        "dark_percent": 6.356283,
+        "cohesive_area_ratio_percent": 6.356283,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

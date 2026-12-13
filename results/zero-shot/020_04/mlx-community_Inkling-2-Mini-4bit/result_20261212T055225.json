@@ -1,0 +1,178 @@
+{
+  "image": "020_04.png",
+  "model": "mlx-community/Inkling-2-Mini-4bit",
+  "variant": "zero-shot",
+  "example_images": [],
+  "started_at": "2026-12-12T05:52:25",
+  "elapsed_s": 249.43418058399402,
+  "requests": 3,
+  "input_tokens": 29568,
+  "output_tokens": 7996,
+  "result": {
+    "sample": "020",
+    "cylinder": "04",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "020_04.png",
+    "analysis_image": "020_04/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+    "circle_pixels": 1306933,
+    "visible_pixels": 1306492,
+    "dark_pixels": 101306,
+    "dark_percent": 7.754047,
+    "cohesive_area_ratio_percent": 7.754047,
+    "label": 1,
+    "calculation_method": "estimated from visible-area ratio",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": 0.033743,
+    "occlusion_location": "thin sliver at the bottom edge of the image (bottom-center, around x≈790, y≈1536); the lower arc of the button dips just past the image boundary",
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "B is the inner resin-button disc boundary (excludes the large outer textured skirt/fringe). Residual-resin candidates are the relatively dark, granular and debris-laden upper-band region of the disc (top-centre through right side), so S was drawn over that granular zone and stopped at the transition to the smooth bright low-textured lower-left/bottom surface (exposed-zirconia candidate). No ambiguous-contrast region was given a separate conflict flag. T=114 applied uniformly.",
+    "review_locations": [
+      "bottom-edge occlusion strip (thin sliver cut off at y≈1536)",
+      "lower edge of the search area where the granular resin-candidate band meets the smooth bright lower region",
+      "right-side debris/shards and bright chunk near the S/B boundary on the right"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\n  \"sample\": \"020\",\n  \"cylinder\": \"04\",\n  \"diameter_mm\": null,\n  \"maximum_load_N\": null,\n  \"bonded_area_mm2\": null,\n  \"SBS_MPa\": null,\n  \"cohesive_area_mm2\": null,\n  \"SEM_image\": \"020_04.png\",\n  \"analysis_image\": \"020_04/mlx-community_Inkling-2-Mini-4bit/overlay.png\",\n  \"circle_pixels\": 1306933,\n  \"visible_pixels\": 1306492,\n  \"dark_pixels\": 101306,\n  \"dark_percent\": 7.754047,\n  \"cohesive_area_ratio_percent\": 7.754047,\n  \"label\": 1,\n  \"calculation_method\": \"estimated from visible-area ratio\",\n  \"threshold_T\": 114,\n  \"occlusion_ratio_percent\": 0.033743,\n  \"occlusion_location\": \"thin sliver at the bottom edge of the image (bottom-center, around x≈790, y≈1536); the lower arc of the button dips just past the image boundary\",\n  \"reading_variation\": {\n    \"conservative_percent\": null,\n    \"expanded_percent\": null\n  },\n  \"roi_rationale\": \"B is the inner resin-button disc boundary (excludes the large outer textured skirt/fringe). Residual-resin candidates are the relatively dark, granular and debris-laden upper-band region of the disc (top-centre through right side), so S was drawn over that granular zone and stopped at the transition to the smooth bright low-textured lower-left/bottom surface (exposed-zirconia candidate). No ambiguous-contrast region was given a separate conflict flag. T=114 applied uniformly.\",\n  \"review_locations\": [\n    \"bottom-edge occlusion strip (thin sliver cut off at y≈1536)\",\n    \"lower edge of the search area where the granular resin-candidate band meets the smooth bright lower region\",\n    \"right-side debris/shards and bright chunk near the S/B boundary on the right\"\n  ]\n}",
+  "analysis_dir": "results/zero-shot/020_04/mlx-community_Inkling-2-Mini-4bit",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 800.0,
+          "cy": 900.0,
+          "r": 640.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 800.0,
+            "cy": 900.0,
+            "r": 640.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "020_04/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1286729,
+        "visible_pixels": 1286290,
+        "missing_pixels": 439,
+        "search_pixels": 1286290,
+        "conflict_pixels": 0,
+        "dark_pixels": 134038,
+        "dark_percent": 10.420512,
+        "cohesive_area_ratio_percent": 10.420512,
+        "label": 1,
+        "calculation_method": "estimated from visible-area ratio",
+        "occlusion_ratio_percent": 0.034118,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 790.0,
+          "cy": 895.0,
+          "r": 645.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                250.0,
+                520.0
+              ],
+              [
+                560.0,
+                300.0
+              ],
+              [
+                950.0,
+                270.0
+              ],
+              [
+                1230.0,
+                380.0
+              ],
+              [
+                1340.0,
+                620.0
+              ],
+              [
+                1180.0,
+                780.0
+              ],
+              [
+                820.0,
+                700.0
+              ],
+              [
+                430.0,
+                760.0
+              ],
+              [
+                250.0,
+                640.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "020_04/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1306933,
+        "visible_pixels": 1306492,
+        "missing_pixels": 441,
+        "search_pixels": 401820,
+        "conflict_pixels": 0,
+        "dark_pixels": 101306,
+        "dark_percent": 7.754047,
+        "cohesive_area_ratio_percent": 7.754047,
+        "label": 1,
+        "calculation_method": "estimated from visible-area ratio",
+        "occlusion_ratio_percent": 0.033743,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

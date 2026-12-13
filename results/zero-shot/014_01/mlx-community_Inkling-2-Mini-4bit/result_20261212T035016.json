@@ -1,0 +1,203 @@
+{
+  "image": "014_01.png",
+  "model": "mlx-community/Inkling-2-Mini-4bit",
+  "variant": "zero-shot",
+  "example_images": [],
+  "started_at": "2026-12-12T03:50:16",
+  "elapsed_s": 1435.4656675000006,
+  "requests": 4,
+  "input_tokens": 95646,
+  "output_tokens": 43933,
+  "result": {
+    "sample": "014",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "014_01.png",
+    "analysis_image": "014_01/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+    "circle_pixels": 1001593,
+    "visible_pixels": 1001593,
+    "dark_pixels": 825173,
+    "dark_percent": 82.39,
+    "cohesive_area_ratio_percent": 82.39,
+    "label": 4,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "The bonded area B was traced as a smooth ellipse hugging the resin-button rim (jagged upper rim around y≈245–265, left/lower-left rim crack x≈250–700 y≈855–1225, right-side rim crack x≈1200–1330 y≈440–965, and bottom fringe y≈1290–1310); the large faint background circle was deliberately excluded. The search area S was taken over the same full disk since the entire bonded surface is imaged and it is the residual-resin candidate region throughout; pixels with original grey value ≤114 within S are cohesive failure. The axis-aligned bright rectangles/field-boundary edges (e.g. x≈450, x≈880, x≈655, x≈1100) are treated as brightness/field differences, not as occlusions, and are counted as non-cohesive; the textured dark interior is counted as cohesive. No conflict regions were needed.",
+    "review_locations": [
+      "Bottom fringe/shadow band just below the lower rim crack (y≈1290–1335): verify whether the blurred rim fringe is part of the bonded area B.",
+      "Upper region of the disk (x≈445–880, y≈225–440; x≈880–1330, y≈255–450; x≈655–1100, y≈425–660): confirm the bright rectangular/field-boundary regions are brightness/field differences (not occluded/hidden area or a separate disk), since these drive the non-cohesive fraction.",
+      "Right-side rim crack (x≈1200–1330, y≈440–965) and lower-left rim crack (x≈250–700, y≈855–1225): confirm the actual outer outline of the resin button."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\n  \"sample\": \"014\",\n  \"cylinder\": \"01\",\n  \"diameter_mm\": null,\n  \"maximum_load_N\": null,\n  \"bonded_area_mm2\": null,\n  \"SBS_MPa\": null,\n  \"cohesive_area_mm2\": null,\n  \"SEM_image\": \"014_01.png\",\n  \"analysis_image\": \"014_01/mlx-community_Inkling-2-Mini-4bit/overlay.png\",\n  \"circle_pixels\": 1001593,\n  \"visible_pixels\": 1001593,\n  \"dark_pixels\": 825173,\n  \"dark_percent\": 82.39,\n  \"cohesive_area_ratio_percent\": 82.39,\n  \"label\": 4,\n  \"calculation_method\": \"whole surface measured\",\n  \"threshold_T\": 114,\n  \"occlusion_ratio_percent\": null,\n  \"occlusion_location\": null,\n  \"reading_variation\": {\n    \"conservative_percent\": null,\n    \"expanded_percent\": null\n  },\n  \"roi_rationale\": \"The bonded area B was traced as a smooth ellipse hugging the resin-button rim (jagged upper rim around y≈245–265, left/lower-left rim crack x≈250–700 y≈855–1225, right-side rim crack x≈1200–1330 y≈440–965, and bottom fringe y≈1290–1310); the large faint background circle was deliberately excluded. The search area S was taken over the same full disk since the entire bonded surface is imaged and it is the residual-resin candidate region throughout; pixels with original grey value ≤114 within S are cohesive failure. The axis-aligned bright rectangles/field-boundary edges (e.g. x≈450, x≈880, x≈655, x≈1100) are treated as brightness/field differences, not as occlusions, and are counted as non-cohesive; the textured dark interior is counted as cohesive. No conflict regions were needed.\",\n  \"review_locations\": [\n    \"Bottom fringe/shadow band just below the lower rim crack (y≈1290–1335): verify whether the blurred rim fringe is part of the bonded area B.\",\n    \"Upper region of the disk (x≈445–880, y≈225–440; x≈880–1330, y≈255–450; x≈655–1100, y≈425–660): confirm the bright rectangular/field-boundary regions are brightness/field differences (not occluded/hidden area or a separate disk), since these drive the non-cohesive fraction.\",\n    \"Right-side rim crack (x≈1200–1330, y≈440–965) and lower-left rim crack (x≈250–700, y≈855–1225): confirm the actual outer outline of the resin button.\"\n  ]\n}",
+  "analysis_dir": "results/zero-shot/014_01/mlx-community_Inkling-2-Mini-4bit",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 760.0,
+          "cy": 775.0,
+          "rx": 590.0,
+          "ry": 545.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 760.0,
+            "cy": 775.0,
+            "rx": 585.0,
+            "ry": 540.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Initial estimate: disk texture visible mostly lower half; white rectangles treated as not part of B."
+      },
+      "result": {
+        "analysis_image": "014_01/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1010135,
+        "visible_pixels": 1010135,
+        "missing_pixels": 0,
+        "search_pixels": 992383,
+        "conflict_pixels": 0,
+        "dark_pixels": 817066,
+        "dark_percent": 80.886812,
+        "cohesive_area_ratio_percent": 80.886812,
+        "label": 4,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 735.0,
+          "cy": 780.0,
+          "rx": 600.0,
+          "ry": 550.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 700.0,
+            "cy": 330.0,
+            "rx": 45.0,
+            "ry": 40.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Boundary: disk texture; white rects treated as bright(non-cohesive) content."
+      },
+      "result": {
+        "analysis_image": "014_01/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1036625,
+        "visible_pixels": 1036625,
+        "missing_pixels": 0,
+        "search_pixels": 5647,
+        "conflict_pixels": 0,
+        "dark_pixels": 5584,
+        "dark_percent": 0.538671,
+        "cohesive_area_ratio_percent": 0.538671,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 3,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 750.0,
+          "cy": 790.0,
+          "rx": 585.0,
+          "ry": 545.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 750.0,
+            "cy": 790.0,
+            "rx": 585.0,
+            "ry": 545.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Disk estimated from rim cracks; texture visible on all sides."
+      },
+      "result": {
+        "analysis_image": "014_01/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1001593,
+        "visible_pixels": 1001593,
+        "missing_pixels": 0,
+        "search_pixels": 1001593,
+        "conflict_pixels": 0,
+        "dark_pixels": 825173,
+        "dark_percent": 82.386059,
+        "cohesive_area_ratio_percent": 82.386059,
+        "label": 4,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

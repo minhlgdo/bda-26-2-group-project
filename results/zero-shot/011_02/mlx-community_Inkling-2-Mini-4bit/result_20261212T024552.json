@@ -1,0 +1,192 @@
+{
+  "image": "011_02.png",
+  "model": "mlx-community/Inkling-2-Mini-4bit",
+  "variant": "zero-shot",
+  "example_images": [],
+  "started_at": "2026-12-12T02:45:52",
+  "elapsed_s": 816.8547872499985,
+  "requests": 4,
+  "input_tokens": 52215,
+  "output_tokens": 26623,
+  "result": {
+    "sample": "011",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "011_02.png",
+    "analysis_image": "011_02/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+    "circle_pixels": 1286729,
+    "visible_pixels": 1286729,
+    "dark_pixels": 352754,
+    "dark_percent": 27.414786,
+    "cohesive_area_ratio_percent": 27.414786,
+    "label": 2,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "Reference patches: residual-resin candidate = bottom-left dark, heavily textured lobe around (420, 1130); exposed-zirconia candidate = upper-centred brighter, smoother field around (800, 480). The brightness distribution (dark vs bright) and morphology both appear throughout the circular fracture surface, so the search area S is the full bonded disk, slightly inset (circle centre ~(815,800), r=615) to sit inside the smooth bonding-boundary arc (centre ~(815,800), r=640) and avoid the jagged torn edge. All pixels within S are compared against the fixed threshold T=114 (original 8-bit grey value, not corrected).",
+    "review_locations": [
+      "Top-left torn/jagged boundary of the disk (roughly x=300-560, y=270-470 region): confirm the fitted boundary radius and whether the fracture surface is fully visible there.",
+      "Bottom-left dark lobe and bottom-right dark zone (red coverage): verify the 114-threshold red mask follows the dark speckled/textured areas.",
+      "Bottom-right white rectangular corner (roughly x=1390-1536, y=1210-1536): confirm it lies outside the bonding boundary (no occlusion).",
+      "Upper-centred bright field (roughly x=700-900, y=430-520): confirm it correctly classifies as non-cohesive (not red)."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\n  \"sample\": \"011\",\n  \"cylinder\": \"02\",\n  \"diameter_mm\": null,\n  \"maximum_load_N\": null,\n  \"bonded_area_mm2\": null,\n  \"SBS_MPa\": null,\n  \"cohesive_area_mm2\": null,\n  \"SEM_image\": \"011_02.png\",\n  \"analysis_image\": \"011_02/mlx-community_Inkling-2-Mini-4bit/overlay.png\",\n  \"circle_pixels\": 1286729,\n  \"visible_pixels\": 1286729,\n  \"dark_pixels\": 352754,\n  \"dark_percent\": 27.414786,\n  \"cohesive_area_ratio_percent\": 27.414786,\n  \"label\": 2,\n  \"calculation_method\": \"whole surface measured\",\n  \"threshold_T\": 114,\n  \"occlusion_ratio_percent\": null,\n  \"occlusion_location\": null,\n  \"reading_variation\": {\n    \"conservative_percent\": null,\n    \"expanded_percent\": null\n  },\n  \"roi_rationale\": \"Reference patches: residual-resin candidate = bottom-left dark, heavily textured lobe around (420, 1130); exposed-zirconia candidate = upper-centred brighter, smoother field around (800, 480). The brightness distribution (dark vs bright) and morphology both appear throughout the circular fracture surface, so the search area S is the full bonded disk, slightly inset (circle centre ~(815,800), r=615) to sit inside the smooth bonding-boundary arc (centre ~(815,800), r=640) and avoid the jagged torn edge. All pixels within S are compared against the fixed threshold T=114 (original 8-bit grey value, not corrected).\",\n  \"review_locations\": [\n    \"Top-left torn/jagged boundary of the disk (roughly x=300-560, y=270-470 region): confirm the fitted boundary radius and whether the fracture surface is fully visible there.\",\n    \"Bottom-left dark lobe and bottom-right dark zone (red coverage): verify the 114-threshold red mask follows the dark speckled/textured areas.\",\n    \"Bottom-right white rectangular corner (roughly x=1390-1536, y=1210-1536): confirm it lies outside the bonding boundary (no occlusion).\",\n    \"Upper-centred bright field (roughly x=700-900, y=430-520): confirm it correctly classifies as non-cohesive (not red).\"\n  ]\n}",
+  "analysis_dir": "results/zero-shot/011_02/mlx-community_Inkling-2-Mini-4bit",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 760.0,
+          "cy": 800.0,
+          "r": 620.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 760.0,
+            "cy": 800.0,
+            "r": 560.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "011_02/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1207569,
+        "visible_pixels": 1207569,
+        "missing_pixels": 0,
+        "search_pixels": 985093,
+        "conflict_pixels": 0,
+        "dark_pixels": 295520,
+        "dark_percent": 24.472308,
+        "cohesive_area_ratio_percent": 24.472308,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 810.0,
+          "cy": 800.0,
+          "r": 640.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 810.0,
+            "cy": 800.0,
+            "r": 600.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "011_02/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1286729,
+        "visible_pixels": 1286729,
+        "missing_pixels": 0,
+        "search_pixels": 1130913,
+        "conflict_pixels": 0,
+        "dark_pixels": 336604,
+        "dark_percent": 26.159665,
+        "cohesive_area_ratio_percent": 26.159665,
+        "label": 2,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 3,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 815.0,
+          "cy": 800.0,
+          "r": 640.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 815.0,
+            "cy": 800.0,
+            "r": 615.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "011_02/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1286729,
+        "visible_pixels": 1286729,
+        "missing_pixels": 0,
+        "search_pixels": 1188165,
+        "conflict_pixels": 0,
+        "dark_pixels": 352754,
+        "dark_percent": 27.414786,
+        "cohesive_area_ratio_percent": 27.414786,
+        "label": 2,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

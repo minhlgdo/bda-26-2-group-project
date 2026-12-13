@@ -1,0 +1,123 @@
+{
+  "image": "009_02.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "few-shot",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-12T00:12:49",
+  "elapsed_s": 57.07250437499897,
+  "requests": 2,
+  "input_tokens": 38378,
+  "output_tokens": 2082,
+  "result": {
+    "sample": "009",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "009_02.png",
+    "analysis_image": "009_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 785349,
+    "visible_pixels": 785349,
+    "dark_pixels": 21972,
+    "dark_percent": 2.797737,
+    "cohesive_area_ratio_percent": 2.797737,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "The inner bonding ring (yellow circle, fitted to visible arcs on all sides; a bright charging-beam band touches the left rim but the specimen surface inside B is fully visible, so the whole-surface formula was used) defines B. The bonded surface is dominated by a uniform mid-grey smooth region (reference patch ~ (500, 700), grey ~140-160), interpreted as exposed zirconia. Residual-resin candidates are the fine dark-speckled fields: a large stippled zone in the upper-right of the button interior (reference patch ~ (1020, 600), speckles mostly grey 60-110 on a ~130 grey background) and a dark smudged patch at the lower boundary (~ (760, 1300), grey < 100). These two regions were set as search area S; within S, pixels with uncorrected grey value <= 114 were counted as cohesive failure. The smooth uniform interior outside S contained no stippled texture and was not included.",
+    "review_locations": [
+      "Upper-right stippled zone (~x 850-1230, y 420-800): boundary between the speckled residual-resin candidate field and the smooth uniform region is gradual and could be extended toward the button centre.",
+      "Small bright circular pit at ~ (1170, 690) inside the stippled zone: counted as non-cohesive because its interior is bright, though it may be a hole rather than zirconia.",
+      "Dark smudged patch at the lower boundary (~x 640-880, y 1255-1345): sits on the bonding rim and may be adhesive remnant or shadowing rather than cohesive failure.",
+      "Bright beam artifact band at the left image edge (~x 0-230, y 850-1080) that touches the B boundary; surface inside B is visible, but the rim arc there is blurred by charging."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"009\", \"cylinder\": \"02\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"009_02.png\", \"analysis_image\": \"009_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 785349, \"visible_pixels\": 785349, \"dark_pixels\": 21972, \"dark_percent\": 2.797737, \"cohesive_area_ratio_percent\": 2.797737, \"label\": 1, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": null, \"expanded_percent\": null}, \"roi_rationale\": \"The inner bonding ring (yellow circle, fitted to visible arcs on all sides; a bright charging-beam band touches the left rim but the specimen surface inside B is fully visible, so the whole-surface formula was used) defines B. The bonded surface is dominated by a uniform mid-grey smooth region (reference patch ~ (500, 700), grey ~140-160), interpreted as exposed zirconia. Residual-resin candidates are the fine dark-speckled fields: a large stippled zone in the upper-right of the button interior (reference patch ~ (1020, 600), speckles mostly grey 60-110 on a ~130 grey background) and a dark smudged patch at the lower boundary (~ (760, 1300), grey < 100). These two regions were set as search area S; within S, pixels with uncorrected grey value <= 114 were counted as cohesive failure. The smooth uniform interior outside S contained no stippled texture and was not included.\", \"review_locations\": [\"Upper-right stippled zone (~x 850-1230, y 420-800): boundary between the speckled residual-resin candidate field and the smooth uniform region is gradual and could be extended toward the button centre.\", \"Small bright circular pit at ~ (1170, 690) inside the stippled zone: counted as non-cohesive because its interior is bright, though it may be a hole rather than zirconia.\", \"Dark smudged patch at the lower boundary (~x 640-880, y 1255-1345): sits on the bonding rim and may be adhesive remnant or shadowing rather than cohesive failure.\", \"Bright beam artifact band at the left image edge (~x 0-230, y 850-1080) that touches the B boundary; surface inside B is visible, but the rim arc there is blurred by charging.\"]}",
+  "analysis_dir": "results/few-shot/009_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 765.0,
+          "cy": 800.0,
+          "r": 500.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 1020.0,
+            "cy": 600.0,
+            "rx": 215.0,
+            "ry": 195.0,
+            "angle_deg": 0.0
+          },
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                640.0,
+                1255.0
+              ],
+              [
+                880.0,
+                1250.0
+              ],
+              [
+                880.0,
+                1350.0
+              ],
+              [
+                640.0,
+                1350.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Full inner bonding ring visible except a bright beam artifact at left edge (~y 850-1080) that slightly obscures the boundary arc there; circle fitted to the visible arcs all around."
+      },
+      "result": {
+        "analysis_image": "009_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 785349,
+        "visible_pixels": 785349,
+        "missing_pixels": 0,
+        "search_pixels": 136151,
+        "conflict_pixels": 0,
+        "dark_pixels": 21972,
+        "dark_percent": 2.797737,
+        "cohesive_area_ratio_percent": 2.797737,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

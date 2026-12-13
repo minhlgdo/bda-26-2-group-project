@@ -1,0 +1,103 @@
+{
+  "image": "012_03_augmented_rot180.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "few-shot-augmented",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-13T02:04:26",
+  "elapsed_s": 83.2460070420002,
+  "requests": 3,
+  "input_tokens": 59941,
+  "output_tokens": 3439,
+  "result": {
+    "sample": "012",
+    "cylinder": "03",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "012_03_augmented_rot180.png",
+    "analysis_image": "012_03_augmented_rot180/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1115281,
+    "visible_pixels": 1115281,
+    "dark_pixels": 957125,
+    "dark_percent": 85.819179,
+    "cohesive_area_ratio_percent": 85.819179,
+    "label": 4,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "The entire inner button surface shows the same fine sandblasted/residual-resin speckle texture with numerous dark (low-Z, grey <= 114) spots and short linear dark features; no smooth bright exposed-zirconia patch comparable to the excluded smooth regions in the reference examples is present inside the button. Therefore the search area S was set equal to the whole bonded area B (ellipse fitted to the continuous outer edge arc; the larger faint outer circle arc on the right was excluded). Within S, all pixels of uncorrected original grey value <= 114 were counted as cohesive failure C, which covered 85.8% of B, consistent with a nearly fully cohesive fracture surface.",
+    "review_locations": [
+      "Perimeter crack ring (dark linear band inside the rim, e.g. around (300,830)-(420,1100) lower-left and (1250,500)-(1330,900) right side): these very dark band-shaped features are gap/edge artifacts adjacent to the boundary and inflate the numerator; check whether they should be excluded",
+      "Smoother brighter sub-region near the top centre (approx. x 550-1100, y 150-400) where light-blue (non-dark) pixels cluster; confirm it is residual resin rather than exposed zirconia",
+      "Top resin rim protrusion just outside the fitted ellipse near (600-1100, y 25-90), in case the true bonded boundary lies slightly outside the fitted ellipse"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"012\", \"cylinder\": \"03\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"012_03_augmented_rot180.png\", \"analysis_image\": \"012_03_augmented_rot180/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 1115281, \"visible_pixels\": 1115281, \"dark_pixels\": 957125, \"dark_percent\": 85.819179, \"cohesive_area_ratio_percent\": 85.819179, \"label\": 4, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": null, \"expanded_percent\": null}, \"roi_rationale\": \"The entire inner button surface shows the same fine sandblasted/residual-resin speckle texture with numerous dark (low-Z, grey <= 114) spots and short linear dark features; no smooth bright exposed-zirconia patch comparable to the excluded smooth regions in the reference examples is present inside the button. Therefore the search area S was set equal to the whole bonded area B (ellipse fitted to the continuous outer edge arc; the larger faint outer circle arc on the right was excluded). Within S, all pixels of uncorrected original grey value <= 114 were counted as cohesive failure C, which covered 85.8% of B, consistent with a nearly fully cohesive fracture surface.\", \"review_locations\": [\"Perimeter crack ring (dark linear band inside the rim, e.g. around (300,830)-(420,1100) lower-left and (1250,500)-(1330,900) right side): these very dark band-shaped features are gap/edge artifacts adjacent to the boundary and inflate the numerator; check whether they should be excluded\", \"Smoother brighter sub-region near the top centre (approx. x 550-1100, y 150-400) where light-blue (non-dark) pixels cluster; confirm it is residual resin rather than exposed zirconia\", \"Top resin rim protrusion just outside the fitted ellipse near (600-1100, y 25-90), in case the true bonded boundary lies slightly outside the fitted ellipse\"]}",
+  "analysis_dir": "results/few-shot-augmented/012_03_augmented_rot180/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 775.0,
+          "cy": 615.0,
+          "rx": 610.0,
+          "ry": 582.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 775.0,
+            "cy": 615.0,
+            "rx": 610.0,
+            "ry": 582.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Full button outline visible on all sides; ellipse fitted to the continuous outer edge arc of the button (top rim y~35, left edge x~160, right edge x~1385, lower edge y~1195). The larger faint circle arc on the right (x~1430) was excluded as the outer circle."
+      },
+      "result": {
+        "analysis_image": "012_03_augmented_rot180/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1115281,
+        "visible_pixels": 1115281,
+        "missing_pixels": 0,
+        "search_pixels": 1115281,
+        "conflict_pixels": 0,
+        "dark_pixels": 957125,
+        "dark_percent": 85.819179,
+        "cohesive_area_ratio_percent": 85.819179,
+        "label": 4,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "image": "009_01.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "few-shot",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-12T00:11:48",
+  "elapsed_s": 60.423545375000685,
+  "requests": 2,
+  "input_tokens": 38592,
+  "output_tokens": 2142,
+  "result": {
+    "sample": "009",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "009_01.png",
+    "analysis_image": "009_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 899133,
+    "visible_pixels": 899133,
+    "dark_pixels": 28857,
+    "dark_percent": 3.209425,
+    "cohesive_area_ratio_percent": 3.209425,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "B was fitted as a circle to the visible inner crack line that separates the smooth flat inner fracture surface (candidate residual-resin surface) from the rough outer rim of the button; the outer rim edge was excluded. The interior of the button is uniform in brightness and morphology, with mid-grey smooth texture punctuated by only fine dark specks, so the whole inner disc (slightly inset) was taken as search area S. Dark pixels <=114 within S form C: they are concentrated in the narrow dark crack line ringing the inner boundary (upper-right arc and lower arc, dark linear area adjacent to a bright line) and in a few small pits (e.g. the rounded pit near x=290, y=930 and small depressions near x=1180-1240, y=880-1080). The large smooth central area reads well above T=114 and contributes almost nothing to C.",
+    "review_locations": [
+      "Upper-right peripheral crack band (~x 950-1200, y 450-700): dark linear area adjacent to the bright rim - counted as cohesive only where grey <=114",
+      "Lower peripheral crack band (~x 700-1000, y 1300-1400)",
+      "Bright charging/beam band at left image edge (~x 0-260, y 850-1050) overlapping the boundary: surface appears visible but charging may locally darken pixels; small pit at ~x 290, y 930 counted in C",
+      "Rounded pit at ~x 290, y 930 and small dark depressions at ~x 1180-1240, y 880-1080 (pit bottoms included in C)"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"009\", \"cylinder\": \"01\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"009_01.png\", \"analysis_image\": \"009_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 899133, \"visible_pixels\": 899133, \"dark_pixels\": 28857, \"dark_percent\": 3.209425, \"cohesive_area_ratio_percent\": 3.209425, \"label\": 1, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": null, \"expanded_percent\": null}, \"roi_rationale\": \"B was fitted as a circle to the visible inner crack line that separates the smooth flat inner fracture surface (candidate residual-resin surface) from the rough outer rim of the button; the outer rim edge was excluded. The interior of the button is uniform in brightness and morphology, with mid-grey smooth texture punctuated by only fine dark specks, so the whole inner disc (slightly inset) was taken as search area S. Dark pixels <=114 within S form C: they are concentrated in the narrow dark crack line ringing the inner boundary (upper-right arc and lower arc, dark linear area adjacent to a bright line) and in a few small pits (e.g. the rounded pit near x=290, y=930 and small depressions near x=1180-1240, y=880-1080). The large smooth central area reads well above T=114 and contributes almost nothing to C.\", \"review_locations\": [\"Upper-right peripheral crack band (~x 950-1200, y 450-700): dark linear area adjacent to the bright rim - counted as cohesive only where grey <=114\", \"Lower peripheral crack band (~x 700-1000, y 1300-1400)\", \"Bright charging/beam band at left image edge (~x 0-260, y 850-1050) overlapping the boundary: surface appears visible but charging may locally darken pixels; small pit at ~x 290, y 930 counted in C\", \"Rounded pit at ~x 290, y 930 and small dark depressions at ~x 1180-1240, y 880-1080 (pit bottoms included in C)\"]}",
+  "analysis_dir": "results/few-shot/009_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 765.0,
+          "cy": 875.0,
+          "r": 535.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 765.0,
+            "cy": 875.0,
+            "r": 525.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Inner bonding boundary fitted to the visible circular crack line separating the smooth inner fracture surface from the rough outer rim; the outer rim edge is excluded."
+      },
+      "result": {
+        "analysis_image": "009_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 899133,
+        "visible_pixels": 899133,
+        "missing_pixels": 0,
+        "search_pixels": 865841,
+        "conflict_pixels": 0,
+        "dark_pixels": 28857,
+        "dark_percent": 3.209425,
+        "cohesive_area_ratio_percent": 3.209425,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

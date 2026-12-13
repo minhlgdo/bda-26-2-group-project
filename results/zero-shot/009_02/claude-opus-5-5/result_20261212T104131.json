@@ -1,0 +1,101 @@
+{
+  "image": "009_02.png",
+  "model": "claude-opus-5-5",
+  "variant": "zero-shot",
+  "example_images": [],
+  "started_at": "2026-12-12T10:41:31",
+  "elapsed_s": 24.398041499996907,
+  "requests": 2,
+  "input_tokens": 23978,
+  "output_tokens": 1562,
+  "result": {
+    "sample": "009",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "009_02.png",
+    "analysis_image": "009_02/claude-opus-5-5/overlay.png",
+    "circle_pixels": 714657,
+    "visible_pixels": 714657,
+    "dark_pixels": 62118,
+    "dark_percent": 8.692002,
+    "cohesive_area_ratio_percent": 8.692002,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "I modelled the bonded area B as an ellipse centred at (745, 822) px with semi-axes 472 × 482 px. It follows the inner resin-button boundary, whose arcs are all visible: left x≈275, right x≈1215, top y≈340, bottom y≈1305. I left out the large outer circle. The bright rectangle on the left (x 0–230, y 870–1090) lies outside B, so the whole bonded surface is visible and the whole-surface formula applies. I chose the reference patches by eye; their grey values were not measured. The resin-candidate patch is the dark wedge-shaped area near the bottom edge (about x 640–920, y 1225–1300), which is clearly below T. The zirconia-candidate patch is the uniform mid-grey surface in the upper-left interior (about x 450–600, y 500–650), which is mostly above T. Fine dark speckles, linear dark streaks in the lower right (x 930–1120, y 960–1150) and the dark rim around the pore at (1170, 690) appear across the whole interior. Because of this, S was set as an ellipse slightly inside B (semi-axes 465 × 475 px), and C is every pixel in S with a grey value of 114 or less.",
+    "review_locations": [
+      "Dark wedge at the bottom edge (x 640–920, y 1225–1300): check that the boundary of B at the bottom follows the true bonding edge.",
+      "Scattered dark speckles in the right half and lower centre: check whether they are residual resin or surface texture or noise.",
+      "Linear dark streaks in the lower right (x 930–1120, y 960–1150): linear dark areas next to brighter surface.",
+      "Pore with a dark rim at about (1165, 690) and the dark dot at (780, 555).",
+      "Thin rim zone between S and B (about 7 px wide), which was not searched."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"009\",\"cylinder\":\"02\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"009_02.png\",\"analysis_image\":\"009_02/claude-opus-5-5/overlay.png\",\"circle_pixels\":714657,\"visible_pixels\":714657,\"dark_pixels\":62118,\"dark_percent\":8.692002,\"cohesive_area_ratio_percent\":8.692002,\"label\":1,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":null,\"expanded_percent\":null},\"roi_rationale\":\"I modelled the bonded area B as an ellipse centred at (745, 822) px with semi-axes 472 × 482 px. It follows the inner resin-button boundary, whose arcs are all visible: left x≈275, right x≈1215, top y≈340, bottom y≈1305. I left out the large outer circle. The bright rectangle on the left (x 0–230, y 870–1090) lies outside B, so the whole bonded surface is visible and the whole-surface formula applies. I chose the reference patches by eye; their grey values were not measured. The resin-candidate patch is the dark wedge-shaped area near the bottom edge (about x 640–920, y 1225–1300), which is clearly below T. The zirconia-candidate patch is the uniform mid-grey surface in the upper-left interior (about x 450–600, y 500–650), which is mostly above T. Fine dark speckles, linear dark streaks in the lower right (x 930–1120, y 960–1150) and the dark rim around the pore at (1170, 690) appear across the whole interior. Because of this, S was set as an ellipse slightly inside B (semi-axes 465 × 475 px), and C is every pixel in S with a grey value of 114 or less.\",\"review_locations\":[\"Dark wedge at the bottom edge (x 640–920, y 1225–1300): check that the boundary of B at the bottom follows the true bonding edge.\",\"Scattered dark speckles in the right half and lower centre: check whether they are residual resin or surface texture or noise.\",\"Linear dark streaks in the lower right (x 930–1120, y 960–1150): linear dark areas next to brighter surface.\",\"Pore with a dark rim at about (1165, 690) and the dark dot at (780, 555).\",\"Thin rim zone between S and B (about 7 px wide), which was not searched.\"]}",
+  "analysis_dir": "results/zero-shot/009_02/claude-opus-5-5",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 745.0,
+          "cy": 822.0,
+          "rx": 472.0,
+          "ry": 482.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 745.0,
+            "cy": 822.0,
+            "rx": 465.0,
+            "ry": 475.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Inner boundary fully visible: left arc x~275, right arc x~1215, top y~340, bottom y~1305."
+      },
+      "result": {
+        "analysis_image": "009_02/claude-opus-5-5/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 714657,
+        "visible_pixels": 714657,
+        "missing_pixels": 0,
+        "search_pixels": 693845,
+        "conflict_pixels": 0,
+        "dark_pixels": 62118,
+        "dark_percent": 8.692002,
+        "cohesive_area_ratio_percent": 8.692002,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

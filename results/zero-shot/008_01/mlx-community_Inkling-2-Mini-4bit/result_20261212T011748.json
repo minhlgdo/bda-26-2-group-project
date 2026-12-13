@@ -1,0 +1,237 @@
+{
+  "image": "008_01.png",
+  "model": "mlx-community/Inkling-2-Mini-4bit",
+  "variant": "zero-shot",
+  "example_images": [],
+  "started_at": "2026-12-12T01:17:48",
+  "elapsed_s": 460.2250320410021,
+  "requests": 5,
+  "input_tokens": 55213,
+  "output_tokens": 14281,
+  "result": {
+    "sample": "008",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "008_01.png",
+    "analysis_image": "008_01/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+    "circle_pixels": 881145,
+    "visible_pixels": 881145,
+    "dark_pixels": 190974,
+    "dark_percent": 21.67,
+    "cohesive_area_ratio_percent": 21.67,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "Reference patches: residual-resin candidate = the darker, granular/rough textured cap and right-edge band of the inner button (approx. x 500-1300, y 430-650 and right band x 1000-1380, y 500-1030; brightness clearly below the smooth region). Exposed-zirconia candidate = the smoother, fine-striated lower/center portion of the button (approx. x 500-1000, y 1000-1300; brighter, finer horizontal striations). Search area S was therefore set to the textured residual-resin-candidate region of the bonded area (upper cap plus right band), excluding the brighter smooth zirconia floor; all pixels in S are counted with the fixed threshold T = 114 (uncorrected 8-bit grey). Whole bonded area is visible (no info bar or crop cuts it). Inner boundary is a smooth, roughly elliptical ring; outer large circle excluded.",
+    "review_locations": [
+      "Right jagged/damaged edge of the inner ring (approx. x 1250-1400, y 780-1300): boundary is fine but the edge is jagged; verify no part of B is missed.",
+      "Left jagged edge of the inner ring (approx. x 380-520, y 470-1150): verify S/B boundary along the striated left flank.",
+      "Bottom-right jagged protrusion (approx. x 1150-1280, y 1150-1290): partly outside the fitted ellipse; confirm it should not be added to the ellipse boundary.",
+      "Smooth lower interior (approx. x 500-1000, y 1000-1300): confirm it should be treated as exposed zirconia (excluded from S), with sparse dark speckles not forced into C."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"008\", \"cylinder\": \"01\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"008_01.png\", \"analysis_image\": \"008_01/mlx-community_Inkling-2-Mini-4bit/overlay.png\", \"circle_pixels\": 881145, \"visible_pixels\": 881145, \"dark_pixels\": 190974, \"dark_percent\": 21.67, \"cohesive_area_ratio_percent\": 21.67, \"label\": 1, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": null, \"expanded_percent\": null}, \"roi_rationale\": \"Reference patches: residual-resin candidate = the darker, granular/rough textured cap and right-edge band of the inner button (approx. x 500-1300, y 430-650 and right band x 1000-1380, y 500-1030; brightness clearly below the smooth region). Exposed-zirconia candidate = the smoother, fine-striated lower/center portion of the button (approx. x 500-1000, y 1000-1300; brighter, finer horizontal striations). Search area S was therefore set to the textured residual-resin-candidate region of the bonded area (upper cap plus right band), excluding the brighter smooth zirconia floor; all pixels in S are counted with the fixed threshold T = 114 (uncorrected 8-bit grey). Whole bonded area is visible (no info bar or crop cuts it). Inner boundary is a smooth, roughly elliptical ring; outer large circle excluded.\", \"review_locations\": [\"Right jagged/damaged edge of the inner ring (approx. x 1250-1400, y 780-1300): boundary is fine but the edge is jagged; verify no part of B is missed.\", \"Left jagged edge of the inner ring (approx. x 380-520, y 470-1150): verify S/B boundary along the striated left flank.\", \"Bottom-right jagged protrusion (approx. x 1150-1280, y 1150-1290): partly outside the fitted ellipse; confirm it should not be added to the ellipse boundary.\", \"Smooth lower interior (approx. x 500-1000, y 1000-1300): confirm it should be treated as exposed zirconia (excluded from S), with sparse dark speckles not forced into C.\"]}",
+  "analysis_dir": "results/zero-shot/008_01/mlx-community_Inkling-2-Mini-4bit",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 800.0,
+          "cy": 800.0,
+          "r": 600.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 800.0,
+            "cy": 800.0,
+            "r": 500.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "008_01/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1130913,
+        "visible_pixels": 1130913,
+        "missing_pixels": 0,
+        "search_pixels": 785349,
+        "conflict_pixels": 0,
+        "dark_pixels": 229178,
+        "dark_percent": 20.264866,
+        "cohesive_area_ratio_percent": 20.264866,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 880.0,
+          "cy": 830.0,
+          "rx": 520.0,
+          "ry": 550.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 880.0,
+            "cy": 830.0,
+            "rx": 430.0,
+            "ry": 460.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "008_01/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 898421,
+        "visible_pixels": 898421,
+        "missing_pixels": 0,
+        "search_pixels": 621381,
+        "conflict_pixels": 0,
+        "dark_pixels": 176074,
+        "dark_percent": 19.598162,
+        "cohesive_area_ratio_percent": 19.598162,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 3,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 890.0,
+          "cy": 820.0,
+          "rx": 510.0,
+          "ry": 550.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                430.0,
+                470.0
+              ],
+              [
+                700.0,
+                415.0
+              ],
+              [
+                1050.0,
+                415.0
+              ],
+              [
+                1330.0,
+                505.0
+              ],
+              [
+                1380.0,
+                780.0
+              ],
+              [
+                1300.0,
+                1030.0
+              ],
+              [
+                1000.0,
+                1120.0
+              ],
+              [
+                600.0,
+                1080.0
+              ],
+              [
+                450.0,
+                850.0
+              ],
+              [
+                430.0,
+                650.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "008_01/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 881145,
+        "visible_pixels": 881145,
+        "missing_pixels": 0,
+        "search_pixels": 565146,
+        "conflict_pixels": 0,
+        "dark_pixels": 190974,
+        "dark_percent": 21.673391,
+        "cohesive_area_ratio_percent": 21.673391,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

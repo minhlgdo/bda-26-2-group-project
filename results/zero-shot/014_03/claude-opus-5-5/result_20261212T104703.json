@@ -1,0 +1,196 @@
+{
+  "image": "014_03.png",
+  "model": "claude-opus-5-5",
+  "variant": "zero-shot",
+  "example_images": [],
+  "started_at": "2026-12-12T10:47:03",
+  "elapsed_s": 45.43648674999713,
+  "requests": 2,
+  "input_tokens": 24550,
+  "output_tokens": 2370,
+  "result": {
+    "sample": "014",
+    "cylinder": "03",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "014_03.png",
+    "analysis_image": "014_03/claude-opus-5-5/overlay.png",
+    "circle_pixels": 1013189,
+    "visible_pixels": 1013189,
+    "dark_pixels": 231990,
+    "dark_percent": 22.897011,
+    "cohesive_area_ratio_percent": 22.897011,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": 22.869672,
+      "expanded_percent": 25.396841
+    },
+    "roi_rationale": "B is an ellipse (centre 700,708; rx 578, ry 558) fitted to four visible arcs of the inner disc edge: the left edge (x≈120, y≈600), the fractured top edge (y≈150), the right edge (x≈1275, y≈800) and the bottom ridge (x≈800, y≈1265). The large outer ring and the textured band between the inner disc and that ring are left out. The whole surface is visible, so nothing was missing. Residual-resin reference patch: the lower-centre zone with dense dark specks and a rough texture, around (700,1000). Exposed-zirconia reference patch: the smooth, plainer surface in the upper-left and centre-right, around (350,650) and (1050,900). Brightness of the patches was judged by eye only; no numeric means were measured. S is the textured lower-centre region plus a narrow textured band along the right edge (x≈1210-1270, y≈720-1100). A problem with the reading: the stitched AIM image has tiles of different background brightness, and in the darker lower tiles the base grey level is at or below T=114. Because of this, almost every pixel inside S counts as ≤114, so the ratio depends mostly on where the S outline is drawn, not on the threshold. The conflict region in the lower left (about x175-420, y880-1075) has streaked dark marks and debris. It was not added to S because the texture is different and the boundary is unclear.",
+    "review_locations": [
+      "S outline in the lower centre (x≈450-1050, y≈700-1260): check that the speckled texture really is residual resin and not exposed zirconia sitting in a darker AIM tile, because nearly all pixels in S fall below T=114",
+      "Conflict region in the lower left (x≈175-420, y≈880-1075): streaked, band-shaped dark marks and debris next to the edge",
+      "Right-edge band (x≈1200-1275, y≈720-1100): dark textured band next to a bright rim line",
+      "Brightness differs between AIM tiles (bright tiles in the upper part and the square at x≈440-665, y≈445-665); check that this does not bias the threshold reading",
+      "Fractured, chipped edge at the top (x≈450-1100, y≈150-400) where the boundary was fitted"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"014\",\"cylinder\":\"03\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"014_03.png\",\"analysis_image\":\"014_03/claude-opus-5-5/overlay.png\",\"circle_pixels\":1013189,\"visible_pixels\":1013189,\"dark_pixels\":231990,\"dark_percent\":22.897011,\"cohesive_area_ratio_percent\":22.897011,\"label\":1,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":22.869672,\"expanded_percent\":25.396841},\"roi_rationale\":\"B is an ellipse (centre 700,708; rx 578, ry 558) fitted to four visible arcs of the inner disc edge: the left edge (x≈120, y≈600), the fractured top edge (y≈150), the right edge (x≈1275, y≈800) and the bottom ridge (x≈800, y≈1265). The large outer ring and the textured band between the inner disc and that ring are left out. The whole surface is visible, so nothing was missing. Residual-resin reference patch: the lower-centre zone with dense dark specks and a rough texture, around (700,1000). Exposed-zirconia reference patch: the smooth, plainer surface in the upper-left and centre-right, around (350,650) and (1050,900). Brightness of the patches was judged by eye only; no numeric means were measured. S is the textured lower-centre region plus a narrow textured band along the right edge (x≈1210-1270, y≈720-1100). A problem with the reading: the stitched AIM image has tiles of different background brightness, and in the darker lower tiles the base grey level is at or below T=114. Because of this, almost every pixel inside S counts as ≤114, so the ratio depends mostly on where the S outline is drawn, not on the threshold. The conflict region in the lower left (about x175-420, y880-1075) has streaked dark marks and debris. It was not added to S because the texture is different and the boundary is unclear.\",\"review_locations\":[\"S outline in the lower centre (x≈450-1050, y≈700-1260): check that the speckled texture really is residual resin and not exposed zirconia sitting in a darker AIM tile, because nearly all pixels in S fall below T=114\",\"Conflict region in the lower left (x≈175-420, y≈880-1075): streaked, band-shaped dark marks and debris next to the edge\",\"Right-edge band (x≈1200-1275, y≈720-1100): dark textured band next to a bright rim line\",\"Brightness differs between AIM tiles (bright tiles in the upper part and the square at x≈440-665, y≈445-665); check that this does not bias the threshold reading\",\"Fractured, chipped edge at the top (x≈450-1100, y≈150-400) where the boundary was fitted\"]}",
+  "analysis_dir": "results/zero-shot/014_03/claude-opus-5-5",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 700.0,
+          "cy": 708.0,
+          "rx": 578.0,
+          "ry": 558.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                400.0,
+                1080.0
+              ],
+              [
+                480.0,
+                880.0
+              ],
+              [
+                650.0,
+                760.0
+              ],
+              [
+                800.0,
+                700.0
+              ],
+              [
+                900.0,
+                820.0
+              ],
+              [
+                950.0,
+                1000.0
+              ],
+              [
+                1050.0,
+                1100.0
+              ],
+              [
+                1180.0,
+                1020.0
+              ],
+              [
+                1230.0,
+                850.0
+              ],
+              [
+                1210.0,
+                720.0
+              ],
+              [
+                1260.0,
+                720.0
+              ],
+              [
+                1275.0,
+                850.0
+              ],
+              [
+                1260.0,
+                1000.0
+              ],
+              [
+                1150.0,
+                1150.0
+              ],
+              [
+                950.0,
+                1240.0
+              ],
+              [
+                800.0,
+                1262.0
+              ],
+              [
+                600.0,
+                1250.0
+              ],
+              [
+                450.0,
+                1150.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                175.0,
+                900.0
+              ],
+              [
+                400.0,
+                880.0
+              ],
+              [
+                420.0,
+                1070.0
+              ],
+              [
+                250.0,
+                1075.0
+              ],
+              [
+                190.0,
+                1000.0
+              ]
+            ]
+          }
+        ],
+        "boundary_note": "Ellipse fitted to inner disc edge arcs: left (x~120, y~600), top fractured edge (y~150), right (x~1275, y~800), bottom ridge (y~1265, x~800). Outer ring excluded."
+      },
+      "result": {
+        "analysis_image": "014_03/claude-opus-5-5/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1013189,
+        "visible_pixels": 1013189,
+        "missing_pixels": 0,
+        "search_pixels": 251350,
+        "conflict_pixels": 37798,
+        "dark_pixels": 231990,
+        "dark_percent": 22.897011,
+        "cohesive_area_ratio_percent": 22.897011,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 22.869672,
+          "expanded_percent": 25.396841
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

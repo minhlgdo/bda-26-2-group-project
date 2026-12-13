@@ -1,0 +1,291 @@
+{
+  "image": "019_01_augmented_rot90.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "zero-shot-augmented",
+  "example_images": [],
+  "started_at": "2026-12-13T00:38:51",
+  "elapsed_s": 95.01947679099976,
+  "requests": 3,
+  "input_tokens": 32066,
+  "output_tokens": 3771,
+  "result": {
+    "sample": "019",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "019_01_augmented_rot90.png",
+    "analysis_image": "019_01_augmented_rot90/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 992173,
+    "visible_pixels": 992173,
+    "dark_pixels": 69362,
+    "dark_percent": 6.990918,
+    "cohesive_area_ratio_percent": 6.990918,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "B was fitted as a single circle (centre ~874,770 px; r ~562 px) to the observable left, bottom and lower-right arcs plus the upper arc; the large outer specimen circle was excluded. Reference patches: a residual-resin candidate patch taken inside the dark mottled/rough zone on the left-centre (approx. x 500-700, y 600-900; grey values mostly well below T=114, rough fine-grained texture with dark linear/rod-like features) and an exposed-zirconia candidate patch on the bright right-central plateau (approx. x 950-1150, y 600-900; uniform bright grey, only sparse small dark pits). Because the resin candidate is clearly the darker, mottled region, S was set to that entire dark mottled zone: a polygon covering x~380-906, y~412-1252 (including the dark band hugging the left adhesive interface at x~380-470 and the dark lower-left lobe) plus an ellipse (688,362; 178x118 px) for the separated dark speckle patch near the top-left of the button. The bright right-hand plateau and the bright top-right lobe were left out of S because their background grey is clearly above T and only isolated small dark pits occur there. Within S the fixed threshold T=114 was applied unchanged, so the counted C pixels are the dark linear/rod-shaped and patchy features inside the resin-candidate zone.",
+    "review_locations": [
+      "Left interface band x~330-470, y~480-1150: dark rough resin-like texture immediately inside the adhesive edge - confirm it is residual resin and not shadowed zirconia or adhesive edge artefact",
+      "Upper patch ellipse centre (688,362), x~510-870, y~250-470: dark speckles just below the top boundary - included as resin candidates, check they are not surface scratches",
+      "Boundary between the dark mottled zone and the bright plateau around x~880-920, y~600-1000: diffuse transition, S edge placed here",
+      "Bottom of the dark zone x~600-850, y~1150-1260: dark band adjacent to the lower adhesive rim, included in S",
+      "Top-right bright lobe (x~1150-1420, y~200-450): lies outside the fitted circular B - verify whether it belongs to the bonded button, which would increase N(B)"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"019\",\"cylinder\":\"01\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"019_01_augmented_rot90.png\",\"analysis_image\":\"019_01_augmented_rot90/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\",\"circle_pixels\":992173,\"visible_pixels\":992173,\"dark_pixels\":69362,\"dark_percent\":6.990918,\"cohesive_area_ratio_percent\":6.990918,\"label\":1,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":null,\"expanded_percent\":null},\"roi_rationale\":\"B was fitted as a single circle (centre ~874,770 px; r ~562 px) to the observable left, bottom and lower-right arcs plus the upper arc; the large outer specimen circle was excluded. Reference patches: a residual-resin candidate patch taken inside the dark mottled/rough zone on the left-centre (approx. x 500-700, y 600-900; grey values mostly well below T=114, rough fine-grained texture with dark linear/rod-like features) and an exposed-zirconia candidate patch on the bright right-central plateau (approx. x 950-1150, y 600-900; uniform bright grey, only sparse small dark pits). Because the resin candidate is clearly the darker, mottled region, S was set to that entire dark mottled zone: a polygon covering x~380-906, y~412-1252 (including the dark band hugging the left adhesive interface at x~380-470 and the dark lower-left lobe) plus an ellipse (688,362; 178x118 px) for the separated dark speckle patch near the top-left of the button. The bright right-hand plateau and the bright top-right lobe were left out of S because their background grey is clearly above T and only isolated small dark pits occur there. Within S the fixed threshold T=114 was applied unchanged, so the counted C pixels are the dark linear/rod-shaped and patchy features inside the resin-candidate zone.\",\"review_locations\":[\"Left interface band x~330-470, y~480-1150: dark rough resin-like texture immediately inside the adhesive edge - confirm it is residual resin and not shadowed zirconia or adhesive edge artefact\",\"Upper patch ellipse centre (688,362), x~510-870, y~250-470: dark speckles just below the top boundary - included as resin candidates, check they are not surface scratches\",\"Boundary between the dark mottled zone and the bright plateau around x~880-920, y~600-1000: diffuse transition, S edge placed here\",\"Bottom of the dark zone x~600-850, y~1150-1260: dark band adjacent to the lower adhesive rim, included in S\",\"Top-right bright lobe (x~1150-1420, y~200-450): lies outside the fitted circular B - verify whether it belongs to the bonded button, which would increase N(B)\"],\"boundary_note\":\"Full circle fitted to visible left, bottom, lower-right and upper arcs; bright top-right lobe slightly outside the fitted circle and excluded from B.\"}",
+  "analysis_dir": "results/zero-shot-augmented/019_01_augmented_rot90/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 872.0,
+          "cy": 768.0,
+          "r": 556.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                432.0,
+                640.0
+              ],
+              [
+                470.0,
+                520.0
+              ],
+              [
+                560.0,
+                450.0
+              ],
+              [
+                680.0,
+                425.0
+              ],
+              [
+                790.0,
+                445.0
+              ],
+              [
+                855.0,
+                520.0
+              ],
+              [
+                880.0,
+                640.0
+              ],
+              [
+                895.0,
+                780.0
+              ],
+              [
+                900.0,
+                920.0
+              ],
+              [
+                870.0,
+                1060.0
+              ],
+              [
+                800.0,
+                1160.0
+              ],
+              [
+                700.0,
+                1195.0
+              ],
+              [
+                610.0,
+                1170.0
+              ],
+              [
+                540.0,
+                1090.0
+              ],
+              [
+                480.0,
+                950.0
+              ],
+              [
+                445.0,
+                800.0
+              ]
+            ]
+          },
+          {
+            "kind": "ellipse",
+            "cx": 690.0,
+            "cy": 370.0,
+            "rx": 175.0,
+            "ry": 115.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "019_01_augmented_rot90/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 971149,
+        "visible_pixels": 971149,
+        "missing_pixels": 0,
+        "search_pixels": 338591,
+        "conflict_pixels": 0,
+        "dark_pixels": 62324,
+        "dark_percent": 6.417553,
+        "cohesive_area_ratio_percent": 6.417553,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 874.0,
+          "cy": 770.0,
+          "r": 562.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                382.0,
+                700.0
+              ],
+              [
+                395.0,
+                565.0
+              ],
+              [
+                440.0,
+                470.0
+              ],
+              [
+                535.0,
+                428.0
+              ],
+              [
+                660.0,
+                412.0
+              ],
+              [
+                785.0,
+                438.0
+              ],
+              [
+                858.0,
+                512.0
+              ],
+              [
+                886.0,
+                630.0
+              ],
+              [
+                900.0,
+                780.0
+              ],
+              [
+                906.0,
+                930.0
+              ],
+              [
+                882.0,
+                1070.0
+              ],
+              [
+                832.0,
+                1180.0
+              ],
+              [
+                758.0,
+                1242.0
+              ],
+              [
+                658.0,
+                1252.0
+              ],
+              [
+                558.0,
+                1200.0
+              ],
+              [
+                472.0,
+                1080.0
+              ],
+              [
+                415.0,
+                900.0
+              ]
+            ]
+          },
+          {
+            "kind": "ellipse",
+            "cx": 688.0,
+            "cy": 362.0,
+            "rx": 178.0,
+            "ry": 118.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Full circular boundary fitted to the visible arcs on the left, bottom and lower-right (x~320 at y~770; y~1360 at x~1000) and the upper arc near y~180 at x~800; the bright lobe at the top-right (x~1150-1420, y~200-450) lies slightly outside the fitted circle and was not included in B."
+      },
+      "result": {
+        "analysis_image": "019_01_augmented_rot90/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 992173,
+        "visible_pixels": 992173,
+        "missing_pixels": 0,
+        "search_pixels": 405394,
+        "conflict_pixels": 0,
+        "dark_pixels": 69362,
+        "dark_percent": 6.990918,
+        "cohesive_area_ratio_percent": 6.990918,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

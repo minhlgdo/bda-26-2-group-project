@@ -1,0 +1,100 @@
+{
+  "image": "014_03.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "few-shot",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-12T00:28:59",
+  "elapsed_s": 175.60513020800136,
+  "requests": 2,
+  "input_tokens": 41297,
+  "output_tokens": 7845,
+  "result": {
+    "sample": "014",
+    "cylinder": "03",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "014_03.png",
+    "analysis_image": "014_03/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 985093,
+    "visible_pixels": 985093,
+    "dark_pixels": 560239,
+    "dark_percent": 56.871686,
+    "cohesive_area_ratio_percent": 56.871686,
+    "label": 3,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "B was fitted as a circle through the visible crack arcs (top crack y~210-230, left arc x~125-150, bottom crack arc y~1150-1270, right fragments x~1230-1260); the larger smooth ring at the bottom (~y=1400) was treated as the outer circle and excluded. Reference patches: the outer zirconia background is light grey (~140-160), while the fracture surface inside the button is a darker mid grey (~100-115) carrying abundant dark speckle/debris, identifying it as the residual-resin candidate zone; the smooth band between the inner crack and the outer ring (~y 1270-1400 at the bottom) is texture-free and was left out of S, as in the reference examples. S is therefore a concentric disc (centre 690,755; r=500) covering the speckled interior. The bright rectangular charging/exposure artefact near (440-665, 440-660) shows the surface but over-brightened; its pixels are all above T=114 and drop out naturally, so no conflicting region was declared.",
+    "review_locations": [
+      "Smooth bottom band between the inner crack arc (~y=1250) and the outer ring (~y=1400), x~400-1000 - excluded from S; verify it is not residual resin",
+      "Bright rectangular artefact at ~(440-665, 440-660): surface visible but over-brightened; verify no dark cohesive pixels are masked by the exposure artefact",
+      "Dark debris cluster and boundary fragments at upper right (~(950-1150, 230-400))",
+      "Dark crack/fragment band at lower left (~(170-350, 850-1080)) just inside the left boundary"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"014\", \"cylinder\": \"03\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"014_03.png\", \"analysis_image\": \"014_03/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 985093, \"visible_pixels\": 985093, \"dark_pixels\": 560239, \"dark_percent\": 56.871686, \"cohesive_area_ratio_percent\": 56.871686, \"label\": 3, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": null, \"expanded_percent\": null}, \"roi_rationale\": \"B was fitted as a circle through the visible crack arcs (top crack y~210-230, left arc x~125-150, bottom crack arc y~1150-1270, right fragments x~1230-1260); the larger smooth ring at the bottom (~y=1400) was treated as the outer circle and excluded. Reference patches: the outer zirconia background is light grey (~140-160), while the fracture surface inside the button is a darker mid grey (~100-115) carrying abundant dark speckle/debris, identifying it as the residual-resin candidate zone; the smooth band between the inner crack and the outer ring (~y 1270-1400 at the bottom) is texture-free and was left out of S, as in the reference examples. S is therefore a concentric disc (centre 690,755; r=500) covering the speckled interior. The bright rectangular charging/exposure artefact near (440-665, 440-660) shows the surface but over-brightened; its pixels are all above T=114 and drop out naturally, so no conflicting region was declared.\", \"review_locations\": [\"Smooth bottom band between the inner crack arc (~y=1250) and the outer ring (~y=1400), x~400-1000 - excluded from S; verify it is not residual resin\", \"Bright rectangular artefact at ~(440-665, 440-660): surface visible but over-brightened; verify no dark cohesive pixels are masked by the exposure artefact\", \"Dark debris cluster and boundary fragments at upper right (~(950-1150, 230-400))\", \"Dark crack/fragment band at lower left (~(170-350, 850-1080)) just inside the left boundary\"]}",
+  "analysis_dir": "results/few-shot/014_03/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 690.0,
+          "cy": 755.0,
+          "r": 560.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 690.0,
+            "cy": 755.0,
+            "r": 500.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Boundary fitted from visible crack arcs: upper crack line (~y=210-230, x=300-970), left arc (~x=125-150, y=500-950), lower-left to bottom crack arc (~x=400-1000, y=1150-1270) and right-side fragments (~x=1230-1260, y=700-1000). Larger ring at bottom/right (~y=1400, x~600; x~1330) treated as the outer circle and excluded."
+      },
+      "result": {
+        "analysis_image": "014_03/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 985093,
+        "visible_pixels": 985093,
+        "missing_pixels": 0,
+        "search_pixels": 785349,
+        "conflict_pixels": 0,
+        "dark_pixels": 560239,
+        "dark_percent": 56.871686,
+        "cohesive_area_ratio_percent": 56.871686,
+        "label": 3,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

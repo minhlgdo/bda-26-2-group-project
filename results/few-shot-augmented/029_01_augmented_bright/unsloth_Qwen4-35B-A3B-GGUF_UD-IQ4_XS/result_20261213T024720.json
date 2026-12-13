@@ -1,0 +1,255 @@
+{
+  "image": "029_01_augmented_bright.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "few-shot-augmented",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-13T02:47:20",
+  "elapsed_s": 107.75217291600165,
+  "requests": 3,
+  "input_tokens": 65067,
+  "output_tokens": 4572,
+  "result": {
+    "sample": "029",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "029_01_augmented_bright.png",
+    "analysis_image": "029_01_augmented_bright/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1055509,
+    "visible_pixels": 1055509,
+    "dark_pixels": 34298,
+    "dark_percent": 3.249428,
+    "cohesive_area_ratio_percent": 3.249428,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": 3.16975,
+      "expanded_percent": 3.735923
+    },
+    "roi_rationale": "B was fitted to the visible arcs of the inner resin-button boundary (top arc y~400-470, left arc x~270-300, right arc x~1250-1300, bottom lobe y~1480-1520), excluding the large outer mounting ring; the full boundary was reconstructable so the whole-surface formula was used. The search area S was placed over the speckled, darker-textured zone in the upper-central part of the fracture surface (residual-resin candidate: mottled texture with grey values mostly in the 70-110 range); within S, pixels with grey value <=114 were counted as cohesive failure. The smooth, brighter streaked region occupying the lower half of the button (grey mostly above ~130) was judged an exposed-zirconia candidate and excluded from S. The speckled band at the lower right of that smooth region (x~950-1280, y~890-1230) has a mixed bright/dark reading and was recorded as a conflict region rather than being assigned arbitrarily.",
+    "review_locations": [
+      "Lower-right speckled band adjacent to the smooth streaked region, x~950-1280, y~890-1230 (orange-outlined conflict region; reading changes the ratio between 3.17% and 3.74%)",
+      "Transition boundary between the dark speckled upper zone and the smooth lower streaked zone around y~950-1010, x~480-1050",
+      "Lower-left lobe edge of the button (x~200-450, y~1050-1300) where the fitted ellipse approximates an irregular resin edge"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"029\", \"cylinder\": \"01\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"029_01_augmented_bright.png\", \"analysis_image\": \"029_01_augmented_bright/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 1055509, \"visible_pixels\": 1055509, \"dark_pixels\": 34298, \"dark_percent\": 3.249428, \"cohesive_area_ratio_percent\": 3.249428, \"label\": 1, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": 3.16975, \"expanded_percent\": 3.735923}, \"roi_rationale\": \"B was fitted to the visible arcs of the inner resin-button boundary (top arc y~400-470, left arc x~270-300, right arc x~1250-1300, bottom lobe y~1480-1520), excluding the large outer mounting ring; the full boundary was reconstructable so the whole-surface formula was used. The search area S was placed over the speckled, darker-textured zone in the upper-central part of the fracture surface (residual-resin candidate: mottled texture with grey values mostly in the 70-110 range); within S, pixels with grey value <=114 were counted as cohesive failure. The smooth, brighter streaked region occupying the lower half of the button (grey mostly above ~130) was judged an exposed-zirconia candidate and excluded from S. The speckled band at the lower right of that smooth region (x~950-1280, y~890-1230) has a mixed bright/dark reading and was recorded as a conflict region rather than being assigned arbitrarily.\", \"review_locations\": [\"Lower-right speckled band adjacent to the smooth streaked region, x~950-1280, y~890-1230 (orange-outlined conflict region; reading changes the ratio between 3.17% and 3.74%)\", \"Transition boundary between the dark speckled upper zone and the smooth lower streaked zone around y~950-1010, x~480-1050\", \"Lower-left lobe edge of the button (x~200-450, y~1050-1300) where the fitted ellipse approximates an irregular resin edge\"]}",
+  "analysis_dir": "results/few-shot-augmented/029_01_augmented_bright/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 790.0,
+          "cy": 920.0,
+          "rx": 560.0,
+          "ry": 600.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                375.0,
+                500.0
+              ],
+              [
+                560.0,
+                400.0
+              ],
+              [
+                900.0,
+                400.0
+              ],
+              [
+                1160.0,
+                470.0
+              ],
+              [
+                1250.0,
+                650.0
+              ],
+              [
+                1230.0,
+                900.0
+              ],
+              [
+                1050.0,
+                980.0
+              ],
+              [
+                750.0,
+                1010.0
+              ],
+              [
+                480.0,
+                900.0
+              ],
+              [
+                380.0,
+                720.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "029_01_augmented_bright/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1055509,
+        "visible_pixels": 1055509,
+        "missing_pixels": 0,
+        "search_pixels": 442802,
+        "conflict_pixels": 0,
+        "dark_pixels": 34298,
+        "dark_percent": 3.249428,
+        "cohesive_area_ratio_percent": 3.249428,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 790.0,
+          "cy": 920.0,
+          "rx": 560.0,
+          "ry": 600.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                375.0,
+                500.0
+              ],
+              [
+                560.0,
+                400.0
+              ],
+              [
+                900.0,
+                400.0
+              ],
+              [
+                1160.0,
+                470.0
+              ],
+              [
+                1250.0,
+                650.0
+              ],
+              [
+                1230.0,
+                900.0
+              ],
+              [
+                1050.0,
+                980.0
+              ],
+              [
+                750.0,
+                1010.0
+              ],
+              [
+                480.0,
+                900.0
+              ],
+              [
+                380.0,
+                720.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                950.0,
+                950.0
+              ],
+              [
+                1260.0,
+                890.0
+              ],
+              [
+                1280.0,
+                1100.0
+              ],
+              [
+                1160.0,
+                1230.0
+              ],
+              [
+                950.0,
+                1160.0
+              ]
+            ]
+          }
+        ],
+        "boundary_note": "Boundary fitted to the visible inner resin-button edge arcs: top arc y~400-470, left arc x~270-300 near y 700-1100, right arc x~1250-1300 near y 600-950, and bottom lobe edge y~1480-1520 near x 500-1100; smoothed into an ellipse (cx=790, cy=920, rx=560, ry=600). Large outer ring excluded."
+      },
+      "result": {
+        "analysis_image": "029_01_augmented_bright/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1055509,
+        "visible_pixels": 1055509,
+        "missing_pixels": 0,
+        "search_pixels": 442802,
+        "conflict_pixels": 85986,
+        "dark_pixels": 34298,
+        "dark_percent": 3.249428,
+        "cohesive_area_ratio_percent": 3.249428,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 3.16975,
+          "expanded_percent": 3.735923
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

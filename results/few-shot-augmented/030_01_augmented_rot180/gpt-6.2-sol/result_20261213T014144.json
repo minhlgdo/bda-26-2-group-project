@@ -1,0 +1,324 @@
+{
+  "image": "030_01_augmented_rot180.png",
+  "model": "gpt-6.2-sol",
+  "variant": "few-shot-augmented",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-13T01:41:44",
+  "elapsed_s": 73.2017223340008,
+  "requests": 2,
+  "input_tokens": 42955,
+  "output_tokens": 1203,
+  "result": {
+    "sample": "030",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "030_01_augmented_rot180.png",
+    "analysis_image": "030_01_augmented_rot180/gpt-6.2-sol/overlay.png",
+    "circle_pixels": 1038597,
+    "visible_pixels": 1038597,
+    "dark_pixels": 46426,
+    "dark_percent": 4.470069,
+    "cohesive_area_ratio_percent": 4.470069,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": 4.469106,
+      "expanded_percent": 4.954761
+    },
+    "roi_rationale": "The inner circle was fitted to the lower-left, bottom, lower-right, and right-side arcs, with the left-side inner edge as a cross-check. The larger irregular perimeter crosses the top edge, but the fitted bonded disk is fully visible. A reference patch near (330, 990) shows a rough network of dark pixels that meet the threshold, consistent with residual resin. A patch near (890, 300) is brighter and more uniform, consistent with exposed zirconia. The search area includes the dark, rough lower rim and adjoining diagonal striations. The weaker diagonal transition above it was flagged as uncertain rather than included in the representative search area. Only original PNG pixels at or below grey value 114 within the search area were counted.",
+    "review_locations": [
+      "Diagonal transition from about (140, 390) to (1015, 740): check whether the sparse dark lines continue the residual-resin pattern.",
+      "Lower linear dark area from about (420, 1065) to (715, 1100) and the dark feature beside a bright edge near (945, 935): check their continuity with the surrounding rough candidate region.",
+      "Upper arc of the fitted inner circle: check the inferred boundary where the inner edge is indistinct, separately from the larger perimeter that crosses the crop."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\n  \"sample\": \"030\",\n  \"cylinder\": \"01\",\n  \"diameter_mm\": null,\n  \"maximum_load_N\": null,\n  \"bonded_area_mm2\": null,\n  \"SBS_MPa\": null,\n  \"cohesive_area_mm2\": null,\n  \"SEM_image\": \"030_01_augmented_rot180.png\",\n  \"analysis_image\": \"030_01_augmented_rot180/gpt-6.2-sol/overlay.png\",\n  \"circle_pixels\": 1038597,\n  \"visible_pixels\": 1038597,\n  \"dark_pixels\": 46426,\n  \"dark_percent\": 4.470069,\n  \"cohesive_area_ratio_percent\": 4.470069,\n  \"label\": 1,\n  \"calculation_method\": \"whole surface measured\",\n  \"threshold_T\": 114,\n  \"occlusion_ratio_percent\": null,\n  \"occlusion_location\": null,\n  \"reading_variation\": {\n    \"conservative_percent\": 4.469106,\n    \"expanded_percent\": 4.954761\n  },\n  \"roi_rationale\": \"The inner circle was fitted to the lower-left, bottom, lower-right, and right-side arcs, with the left-side inner edge as a cross-check. The larger irregular perimeter crosses the top edge, but the fitted bonded disk is fully visible. A reference patch near (330, 990) shows a rough network of dark pixels that meet the threshold, consistent with residual resin. A patch near (890, 300) is brighter and more uniform, consistent with exposed zirconia. The search area includes the dark, rough lower rim and adjoining diagonal striations. The weaker diagonal transition above it was flagged as uncertain rather than included in the representative search area. Only original PNG pixels at or below grey value 114 within the search area were counted.\",\n  \"review_locations\": [\n    \"Diagonal transition from about (140, 390) to (1015, 740): check whether the sparse dark lines continue the residual-resin pattern.\",\n    \"Lower linear dark area from about (420, 1065) to (715, 1100) and the dark feature beside a bright edge near (945, 935): check their continuity with the surrounding rough candidate region.\",\n    \"Upper arc of the fitted inner circle: check the inferred boundary where the inner edge is indistinct, separately from the larger perimeter that crosses the crop.\"\n  ]\n}",
+  "analysis_dir": "results/few-shot-augmented/030_01_augmented_rot180/gpt-6.2-sol",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 664.0,
+          "cy": 613.0,
+          "r": 575.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                67.0,
+                466.0
+              ],
+              [
+                144.0,
+                482.0
+              ],
+              [
+                201.0,
+                513.0
+              ],
+              [
+                268.0,
+                538.0
+              ],
+              [
+                324.0,
+                555.0
+              ],
+              [
+                392.0,
+                590.0
+              ],
+              [
+                470.0,
+                610.0
+              ],
+              [
+                541.0,
+                635.0
+              ],
+              [
+                607.0,
+                665.0
+              ],
+              [
+                679.0,
+                698.0
+              ],
+              [
+                754.0,
+                732.0
+              ],
+              [
+                828.0,
+                762.0
+              ],
+              [
+                902.0,
+                773.0
+              ],
+              [
+                963.0,
+                767.0
+              ],
+              [
+                1018.0,
+                740.0
+              ],
+              [
+                1066.0,
+                724.0
+              ],
+              [
+                1122.0,
+                733.0
+              ],
+              [
+                1172.0,
+                748.0
+              ],
+              [
+                1238.0,
+                746.0
+              ],
+              [
+                1255.0,
+                920.0
+              ],
+              [
+                1115.0,
+                1078.0
+              ],
+              [
+                962.0,
+                1167.0
+              ],
+              [
+                818.0,
+                1217.0
+              ],
+              [
+                528.0,
+                1220.0
+              ],
+              [
+                308.0,
+                1149.0
+              ],
+              [
+                159.0,
+                999.0
+              ],
+              [
+                63.0,
+                805.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                80.0,
+                370.0
+              ],
+              [
+                172.0,
+                395.0
+              ],
+              [
+                241.0,
+                420.0
+              ],
+              [
+                310.0,
+                455.0
+              ],
+              [
+                378.0,
+                481.0
+              ],
+              [
+                454.0,
+                513.0
+              ],
+              [
+                542.0,
+                541.0
+              ],
+              [
+                619.0,
+                561.0
+              ],
+              [
+                696.0,
+                590.0
+              ],
+              [
+                770.0,
+                625.0
+              ],
+              [
+                845.0,
+                662.0
+              ],
+              [
+                907.0,
+                692.0
+              ],
+              [
+                966.0,
+                711.0
+              ],
+              [
+                1018.0,
+                740.0
+              ],
+              [
+                963.0,
+                767.0
+              ],
+              [
+                902.0,
+                773.0
+              ],
+              [
+                828.0,
+                762.0
+              ],
+              [
+                754.0,
+                732.0
+              ],
+              [
+                679.0,
+                698.0
+              ],
+              [
+                607.0,
+                665.0
+              ],
+              [
+                541.0,
+                635.0
+              ],
+              [
+                470.0,
+                610.0
+              ],
+              [
+                392.0,
+                590.0
+              ],
+              [
+                324.0,
+                555.0
+              ],
+              [
+                268.0,
+                538.0
+              ],
+              [
+                201.0,
+                513.0
+              ],
+              [
+                144.0,
+                482.0
+              ],
+              [
+                67.0,
+                466.0
+              ]
+            ]
+          }
+        ],
+        "boundary_note": "Fitted the inner circle chiefly from the lower-left, bottom, lower-right and right-side arcs, supported by the left-side inner edge. The larger irregular perimeter runs out of the top of the frame, but the fitted inner bonded disk does not."
+      },
+      "result": {
+        "analysis_image": "030_01_augmented_rot180/gpt-6.2-sol/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1038597,
+        "visible_pixels": 1038597,
+        "missing_pixels": 0,
+        "search_pixels": 464937,
+        "conflict_pixels": 86541,
+        "dark_pixels": 46426,
+        "dark_percent": 4.470069,
+        "cohesive_area_ratio_percent": 4.470069,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 4.469106,
+          "expanded_percent": 4.954761
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

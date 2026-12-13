@@ -1,0 +1,228 @@
+{
+  "image": "035_02_no pt.png",
+  "model": "mlx-community/Inkling-2-Mini-4bit",
+  "variant": "zero-shot",
+  "example_images": [],
+  "started_at": "2026-12-12T08:59:21",
+  "elapsed_s": 398.9562961250049,
+  "requests": 3,
+  "input_tokens": 45245,
+  "output_tokens": 12693,
+  "result": {
+    "sample": "035",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "035_02_no pt.png",
+    "analysis_image": "035_02_no pt/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+    "circle_pixels": 477821,
+    "visible_pixels": 477821,
+    "dark_pixels": 206438,
+    "dark_percent": 43.204045,
+    "cohesive_area_ratio_percent": 43.204045,
+    "label": 2,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": 41.249129,
+      "expanded_percent": 43.204045
+    },
+    "roi_rationale": "File name contains 'no pt', so read directly from original (non-platinized) contrast. Reference patches chosen inside the inner button: residual-resin candidate at the dark grey upper band of the interior (≈(700,430), grey <114) and exposed-zirconia candidate in the bright speckle field of the lower interior (≈(760,900), grey >114). The bright-to-dark transition is the diagonal arc crossing the upper interior; S is the full inner bonding-boundary circle (cx=775, cy=760, r=390) so that the whole button surface is checked with the same T=114 rule. The dark perimeter ring and the strongly dark upper/right band (≈(980,520)) are well below 114 and were counted; scattered dark speckles inside the bright region were also counted as cohesive failure (grey≤114). A thin curved crescent along the fuzzy lower edge of the upper dark band (≈(640,585)) is treated as the conflict region: it is excluded in the conservative reading and included (threshold rule applied) in the expanded reading.",
+    "review_locations": [
+      "Perimeter dark ring vs. yellow boundary (≈(775,368) top and ≈(1140,760) right): confirm the boundary at r=390 coincides with the outer edge of the button rim.",
+      "Upper dark residual-resin band lower edge and the orange-outlined conflict crescent (≈(830,480)): check whether the transition is a clean arc or speckle-mixed fuzz; no pixels outside the crescent were excluded.",
+      "Scattered dark speckles inside the bright light-blue interior (≈(700,880)): confirm they are speckle noise rather than a separate dark feature; leaving them in follows the T=114 criterion.",
+      "Left notch/protrusion at ≈(382,920): confirm it lies outside the yellow boundary and was not included in B."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"035\",\"cylinder\":\"02\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"035_02_no pt.png\",\"analysis_image\":\"035_02_no pt/mlx-community_Inkling-2-Mini-4bit/overlay.png\",\"circle_pixels\":477821,\"visible_pixels\":477821,\"dark_pixels\":206438,\"dark_percent\":43.204045,\"cohesive_area_ratio_percent\":43.204045,\"label\":2,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":41.249129,\"expanded_percent\":43.204045},\"roi_rationale\":\"File name contains 'no pt', so read directly from original (non-platinized) contrast. Reference patches chosen inside the inner button: residual-resin candidate at the dark grey upper band of the interior (≈(700,430), grey <114) and exposed-zirconia candidate in the bright speckle field of the lower interior (≈(760,900), grey >114). The bright-to-dark transition is the diagonal arc crossing the upper interior; S is the full inner bonding-boundary circle (cx=775, cy=760, r=390) so that the whole button surface is checked with the same T=114 rule. The dark perimeter ring and the strongly dark upper/right band (≈(980,520)) are well below 114 and were counted; scattered dark speckles inside the bright region were also counted as cohesive failure (grey≤114). A thin curved crescent along the fuzzy lower edge of the upper dark band (≈(640,585)) is treated as the conflict region: it is excluded in the conservative reading and included (threshold rule applied) in the expanded reading.\",\"review_locations\":[\"Perimeter dark ring vs. yellow boundary (≈(775,368) top and ≈(1140,760) right): confirm the boundary at r=390 coincides with the outer edge of the button rim.\",\"Upper dark residual-resin band lower edge and the orange-outlined conflict crescent (≈(830,480)): check whether the transition is a clean arc or speckle-mixed fuzz; no pixels outside the crescent were excluded.\",\"Scattered dark speckles inside the bright light-blue interior (≈(700,880)): confirm they are speckle noise rather than a separate dark feature; leaving them in follows the T=114 criterion.\",\"Left notch/protrusion at ≈(382,920): confirm it lies outside the yellow boundary and was not included in B.\"]}",
+  "analysis_dir": "results/zero-shot/035_02_no pt/mlx-community_Inkling-2-Mini-4bit",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 775.0,
+          "cy": 760.0,
+          "r": 390.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 775.0,
+            "cy": 760.0,
+            "r": 390.0
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                470.0,
+                610.0
+              ],
+              [
+                560.0,
+                555.0
+              ],
+              [
+                700.0,
+                500.0
+              ],
+              [
+                830.0,
+                445.0
+              ],
+              [
+                870.0,
+                440.0
+              ],
+              [
+                850.0,
+                480.0
+              ],
+              [
+                700.0,
+                530.0
+              ],
+              [
+                560.0,
+                600.0
+              ],
+              [
+                470.0,
+                650.0
+              ]
+            ]
+          }
+        ],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "035_02_no pt/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 477821,
+        "visible_pixels": 477821,
+        "missing_pixels": 0,
+        "search_pixels": 477821,
+        "conflict_pixels": 15101,
+        "dark_pixels": 206438,
+        "dark_percent": 43.204045,
+        "cohesive_area_ratio_percent": 43.204045,
+        "label": 2,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 40.238918,
+          "expanded_percent": 43.204045
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 775.0,
+          "cy": 760.0,
+          "r": 390.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 775.0,
+            "cy": 760.0,
+            "r": 390.0
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                470.0,
+                645.0
+              ],
+              [
+                560.0,
+                590.0
+              ],
+              [
+                700.0,
+                535.0
+              ],
+              [
+                830.0,
+                480.0
+              ],
+              [
+                870.0,
+                470.0
+              ],
+              [
+                850.0,
+                505.0
+              ],
+              [
+                700.0,
+                565.0
+              ],
+              [
+                560.0,
+                635.0
+              ],
+              [
+                470.0,
+                675.0
+              ]
+            ]
+          }
+        ],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "035_02_no pt/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 477821,
+        "visible_pixels": 477821,
+        "missing_pixels": 0,
+        "search_pixels": 477821,
+        "conflict_pixels": 13836,
+        "dark_pixels": 206438,
+        "dark_percent": 43.204045,
+        "cohesive_area_ratio_percent": 43.204045,
+        "label": 2,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 41.249129,
+          "expanded_percent": 43.204045
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

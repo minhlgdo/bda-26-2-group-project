@@ -1,0 +1,345 @@
+{
+  "image": "011_02.png",
+  "model": "claude-opus-5-5",
+  "variant": "zero-shot",
+  "example_images": [],
+  "started_at": "2026-12-12T10:43:23",
+  "elapsed_s": 37.31251483300002,
+  "requests": 2,
+  "input_tokens": 24860,
+  "output_tokens": 2335,
+  "result": {
+    "sample": "011",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "011_02.png",
+    "analysis_image": "011_02/claude-opus-5-5/overlay.png",
+    "circle_pixels": 1319073,
+    "visible_pixels": 1319073,
+    "dark_pixels": 354850,
+    "dark_percent": 26.901468,
+    "cohesive_area_ratio_percent": 26.901468,
+    "label": 2,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": 26.867656,
+      "expanded_percent": 28.789385
+    },
+    "roi_rationale": "Bonded boundary B is a circle (centre 860,825; r 648). It was fitted to the thin outer bonding-edge arc on the left (x≈215, y 600–1300), the lower arc (y≈1470) and the top and right edges of the resin remnant. The large outer circle was excluded. The whole bonded surface lies inside the image, so nothing is missing. The search area S is the textured resin remnant that covers most of B: a mid-grey, granular surface with pores and streaks, read as residual resin. It is clearly separate from the smooth, uniform grey background outside B. No numeric reference patches were taken. The resin patch is the textured remnant interior, and the comparison region is the smooth surface outside the remnant edge. The common threshold T=114 was applied without change. Dark pixels at or below 114 cluster in the lower and lower-right parts of the remnant, in pores, and in linear dark areas along the remnant edge. The narrow crescent between the remnant edge and the left boundary arc has an ambiguous, thin-film-like texture. It is treated as a conflict region: leaving it out gives 26.87%, including it gives 28.79%. The representative value (26.90%) keeps this crescent out of S.",
+    "review_locations": [
+      "Left crescent between the remnant edge and the bonding arc (x 215–360, y 610–1380): unclear whether it is residual resin or a thin adhesive film",
+      "Dark band along the remnant edge at the lower right and bottom (x 1150–1450, y 1000–1420): includes edge shadow and linear dark areas next to bright lines",
+      "Linear dark rims along the jagged right edge (x 1380–1500, y 480–1000) and around the small debris particles at (1275,470) and (1365,840)",
+      "Bright rectangle at the lower right (x>1390, y>1270): it lies outside B, but check that it is an imaging artefact"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"011\",\"cylinder\":\"02\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"011_02.png\",\"analysis_image\":\"011_02/claude-opus-5-5/overlay.png\",\"circle_pixels\":1319073,\"visible_pixels\":1319073,\"dark_pixels\":354850,\"dark_percent\":26.901468,\"cohesive_area_ratio_percent\":26.901468,\"label\":2,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":26.867656,\"expanded_percent\":28.789385},\"roi_rationale\":\"Bonded boundary B is a circle (centre 860,825; r 648). It was fitted to the thin outer bonding-edge arc on the left (x≈215, y 600–1300), the lower arc (y≈1470) and the top and right edges of the resin remnant. The large outer circle was excluded. The whole bonded surface lies inside the image, so nothing is missing. The search area S is the textured resin remnant that covers most of B: a mid-grey, granular surface with pores and streaks, read as residual resin. It is clearly separate from the smooth, uniform grey background outside B. No numeric reference patches were taken. The resin patch is the textured remnant interior, and the comparison region is the smooth surface outside the remnant edge. The common threshold T=114 was applied without change. Dark pixels at or below 114 cluster in the lower and lower-right parts of the remnant, in pores, and in linear dark areas along the remnant edge. The narrow crescent between the remnant edge and the left boundary arc has an ambiguous, thin-film-like texture. It is treated as a conflict region: leaving it out gives 26.87%, including it gives 28.79%. The representative value (26.90%) keeps this crescent out of S.\",\"review_locations\":[\"Left crescent between the remnant edge and the bonding arc (x 215–360, y 610–1380): unclear whether it is residual resin or a thin adhesive film\",\"Dark band along the remnant edge at the lower right and bottom (x 1150–1450, y 1000–1420): includes edge shadow and linear dark areas next to bright lines\",\"Linear dark rims along the jagged right edge (x 1380–1500, y 480–1000) and around the small debris particles at (1275,470) and (1365,840)\",\"Bright rectangle at the lower right (x>1390, y>1270): it lies outside B, but check that it is an imaging artefact\"]}",
+  "analysis_dir": "results/zero-shot/011_02/claude-opus-5-5",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 860.0,
+          "cy": 825.0,
+          "r": 648.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                310.0,
+                400.0
+              ],
+              [
+                380.0,
+                345.0
+              ],
+              [
+                440.0,
+                330.0
+              ],
+              [
+                470.0,
+                305.0
+              ],
+              [
+                545.0,
+                300.0
+              ],
+              [
+                560.0,
+                255.0
+              ],
+              [
+                610.0,
+                230.0
+              ],
+              [
+                750.0,
+                180.0
+              ],
+              [
+                990.0,
+                160.0
+              ],
+              [
+                1100.0,
+                195.0
+              ],
+              [
+                1170.0,
+                250.0
+              ],
+              [
+                1250.0,
+                300.0
+              ],
+              [
+                1330.0,
+                380.0
+              ],
+              [
+                1380.0,
+                470.0
+              ],
+              [
+                1380.0,
+                500.0
+              ],
+              [
+                1420.0,
+                560.0
+              ],
+              [
+                1440.0,
+                640.0
+              ],
+              [
+                1420.0,
+                700.0
+              ],
+              [
+                1440.0,
+                790.0
+              ],
+              [
+                1450.0,
+                820.0
+              ],
+              [
+                1495.0,
+                860.0
+              ],
+              [
+                1500.0,
+                910.0
+              ],
+              [
+                1470.0,
+                980.0
+              ],
+              [
+                1420.0,
+                1050.0
+              ],
+              [
+                1390.0,
+                1120.0
+              ],
+              [
+                1330.0,
+                1190.0
+              ],
+              [
+                1300.0,
+                1240.0
+              ],
+              [
+                1240.0,
+                1310.0
+              ],
+              [
+                1170.0,
+                1370.0
+              ],
+              [
+                1080.0,
+                1400.0
+              ],
+              [
+                950.0,
+                1440.0
+              ],
+              [
+                800.0,
+                1430.0
+              ],
+              [
+                680.0,
+                1415.0
+              ],
+              [
+                620.0,
+                1380.0
+              ],
+              [
+                560.0,
+                1320.0
+              ],
+              [
+                470.0,
+                1270.0
+              ],
+              [
+                410.0,
+                1170.0
+              ],
+              [
+                360.0,
+                1050.0
+              ],
+              [
+                330.0,
+                900.0
+              ],
+              [
+                320.0,
+                780.0
+              ],
+              [
+                350.0,
+                650.0
+              ],
+              [
+                300.0,
+                560.0
+              ],
+              [
+                280.0,
+                530.0
+              ],
+              [
+                330.0,
+                500.0
+              ],
+              [
+                320.0,
+                450.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                300.0,
+                610.0
+              ],
+              [
+                350.0,
+                650.0
+              ],
+              [
+                320.0,
+                780.0
+              ],
+              [
+                330.0,
+                900.0
+              ],
+              [
+                360.0,
+                1050.0
+              ],
+              [
+                410.0,
+                1170.0
+              ],
+              [
+                470.0,
+                1270.0
+              ],
+              [
+                560.0,
+                1320.0
+              ],
+              [
+                620.0,
+                1380.0
+              ],
+              [
+                560.0,
+                1360.0
+              ],
+              [
+                440.0,
+                1320.0
+              ],
+              [
+                350.0,
+                1250.0
+              ],
+              [
+                280.0,
+                1150.0
+              ],
+              [
+                230.0,
+                1000.0
+              ],
+              [
+                215.0,
+                860.0
+              ],
+              [
+                235.0,
+                720.0
+              ]
+            ]
+          }
+        ],
+        "boundary_note": "Circle fitted to the thin outer bonding-edge arc on the left (x≈215, y 600–1300), the lower arc (y≈1470) and the upper/right edges of the resin remnant."
+      },
+      "result": {
+        "analysis_image": "011_02/claude-opus-5-5/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1319073,
+        "visible_pixels": 1319073,
+        "missing_pixels": 0,
+        "search_pixels": 1167250,
+        "conflict_pixels": 74026,
+        "dark_pixels": 354850,
+        "dark_percent": 26.901468,
+        "cohesive_area_ratio_percent": 26.901468,
+        "label": 2,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 26.867656,
+          "expanded_percent": 28.789385
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

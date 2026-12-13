@@ -1,0 +1,119 @@
+{
+  "image": "020_02_augmented_rot180.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "zero-shot-augmented",
+  "example_images": [],
+  "started_at": "2026-12-13T00:47:26",
+  "elapsed_s": 68.46337741699972,
+  "requests": 2,
+  "input_tokens": 17443,
+  "output_tokens": 2781,
+  "result": {
+    "sample": "020",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "020_02_augmented_rot180.png",
+    "analysis_image": "020_02_augmented_rot180/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1286729,
+    "visible_pixels": 1286729,
+    "dark_pixels": 105516,
+    "dark_percent": 8.200328,
+    "cohesive_area_ratio_percent": 8.200328,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "The bonded button is a single large disc whose rim is visible on all sides, so the inner bonding boundary B was fitted as a circle to the observable rim arcs (left, right, bottom, and the near-tangent top edge); the large outer circle of the mounting was excluded. The whole fracture surface is visible, so the whole-surface formula was used with no missing area M. The search area S was placed on the rough, heavily speckled upper-central band of the fracture surface plus the streaked dark-marked zone below it, because this is where the dark (grey <=114) residual-resin candidates and dark linear/pit features concentrate; the smooth bright lower half of the button (uniform mid-grey, few dark specks, morphology of exposed zirconia/adhesive) was left out of S. Reference basis: dark speckled patches in the upper band (mean grey clearly below 114, e.g. around (400,300) and (950,280)) were treated as residual-resin candidates, while the smooth bright lower region (e.g. around (700,950)) was treated as the brighter exposed-zirconia candidate.",
+    "review_locations": [
+      "Upper band boundary between the speckled dark region (y~150-550) and the smooth bright region, around (350-900, 550-650), where partial resin coverage is ambiguous",
+      "Streaked dark curved marks around (300-780, 560-800), including whether the dark linear features adjacent to bright lines belong to the cohesive region",
+      "Dark speckles scattered in the otherwise smooth lower half (e.g. near (790,1090) and (990,1190)), currently outside S",
+      "Rough upper rim zone (y~0-150) between the fitted boundary and the dark ragged edge, where resin/zirconia contrast is unclear"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"020\", \"cylinder\": \"02\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"020_02_augmented_rot180.png\", \"analysis_image\": \"020_02_augmented_rot180/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 1286729, \"visible_pixels\": 1286729, \"dark_pixels\": 105516, \"dark_percent\": 8.200328, \"cohesive_area_ratio_percent\": 8.200328, \"label\": 1, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": null, \"expanded_percent\": null}, \"roi_rationale\": \"The bonded button is a single large disc whose rim is visible on all sides, so the inner bonding boundary B was fitted as a circle to the observable rim arcs (left, right, bottom, and the near-tangent top edge); the large outer circle of the mounting was excluded. The whole fracture surface is visible, so the whole-surface formula was used with no missing area M. The search area S was placed on the rough, heavily speckled upper-central band of the fracture surface plus the streaked dark-marked zone below it, because this is where the dark (grey <=114) residual-resin candidates and dark linear/pit features concentrate; the smooth bright lower half of the button (uniform mid-grey, few dark specks, morphology of exposed zirconia/adhesive) was left out of S. Reference basis: dark speckled patches in the upper band (mean grey clearly below 114, e.g. around (400,300) and (950,280)) were treated as residual-resin candidates, while the smooth bright lower region (e.g. around (700,950)) was treated as the brighter exposed-zirconia candidate.\", \"review_locations\": [\"Upper band boundary between the speckled dark region (y~150-550) and the smooth bright region, around (350-900, 550-650), where partial resin coverage is ambiguous\", \"Streaked dark curved marks around (300-780, 560-800), including whether the dark linear features adjacent to bright lines belong to the cohesive region\", \"Dark speckles scattered in the otherwise smooth lower half (e.g. near (790,1090) and (990,1190)), currently outside S\", \"Rough upper rim zone (y~0-150) between the fitted boundary and the dark ragged edge, where resin/zirconia contrast is unclear\"]}",
+  "analysis_dir": "results/zero-shot-augmented/020_02_augmented_rot180/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 670.0,
+          "cy": 655.0,
+          "r": 640.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 650.0,
+            "cy": 370.0,
+            "rx": 520.0,
+            "ry": 270.0,
+            "angle_deg": 0.0
+          },
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                250.0,
+                540.0
+              ],
+              [
+                760.0,
+                560.0
+              ],
+              [
+                780.0,
+                800.0
+              ],
+              [
+                300.0,
+                810.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Boundary fitted to the visible outer rim arcs on the left, right and bottom of the resin button; the top of the button is nearly tangent to the image top edge and a small arc may be cropped."
+      },
+      "result": {
+        "analysis_image": "020_02_augmented_rot180/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1286729,
+        "visible_pixels": 1286729,
+        "missing_pixels": 0,
+        "search_pixels": 533299,
+        "conflict_pixels": 0,
+        "dark_pixels": 105516,
+        "dark_percent": 8.200328,
+        "cohesive_area_ratio_percent": 8.200328,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

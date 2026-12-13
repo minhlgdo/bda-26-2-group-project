@@ -1,0 +1,514 @@
+{
+  "image": "020_04_augmented_fliph.png",
+  "model": "gpt-6.2-sol",
+  "variant": "few-shot-augmented",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-13T01:19:47",
+  "elapsed_s": 70.54288579100012,
+  "requests": 2,
+  "input_tokens": 42998,
+  "output_tokens": 1260,
+  "result": {
+    "sample": "020",
+    "cylinder": "04",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "020_04_augmented_fliph.png",
+    "analysis_image": "020_04_augmented_fliph/gpt-6.2-sol/overlay.png",
+    "circle_pixels": 1013461,
+    "visible_pixels": 1013461,
+    "dark_pixels": 114352,
+    "dark_percent": 11.283315,
+    "cohesive_area_ratio_percent": 11.283315,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": 11.272165,
+      "expanded_percent": 11.69083
+    },
+    "roi_rationale": "The inner bonded circle (center 745, 849 px; radius 568 px) follows the upper crest and the left and right inner arcs, excluding the irregular outer rim. The fitted area is fully visible. The rough upper-central reference patch near (575, 535) contains a linear dark band adjacent to brighter lines, with many pixels at or below 114. The finer-textured lower-central exposed-zirconia reference patch near (760, 1130) is relatively bright and visually mostly above 114. The search area follows the rough upper field, the left cluster of dark-edged fragments, and the stippled upper-right field. The broad bright lower field was excluded. The diffuse transition and lower-right linear bands were treated as disputed regions rather than assigned a material or a cause of shading from contrast alone.",
+    "review_locations": [
+      "Stippled transition from the left-middle to the center-right, approximately x=180–1035 px and y=685–970 px: check where the dark specks become sparse against the brighter field.",
+      "Lower-right inner margin, approximately x=1100–1310 px and y=860–1115 px: check the narrow dark bands adjacent to brighter linear features.",
+      "Lower arc near (745, 1417): verify the fitted inner boundary rather than the irregular outer rim that reaches the image edge."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\n  \"sample\": \"020\",\n  \"cylinder\": \"04\",\n  \"diameter_mm\": null,\n  \"maximum_load_N\": null,\n  \"bonded_area_mm2\": null,\n  \"SBS_MPa\": null,\n  \"cohesive_area_mm2\": null,\n  \"SEM_image\": \"020_04_augmented_fliph.png\",\n  \"analysis_image\": \"020_04_augmented_fliph/gpt-6.2-sol/overlay.png\",\n  \"circle_pixels\": 1013461,\n  \"visible_pixels\": 1013461,\n  \"dark_pixels\": 114352,\n  \"dark_percent\": 11.283315,\n  \"cohesive_area_ratio_percent\": 11.283315,\n  \"label\": 1,\n  \"calculation_method\": \"whole surface measured\",\n  \"threshold_T\": 114,\n  \"occlusion_ratio_percent\": null,\n  \"occlusion_location\": null,\n  \"reading_variation\": {\n    \"conservative_percent\": 11.272165,\n    \"expanded_percent\": 11.69083\n  },\n  \"roi_rationale\": \"The inner bonded circle (center 745, 849 px; radius 568 px) follows the upper crest and the left and right inner arcs, excluding the irregular outer rim. The fitted area is fully visible. The rough upper-central reference patch near (575, 535) contains a linear dark band adjacent to brighter lines, with many pixels at or below 114. The finer-textured lower-central exposed-zirconia reference patch near (760, 1130) is relatively bright and visually mostly above 114. The search area follows the rough upper field, the left cluster of dark-edged fragments, and the stippled upper-right field. The broad bright lower field was excluded. The diffuse transition and lower-right linear bands were treated as disputed regions rather than assigned a material or a cause of shading from contrast alone.\",\n  \"review_locations\": [\n    \"Stippled transition from the left-middle to the center-right, approximately x=180–1035 px and y=685–970 px: check where the dark specks become sparse against the brighter field.\",\n    \"Lower-right inner margin, approximately x=1100–1310 px and y=860–1115 px: check the narrow dark bands adjacent to brighter linear features.\",\n    \"Lower arc near (745, 1417): verify the fitted inner boundary rather than the irregular outer rim that reaches the image edge.\"\n  ]\n}",
+  "analysis_dir": "results/few-shot-augmented/020_04_augmented_fliph/gpt-6.2-sol",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 745.0,
+          "cy": 849.0,
+          "r": 568.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                188.0,
+                842.0
+              ],
+              [
+                188.0,
+                684.0
+              ],
+              [
+                227.0,
+                588.0
+              ],
+              [
+                278.0,
+                506.0
+              ],
+              [
+                331.0,
+                460.0
+              ],
+              [
+                404.0,
+                418.0
+              ],
+              [
+                463.0,
+                373.0
+              ],
+              [
+                544.0,
+                326.0
+              ],
+              [
+                630.0,
+                288.0
+              ],
+              [
+                724.0,
+                266.0
+              ],
+              [
+                808.0,
+                280.0
+              ],
+              [
+                909.0,
+                302.0
+              ],
+              [
+                1005.0,
+                339.0
+              ],
+              [
+                1108.0,
+                396.0
+              ],
+              [
+                1209.0,
+                503.0
+              ],
+              [
+                1274.0,
+                599.0
+              ],
+              [
+                1317.0,
+                693.0
+              ],
+              [
+                1333.0,
+                819.0
+              ],
+              [
+                1297.0,
+                851.0
+              ],
+              [
+                1247.0,
+                865.0
+              ],
+              [
+                1191.0,
+                892.0
+              ],
+              [
+                1142.0,
+                910.0
+              ],
+              [
+                1088.0,
+                909.0
+              ],
+              [
+                1035.0,
+                936.0
+              ],
+              [
+                970.0,
+                917.0
+              ],
+              [
+                930.0,
+                890.0
+              ],
+              [
+                865.0,
+                889.0
+              ],
+              [
+                818.0,
+                867.0
+              ],
+              [
+                767.0,
+                864.0
+              ],
+              [
+                720.0,
+                838.0
+              ],
+              [
+                690.0,
+                799.0
+              ],
+              [
+                668.0,
+                765.0
+              ],
+              [
+                651.0,
+                724.0
+              ],
+              [
+                611.0,
+                691.0
+              ],
+              [
+                576.0,
+                665.0
+              ],
+              [
+                538.0,
+                664.0
+              ],
+              [
+                504.0,
+                664.0
+              ],
+              [
+                467.0,
+                678.0
+              ],
+              [
+                449.0,
+                709.0
+              ],
+              [
+                415.0,
+                752.0
+              ],
+              [
+                379.0,
+                774.0
+              ],
+              [
+                339.0,
+                794.0
+              ],
+              [
+                295.0,
+                796.0
+              ],
+              [
+                256.0,
+                816.0
+              ],
+              [
+                224.0,
+                839.0
+              ]
+            ]
+          },
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                226.0,
+                641.0
+              ],
+              [
+                244.0,
+                564.0
+              ],
+              [
+                275.0,
+                523.0
+              ],
+              [
+                315.0,
+                526.0
+              ],
+              [
+                335.0,
+                552.0
+              ],
+              [
+                354.0,
+                599.0
+              ],
+              [
+                381.0,
+                623.0
+              ],
+              [
+                421.0,
+                637.0
+              ],
+              [
+                450.0,
+                660.0
+              ],
+              [
+                427.0,
+                733.0
+              ],
+              [
+                352.0,
+                793.0
+              ],
+              [
+                260.0,
+                815.0
+              ],
+              [
+                194.0,
+                837.0
+              ],
+              [
+                198.0,
+                716.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                548.0,
+                686.0
+              ],
+              [
+                611.0,
+                689.0
+              ],
+              [
+                652.0,
+                725.0
+              ],
+              [
+                674.0,
+                769.0
+              ],
+              [
+                719.0,
+                823.0
+              ],
+              [
+                759.0,
+                856.0
+              ],
+              [
+                819.0,
+                876.0
+              ],
+              [
+                867.0,
+                889.0
+              ],
+              [
+                933.0,
+                893.0
+              ],
+              [
+                1008.0,
+                922.0
+              ],
+              [
+                1036.0,
+                950.0
+              ],
+              [
+                995.0,
+                972.0
+              ],
+              [
+                915.0,
+                957.0
+              ],
+              [
+                834.0,
+                939.0
+              ],
+              [
+                759.0,
+                919.0
+              ],
+              [
+                695.0,
+                890.0
+              ],
+              [
+                618.0,
+                867.0
+              ],
+              [
+                552.0,
+                850.0
+              ],
+              [
+                468.0,
+                849.0
+              ],
+              [
+                385.0,
+                866.0
+              ],
+              [
+                301.0,
+                892.0
+              ],
+              [
+                208.0,
+                923.0
+              ],
+              [
+                174.0,
+                910.0
+              ],
+              [
+                185.0,
+                844.0
+              ],
+              [
+                235.0,
+                828.0
+              ],
+              [
+                291.0,
+                811.0
+              ],
+              [
+                354.0,
+                803.0
+              ],
+              [
+                422.0,
+                775.0
+              ],
+              [
+                478.0,
+                745.0
+              ],
+              [
+                519.0,
+                712.0
+              ]
+            ]
+          },
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                1096.0,
+                994.0
+              ],
+              [
+                1131.0,
+                941.0
+              ],
+              [
+                1194.0,
+                908.0
+              ],
+              [
+                1252.0,
+                880.0
+              ],
+              [
+                1309.0,
+                859.0
+              ],
+              [
+                1312.0,
+                940.0
+              ],
+              [
+                1294.0,
+                1022.0
+              ],
+              [
+                1252.0,
+                1090.0
+              ],
+              [
+                1199.0,
+                1114.0
+              ],
+              [
+                1162.0,
+                1090.0
+              ],
+              [
+                1137.0,
+                1046.0
+              ]
+            ]
+          }
+        ],
+        "boundary_note": "Fit to upper crest and upper-left arc, mid-left inner margin, and upper-right to mid-right inner arc; do not follow peripheral flash or the irregular outer extension at the bottom."
+      },
+      "result": {
+        "analysis_image": "020_04_augmented_fliph/gpt-6.2-sol/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1013461,
+        "visible_pixels": 1013461,
+        "missing_pixels": 0,
+        "search_pixels": 473884,
+        "conflict_pixels": 110249,
+        "dark_pixels": 114352,
+        "dark_percent": 11.283315,
+        "cohesive_area_ratio_percent": 11.283315,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 11.272165,
+          "expanded_percent": 11.69083
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

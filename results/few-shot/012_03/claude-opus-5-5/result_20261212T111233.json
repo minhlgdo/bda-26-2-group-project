@@ -1,0 +1,277 @@
+{
+  "image": "012_03.png",
+  "model": "claude-opus-5-5",
+  "variant": "few-shot",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-12T11:12:33",
+  "elapsed_s": 96.72435629100073,
+  "requests": 3,
+  "input_tokens": 84486,
+  "output_tokens": 2670,
+  "result": {
+    "sample": "012",
+    "cylinder": "03",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "012_03.png",
+    "analysis_image": "012_03/claude-opus-5-5/overlay.png",
+    "circle_pixels": 983259,
+    "visible_pixels": 983259,
+    "dark_pixels": 597354,
+    "dark_percent": 60.752457,
+    "cohesive_area_ratio_percent": 60.752457,
+    "label": 3,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": 60.752457,
+      "expanded_percent": 71.807733
+    },
+    "roi_rationale": "I fitted the bonded area B as an ellipse (centre 752,928; semi-axes 567 x 552 px) to the inner bonding boundary. The left arc is at about x 185, the right arc at about x 1320, the top arc at about y 378 and the bottom arc at about y 1478. The large outer ring and the curled resin flash at the upper right are left out. The whole of B is inside the image, so nothing is hidden. I compared two small areas by eye; I did not measure their grey values. The residual-resin candidate is the darker, rough, granular surface in the upper and central part of B (around 750,700). The exposed-zirconia candidate is the brighter, smoother band in the lower part of B (around 750,1320, y about 1250–1400). The search area S covers the upper part of B down to y about 1115, which is where the rough dark texture stops. The pixels at grey value 114 or below in S make up C. There is a transition band at y 1117–1230 with intermediate grey and fading texture. I could not settle that band either way, so I marked it as a conflict region: leaving it out gives 60.75%, and adding it gives 71.81%. Both values are in class 3. The representative value leaves it out because the evidence for it is weaker. No specimen size, load or bonded area in mm² was provided, so those fields and cohesive_area_mm2 are null.",
+    "review_locations": [
+      "Transition band at y 1115–1230 across the lower half of B (conflict region): check whether the intermediate-grey textured surface is residual resin or zirconia.",
+      "Lower bright band at y 1250–1400: confirm it is exposed zirconia.",
+      "Straight lower edge of S at y about 1115: in reality the boundary is gradual, so it may need to follow the texture change more closely.",
+      "Boundary arcs on the upper left (about 330–480, 450–560) and right (about 1230–1310, 650–1000): debris at the edge and dark rims may be counted as dark pixels.",
+      "Upper-right edge near the resin flash (about 900–1250, 380–720): check the fitted boundary there."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"012\",\"cylinder\":\"03\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"012_03.png\",\"analysis_image\":\"012_03/claude-opus-5-5/overlay.png\",\"circle_pixels\":983259,\"visible_pixels\":983259,\"dark_pixels\":597354,\"dark_percent\":60.752457,\"cohesive_area_ratio_percent\":60.752457,\"label\":3,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":60.752457,\"expanded_percent\":71.807733},\"roi_rationale\":\"I fitted the bonded area B as an ellipse (centre 752,928; semi-axes 567 x 552 px) to the inner bonding boundary. The left arc is at about x 185, the right arc at about x 1320, the top arc at about y 378 and the bottom arc at about y 1478. The large outer ring and the curled resin flash at the upper right are left out. The whole of B is inside the image, so nothing is hidden. I compared two small areas by eye; I did not measure their grey values. The residual-resin candidate is the darker, rough, granular surface in the upper and central part of B (around 750,700). The exposed-zirconia candidate is the brighter, smoother band in the lower part of B (around 750,1320, y about 1250–1400). The search area S covers the upper part of B down to y about 1115, which is where the rough dark texture stops. The pixels at grey value 114 or below in S make up C. There is a transition band at y 1117–1230 with intermediate grey and fading texture. I could not settle that band either way, so I marked it as a conflict region: leaving it out gives 60.75%, and adding it gives 71.81%. Both values are in class 3. The representative value leaves it out because the evidence for it is weaker. No specimen size, load or bonded area in mm² was provided, so those fields and cohesive_area_mm2 are null.\",\"review_locations\":[\"Transition band at y 1115–1230 across the lower half of B (conflict region): check whether the intermediate-grey textured surface is residual resin or zirconia.\",\"Lower bright band at y 1250–1400: confirm it is exposed zirconia.\",\"Straight lower edge of S at y about 1115: in reality the boundary is gradual, so it may need to follow the texture change more closely.\",\"Boundary arcs on the upper left (about 330–480, 450–560) and right (about 1230–1310, 650–1000): debris at the edge and dark rims may be counted as dark pixels.\",\"Upper-right edge near the resin flash (about 900–1250, 380–720): check the fitted boundary there.\"]}",
+  "analysis_dir": "results/few-shot/012_03/claude-opus-5-5",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 752.0,
+          "cy": 928.0,
+          "rx": 567.0,
+          "ry": 552.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                1280.0,
+                1115.0
+              ],
+              [
+                1314.0,
+                928.0
+              ],
+              [
+                1280.0,
+                741.0
+              ],
+              [
+                1182.0,
+                576.0
+              ],
+              [
+                1033.0,
+                454.0
+              ],
+              [
+                850.0,
+                389.0
+              ],
+              [
+                752.0,
+                381.0
+              ],
+              [
+                654.0,
+                389.0
+              ],
+              [
+                471.0,
+                454.0
+              ],
+              [
+                322.0,
+                576.0
+              ],
+              [
+                224.0,
+                741.0
+              ],
+              [
+                190.0,
+                928.0
+              ],
+              [
+                224.0,
+                1115.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Full inner boundary visible; ellipse fitted to left arc (x~185), right arc (x~1320), top arc (y~378) and bottom arc (y~1478)."
+      },
+      "result": {
+        "analysis_image": "012_03/claude-opus-5-5/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 983259,
+        "visible_pixels": 983259,
+        "missing_pixels": 0,
+        "search_pixels": 679151,
+        "conflict_pixels": 0,
+        "dark_pixels": 597354,
+        "dark_percent": 60.752457,
+        "cohesive_area_ratio_percent": 60.752457,
+        "label": 3,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 752.0,
+          "cy": 928.0,
+          "rx": 567.0,
+          "ry": 552.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                1280.0,
+                1115.0
+              ],
+              [
+                1314.0,
+                928.0
+              ],
+              [
+                1280.0,
+                741.0
+              ],
+              [
+                1182.0,
+                576.0
+              ],
+              [
+                1033.0,
+                454.0
+              ],
+              [
+                850.0,
+                389.0
+              ],
+              [
+                752.0,
+                381.0
+              ],
+              [
+                654.0,
+                389.0
+              ],
+              [
+                471.0,
+                454.0
+              ],
+              [
+                322.0,
+                576.0
+              ],
+              [
+                224.0,
+                741.0
+              ],
+              [
+                190.0,
+                928.0
+              ],
+              [
+                224.0,
+                1115.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                224.0,
+                1117.0
+              ],
+              [
+                1280.0,
+                1117.0
+              ],
+              [
+                1222.0,
+                1230.0
+              ],
+              [
+                282.0,
+                1230.0
+              ]
+            ]
+          }
+        ],
+        "boundary_note": "Full inner boundary visible; ellipse fitted to left arc (x~185), right arc (x~1320), top arc (y~378) and bottom arc (y~1478)."
+      },
+      "result": {
+        "analysis_image": "012_03/claude-opus-5-5/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 983259,
+        "visible_pixels": 983259,
+        "missing_pixels": 0,
+        "search_pixels": 679151,
+        "conflict_pixels": 113886,
+        "dark_pixels": 597354,
+        "dark_percent": 60.752457,
+        "cohesive_area_ratio_percent": 60.752457,
+        "label": 3,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 60.752457,
+          "expanded_percent": 71.807733
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

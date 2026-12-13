@@ -1,0 +1,2 @@
+image,variant,status,elapsed_s,requests,input_tokens,output_tokens,cohesive_area_ratio_percent,label,dark_percent,calculation_method,error,result_path
+008_01.png,zero-shot,ok,460.23,5,55213,14281,21.67,1,21.67,whole surface measured,,results/zero-shot/008_01/mlx-community_Inkling-2-Mini-4bit/result_20261212T011748.json

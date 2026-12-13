@@ -1,0 +1,124 @@
+{
+  "image": "012_03_augmented_rot90.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "zero-shot-augmented",
+  "example_images": [],
+  "started_at": "2026-12-13T00:29:13",
+  "elapsed_s": 150.66398029200036,
+  "requests": 2,
+  "input_tokens": 20935,
+  "output_tokens": 7046,
+  "result": {
+    "sample": "012",
+    "cylinder": "03",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "012_03_augmented_rot90.png",
+    "analysis_image": "012_03_augmented_rot90/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1020677,
+    "visible_pixels": 1020677,
+    "dark_pixels": 581737,
+    "dark_percent": 56.99521,
+    "cohesive_area_ratio_percent": 56.99521,
+    "label": 3,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "Total bonded area B was taken as the inner bonding boundary of the resin button, fitted as a circle (cx≈840, cy≈745, r≈570) from the observable inner arcs (upper dark arc near x 600–950/y≈200, left hook arc near (350,560), lower arc near y≈1300, right edge near x≈1390); the large outer circle (rim at top y≈115, bottom y≈1470) was excluded. Reference patches: a residual-resin candidate patch in the central textured surface (~(700,700)) shows mid-grey, finely textured contrast with median grey values around the T=114 level, while an exposed-zirconia candidate patch in the smoother, brighter vertical band on the right (~(1280,800)) is clearly brighter than T. The search area S was therefore set to the central, textured, mid-grey/darker region of the button interior, excluding (i) the smooth brighter band on the right judged to be exposed-zirconia candidate, (ii) the narrow outer margin between the inner boundary and the texture, and (iii) the dark vertical band on the far left (x≈270–520) which behaves as a shadow/charging artifact rather than a confidently readable specimen surface. Within S, all pixels with uncorrected original grey value ≤114 were counted as cohesive-failure (C); the counted region is nearly the whole of S, with only sparse brighter specks excluded.",
+    "review_locations": [
+      "Left vertical shadow/charging band (x≈270–520, y≈390–1400) overlapping B: excluded from S; if this band is actually readable specimen surface, the ratio would change",
+      "Smooth brighter vertical band on the right (x≈1230–1340, y≈550–1050): interpreted as exposed-zirconia candidate and excluded from S",
+      "Dark linear/arc-shaped lines following the bonding boundary (upper arc y≈190–240, lower arc y≈1290–1330) — outside S but adjacent to it; their classification could shift the ratio",
+      "Dark specks/pits near (1395,1190), (525,1160) and (1090,855) for spot-check of the threshold behaviour",
+      "Boundary fit itself: the inner circle was estimated from partly irregular arcs; verify the radius against the sharp left hook and right-edge boundary arcs"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"012\", \"cylinder\": \"03\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"012_03_augmented_rot90.png\", \"analysis_image\": \"012_03_augmented_rot90/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 1020677, \"visible_pixels\": 1020677, \"dark_pixels\": 581737, \"dark_percent\": 56.99521, \"cohesive_area_ratio_percent\": 56.99521, \"label\": 3, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": null, \"expanded_percent\": null}, \"roi_rationale\": \"Total bonded area B was taken as the inner bonding boundary of the resin button, fitted as a circle (cx≈840, cy≈745, r≈570) from the observable inner arcs (upper dark arc near x 600–950/y≈200, left hook arc near (350,560), lower arc near y≈1300, right edge near x≈1390); the large outer circle (rim at top y≈115, bottom y≈1470) was excluded. Reference patches: a residual-resin candidate patch in the central textured surface (~(700,700)) shows mid-grey, finely textured contrast with median grey values around the T=114 level, while an exposed-zirconia candidate patch in the smoother, brighter vertical band on the right (~(1280,800)) is clearly brighter than T. The search area S was therefore set to the central, textured, mid-grey/darker region of the button interior, excluding (i) the smooth brighter band on the right judged to be exposed-zirconia candidate, (ii) the narrow outer margin between the inner boundary and the texture, and (iii) the dark vertical band on the far left (x≈270–520) which behaves as a shadow/charging artifact rather than a confidently readable specimen surface. Within S, all pixels with uncorrected original grey value ≤114 were counted as cohesive-failure (C); the counted region is nearly the whole of S, with only sparse brighter specks excluded.\", \"review_locations\": [\"Left vertical shadow/charging band (x≈270–520, y≈390–1400) overlapping B: excluded from S; if this band is actually readable specimen surface, the ratio would change\", \"Smooth brighter vertical band on the right (x≈1230–1340, y≈550–1050): interpreted as exposed-zirconia candidate and excluded from S\", \"Dark linear/arc-shaped lines following the bonding boundary (upper arc y≈190–240, lower arc y≈1290–1330) — outside S but adjacent to it; their classification could shift the ratio\", \"Dark specks/pits near (1395,1190), (525,1160) and (1090,855) for spot-check of the threshold behaviour\", \"Boundary fit itself: the inner circle was estimated from partly irregular arcs; verify the radius against the sharp left hook and right-edge boundary arcs\"]}",
+  "analysis_dir": "results/zero-shot-augmented/012_03_augmented_rot90/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 840.0,
+          "cy": 745.0,
+          "r": 570.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                540.0,
+                300.0
+              ],
+              [
+                1180.0,
+                270.0
+              ],
+              [
+                1250.0,
+                480.0
+              ],
+              [
+                1250.0,
+                1050.0
+              ],
+              [
+                1120.0,
+                1230.0
+              ],
+              [
+                620.0,
+                1230.0
+              ],
+              [
+                540.0,
+                980.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Inner bonding boundary fitted as a circle (cx≈840, cy≈745, r≈570) using the visible inner arcs: upper dark arc (x≈600–950, y≈200), left hook arc near (350, 560), lower arc (y≈1300 near x≈800–1100) and the right-edge boundary near x≈1390. The large outer circle (dark rim, top y≈115, bottom y≈1470, r≈680) was excluded from B."
+      },
+      "result": {
+        "analysis_image": "012_03_augmented_rot90/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1020677,
+        "visible_pixels": 1020677,
+        "missing_pixels": 0,
+        "search_pixels": 643876,
+        "conflict_pixels": 0,
+        "dark_pixels": 581737,
+        "dark_percent": 56.99521,
+        "cohesive_area_ratio_percent": 56.99521,
+        "label": 3,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

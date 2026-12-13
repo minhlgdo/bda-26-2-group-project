@@ -1,0 +1,38 @@
+image,variant,status,elapsed_s,requests,input_tokens,output_tokens,cohesive_area_ratio_percent,label,dark_percent,calculation_method,error,result_path
+008_01.png,few-shot,skipped,453.67,4,86975,12919,22.92,1,22.92165,whole surface measured,,results/few-shot/008_01/mlx-community_Inkling-2-Mini-4bit/result_20261212T090603.json
+008_02.png,few-shot,skipped,1628.71,10,286034,30362,65.551671,3,65.551671,whole surface measured,,results/few-shot/008_02/mlx-community_Inkling-2-Mini-4bit/result_20261212T091337.json
+008_03.png,few-shot,skipped,683.62,5,122202,20639,3.47496,1,3.47496,whole surface measured,,results/few-shot/008_03/mlx-community_Inkling-2-Mini-4bit/result_20261212T094046.json
+009_01.png,few-shot,skipped,1585.75,5,206673,46022,2.96,1,2.96,whole surface measured,,results/few-shot/009_01/mlx-community_Inkling-2-Mini-4bit/result_20261212T095209.json
+009_02.png,few-shot,skipped,623.60,4,90252,17500,3.856062,1,3.856062,whole surface measured,,results/few-shot/009_02/mlx-community_Inkling-2-Mini-4bit/result_20261212T101835.json
+010_01.png,few-shot,skipped,161.65,1,13924,5346,,,,,Exceeded maximum output retries (0),results/few-shot/010_01/mlx-community_Inkling-2-Mini-4bit/result_20261212T102859.json
+010_02.png,few-shot,skipped,975.46,6,196977,28427,11.385755,1,11.385755,estimated from visible-area ratio,,results/few-shot/010_02/mlx-community_Inkling-2-Mini-4bit/result_20261212T103140.json
+011_01.png,few-shot,skipped,1086.79,5,139483,33992,4.821947,1,4.821947,estimated from visible-area ratio,,results/few-shot/011_01/mlx-community_Inkling-2-Mini-4bit/result_20261212T104756.json
+011_02.png,few-shot,ok,1116.04,6,193257,32573,23.312,1,23.312,whole surface measured,,results/few-shot/011_02/mlx-community_Inkling-2-Mini-4bit/result_20261212T111112.json
+012_02.png,few-shot,ok,1460.09,5,141806,43239,6.51,1,6.51,whole surface measured,,results/few-shot/012_02/mlx-community_Inkling-2-Mini-4bit/result_20261212T112948.json
+012_03.png,few-shot,ok,841.85,6,158156,24058,77.71,4,77.71,whole surface measured,,results/few-shot/012_03/mlx-community_Inkling-2-Mini-4bit/result_20261212T115408.json
+013_01.png,few-shot,invalid,29.50,1,13924,856,,,,,Exceeded maximum output retries (0),results/few-shot/013_01/mlx-community_Inkling-2-Mini-4bit/result_20261212T120810.json
+013_02.png,few-shot,ok,527.45,6,130641,15978,5.2244,1,5.2244,whole surface measured,,results/few-shot/013_02/mlx-community_Inkling-2-Mini-4bit/result_20261212T120840.json
+014_01.png,few-shot,ok,2117.67,12,494916,61008,77.626956,4,77.626956,whole surface measured,,results/few-shot/014_01/mlx-community_Inkling-2-Mini-4bit/result_20261212T121727.json
+014_03.png,few-shot,ok,484.36,4,85211,14683,26.002386,2,26.002386,whole surface measured,,results/few-shot/014_03/mlx-community_Inkling-2-Mini-4bit/result_20261212T125245.json
+019_01.png,few-shot,invalid,118.86,1,13924,3817,,,,,Exceeded maximum output retries (0),results/few-shot/019_01/mlx-community_Inkling-2-Mini-4bit/result_20261212T130049.json
+019_02.png,few-shot,ok,454.01,5,116208,13129,7.780396,1,7.780396,whole surface measured,,results/few-shot/019_02/mlx-community_Inkling-2-Mini-4bit/result_20261212T130248.json
+019_03.png,few-shot,ok,392.54,6,123996,11512,5.93,1,5.93,whole surface measured,,results/few-shot/019_03/mlx-community_Inkling-2-Mini-4bit/result_20261212T131022.json
+020_01.png,few-shot,ok,390.95,9,224154,10427,4.40593,1,4.40593,whole surface measured,,results/few-shot/020_01/mlx-community_Inkling-2-Mini-4bit/result_20261212T131655.json
+020_02.png,few-shot,ok,714.69,7,209305,20771,10.761848,1,10.761848,estimated from visible-area ratio,,results/few-shot/020_02/mlx-community_Inkling-2-Mini-4bit/result_20261212T132326.json
+020_03.png,few-shot,ok,1483.52,13,574695,43387,7.352172,1,7.352172,estimated from visible-area ratio,,results/few-shot/020_03/mlx-community_Inkling-2-Mini-4bit/result_20261212T133520.json
+020_04.png,few-shot,ok,411.44,4,87080,11879,6.97,1,6.97,whole surface measured,,results/few-shot/020_04/mlx-community_Inkling-2-Mini-4bit/result_20261212T140004.json
+020_05.png,few-shot,ok,546.49,7,174123,15402,6.46,1,6.46,whole surface measured,,results/few-shot/020_05/mlx-community_Inkling-2-Mini-4bit/result_20261212T140655.json
+025_01.png,few-shot,invalid,216.00,1,13924,7050,,,,,Exceeded maximum output retries (0),results/few-shot/025_01/mlx-community_Inkling-2-Mini-4bit/result_20261212T141602.json
+025_02.png,few-shot,ok,384.94,6,136363,10022,6.43,1,6.43,whole surface measured,,results/few-shot/025_02/mlx-community_Inkling-2-Mini-4bit/result_20261212T141938.json
+026_01.png,few-shot,ok,690.82,9,252790,17257,2.042978,1,2.042978,whole surface measured,,results/few-shot/026_01/mlx-community_Inkling-2-Mini-4bit/result_20261212T142603.json
+026_02.png,few-shot,ok,902.60,8,263759,22918,2.72,1,2.72,whole surface measured,,results/few-shot/026_02/mlx-community_Inkling-2-Mini-4bit/result_20261212T143734.json
+027_01.png,few-shot,ok,1354.03,10,354411,35325,22.07,1,22.07,whole surface measured,,results/few-shot/027_01/mlx-community_Inkling-2-Mini-4bit/result_20261212T145236.json
+027_02.png,few-shot,ok,410.42,5,109883,11266,7.33,1,7.33,whole surface measured,,results/few-shot/027_02/mlx-community_Inkling-2-Mini-4bit/result_20261212T151510.json
+028_01.png,few-shot,ok,976.75,3,74658,29595,3.732947,1,3.732947,whole surface measured,,results/few-shot/028_01/mlx-community_Inkling-2-Mini-4bit/result_20261212T152201.json
+028_02.png,few-shot,ok,625.74,3,64915,17950,9.99,1,9.99,whole surface measured,,results/few-shot/028_02/mlx-community_Inkling-2-Mini-4bit/result_20261212T153818.json
+029_01.png,few-shot,ok,1114.46,7,223456,31295,6.22,1,6.22,whole surface measured,,results/few-shot/029_01/mlx-community_Inkling-2-Mini-4bit/result_20261212T154843.json
+029_02.png,few-shot,ok,959.79,3,76182,25992,14.790464,1,14.790464,whole surface measured,,results/few-shot/029_02/mlx-community_Inkling-2-Mini-4bit/result_20261212T160718.json
+030_01.png,few-shot,ok,747.26,3,80560,22076,4.896279,1,4.896279,estimated from visible-area ratio,,results/few-shot/030_01/mlx-community_Inkling-2-Mini-4bit/result_20261212T162318.json
+030_02.png,few-shot,ok,843.81,4,115388,23060,6.31,1,6.31,whole surface measured,,results/few-shot/030_02/mlx-community_Inkling-2-Mini-4bit/result_20261212T163545.json
+035_01_no pt.png,few-shot,ok,642.32,4,99209,17700,45.164,2,45.164,whole surface measured,,results/few-shot/035_01_no pt/mlx-community_Inkling-2-Mini-4bit/result_20261212T164949.json
+035_02_no pt.png,few-shot,ok,398.80,6,139339,10530,20.51,1,20.51,whole surface measured,,results/few-shot/035_02_no pt/mlx-community_Inkling-2-Mini-4bit/result_20261212T170031.json

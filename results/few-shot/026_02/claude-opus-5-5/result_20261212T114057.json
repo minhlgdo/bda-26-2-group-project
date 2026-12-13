@@ -1,0 +1,179 @@
+{
+  "image": "026_02.png",
+  "model": "claude-opus-5-5",
+  "variant": "few-shot",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-12T11:40:57",
+  "elapsed_s": 135.2638167910045,
+  "requests": 2,
+  "input_tokens": 52652,
+  "output_tokens": 2236,
+  "result": {
+    "sample": "026",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "026_02.png",
+    "analysis_image": "026_02/claude-opus-5-5/overlay.png",
+    "circle_pixels": 1020677,
+    "visible_pixels": 1020677,
+    "dark_pixels": 36140,
+    "dark_percent": 3.540787,
+    "cohesive_area_ratio_percent": 3.540787,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "The bonded area B is a circle (centre 895,775; r 570 px). It was fitted to the inner step-edge arcs on the left (x≈345, y≈850), bottom (y≈1345, x≈700–1050), right (x≈1450, y≈800–900) and top (y≈200, x≈850–950). The large outer ring was left out. The whole surface is inside the image, so nothing is missing. For residual resin, the reference patch was the darker, granular textured band in the lower part of B, around (750,1200) and (1350,1050). For exposed zirconia, the reference patch was the brighter, smoother surface with striations in the centre and upper part, around (800,500) and (1100,800). The search area S is a polygon around the dark lower band. It stops at the clear brightness and texture change running from about (560,960) through (980,1150) to (1440,850). Pixels inside S with a grey value of 114 or less make up C. No region had conflicting readings, so no conservative or expanded values were calculated.",
+    "review_locations": [
+      "Upper boundary of the dark lower band, from about (560,960) through (980,1150) to (1440,850): the change from dark to bright is gradual here.",
+      "Top-left band between the circle and the outer ring, around (410–820, 190–400): it is bright and was left out of B and S. Check whether the true bonding boundary is further inward than the fitted circle.",
+      "Bright blob next to a dark edge near (1380,1050), at the right edge of the boundary.",
+      "Linear dark areas along the right and bottom edges of the circle: they lie close to the boundary step edges, which are counted in C."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"026\",\"cylinder\":\"02\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"026_02.png\",\"analysis_image\":\"026_02/claude-opus-5-5/overlay.png\",\"circle_pixels\":1020677,\"visible_pixels\":1020677,\"dark_pixels\":36140,\"dark_percent\":3.540787,\"cohesive_area_ratio_percent\":3.540787,\"label\":1,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":null,\"expanded_percent\":null},\"roi_rationale\":\"The bonded area B is a circle (centre 895,775; r 570 px). It was fitted to the inner step-edge arcs on the left (x≈345, y≈850), bottom (y≈1345, x≈700–1050), right (x≈1450, y≈800–900) and top (y≈200, x≈850–950). The large outer ring was left out. The whole surface is inside the image, so nothing is missing. For residual resin, the reference patch was the darker, granular textured band in the lower part of B, around (750,1200) and (1350,1050). For exposed zirconia, the reference patch was the brighter, smoother surface with striations in the centre and upper part, around (800,500) and (1100,800). The search area S is a polygon around the dark lower band. It stops at the clear brightness and texture change running from about (560,960) through (980,1150) to (1440,850). Pixels inside S with a grey value of 114 or less make up C. No region had conflicting readings, so no conservative or expanded values were calculated.\",\"review_locations\":[\"Upper boundary of the dark lower band, from about (560,960) through (980,1150) to (1440,850): the change from dark to bright is gradual here.\",\"Top-left band between the circle and the outer ring, around (410–820, 190–400): it is bright and was left out of B and S. Check whether the true bonding boundary is further inward than the fitted circle.\",\"Bright blob next to a dark edge near (1380,1050), at the right edge of the boundary.\",\"Linear dark areas along the right and bottom edges of the circle: they lie close to the boundary step edges, which are counted in C.\"]}",
+  "analysis_dir": "results/few-shot/026_02/claude-opus-5-5",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 895.0,
+          "cy": 775.0,
+          "r": 570.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                440.0,
+                1050.0
+              ],
+              [
+                560.0,
+                960.0
+              ],
+              [
+                650.0,
+                945.0
+              ],
+              [
+                740.0,
+                960.0
+              ],
+              [
+                860.0,
+                1040.0
+              ],
+              [
+                960.0,
+                1110.0
+              ],
+              [
+                1000.0,
+                1180.0
+              ],
+              [
+                1080.0,
+                1150.0
+              ],
+              [
+                1200.0,
+                1100.0
+              ],
+              [
+                1320.0,
+                1000.0
+              ],
+              [
+                1400.0,
+                880.0
+              ],
+              [
+                1440.0,
+                850.0
+              ],
+              [
+                1450.0,
+                1000.0
+              ],
+              [
+                1380.0,
+                1150.0
+              ],
+              [
+                1250.0,
+                1260.0
+              ],
+              [
+                1100.0,
+                1320.0
+              ],
+              [
+                900.0,
+                1345.0
+              ],
+              [
+                700.0,
+                1330.0
+              ],
+              [
+                560.0,
+                1250.0
+              ],
+              [
+                470.0,
+                1140.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Circle fitted to inner step-edge arcs: left (~x345, y850), bottom (~y1345, x700-1050), right (~x1450, y800-900), top (~y200, x850-950)."
+      },
+      "result": {
+        "analysis_image": "026_02/claude-opus-5-5/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1020677,
+        "visible_pixels": 1020677,
+        "missing_pixels": 0,
+        "search_pixels": 224749,
+        "conflict_pixels": 0,
+        "dark_pixels": 36140,
+        "dark_percent": 3.540787,
+        "cohesive_area_ratio_percent": 3.540787,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

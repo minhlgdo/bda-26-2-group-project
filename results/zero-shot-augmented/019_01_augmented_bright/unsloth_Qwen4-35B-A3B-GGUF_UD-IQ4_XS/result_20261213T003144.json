@@ -1,0 +1,179 @@
+{
+  "image": "019_01_augmented_bright.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "zero-shot-augmented",
+  "example_images": [],
+  "started_at": "2026-12-13T00:31:44",
+  "elapsed_s": 102.05269908399941,
+  "requests": 2,
+  "input_tokens": 19697,
+  "output_tokens": 4857,
+  "result": {
+    "sample": "019",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "019_01_augmented_bright.png",
+    "analysis_image": "019_01_augmented_bright/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1078745,
+    "visible_pixels": 1078745,
+    "dark_pixels": 51377,
+    "dark_percent": 4.762664,
+    "cohesive_area_ratio_percent": 4.762664,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "The inner bonding boundary was fitted as a single circle (centre ~783,907; r ~586 px) using the visible arcs at the top (dark resin edge, y~320-345), left (x~200-230, y~900-1150), right (x~1360-1375, y~800-900) and bottom (y~1480-1500); the button is fully inside the frame so the whole surface is visible (M = 0). The search area S was set to the upper/central part of the button where the BSE morphology shows the residual-resin candidate zone: a medium-dark, finely speckled matrix containing numerous dark linear and band-shaped inclusions (grey <= 114 streaks and lenticular dark patches concentrated between y~330 and y~1100), with the darkest patch around (350-700, 500-820) and dense dark streaks near (700-1050, 950-1150). The lower part of the button is uniformly bright with only sparse fine speckle and was treated as the exposed-zirconia reference zone (bright, smooth, speck-free background around y~1200-1450 used as the bright reference patch), so it was excluded from S. Within S, cohesive-failure pixels were counted at the fixed original threshold T = 114 on the uncorrected PNG grey values.",
+    "review_locations": [
+      "Upper dark speckled zone near the boundary (x~450-1250, y~330-550): check whether the dense dark inclusions there are true cohesive-failure resin or beam/charging artefacts",
+      "Dark patch on the left (x~350-700, y~500-820): boundary between medium-grey matrix and dark inclusions is diffuse",
+      "Dark streak cluster near (700-1050, y~950-1150): included via the lower extension of S; confirm these streaks belong to the resin zone",
+      "Lower bright region (y > ~1150) was excluded from S: verify it contains no additional <=114 cohesive-failure areas if a whole-button reading is preferred"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"019\", \"cylinder\": \"01\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"019_01_augmented_bright.png\", \"analysis_image\": \"019_01_augmented_bright/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 1078745, \"visible_pixels\": 1078745, \"dark_pixels\": 51377, \"dark_percent\": 4.762664, \"cohesive_area_ratio_percent\": 4.762664, \"label\": 1, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": null, \"expanded_percent\": null}, \"roi_rationale\": \"The inner bonding boundary was fitted as a single circle (centre ~783,907; r ~586 px) using the visible arcs at the top (dark resin edge, y~320-345), left (x~200-230, y~900-1150), right (x~1360-1375, y~800-900) and bottom (y~1480-1500); the button is fully inside the frame so the whole surface is visible (M = 0). The search area S was set to the upper/central part of the button where the BSE morphology shows the residual-resin candidate zone: a medium-dark, finely speckled matrix containing numerous dark linear and band-shaped inclusions (grey <= 114 streaks and lenticular dark patches concentrated between y~330 and y~1100), with the darkest patch around (350-700, 500-820) and dense dark streaks near (700-1050, 950-1150). The lower part of the button is uniformly bright with only sparse fine speckle and was treated as the exposed-zirconia reference zone (bright, smooth, speck-free background around y~1200-1450 used as the bright reference patch), so it was excluded from S. Within S, cohesive-failure pixels were counted at the fixed original threshold T = 114 on the uncorrected PNG grey values.\", \"review_locations\": [\"Upper dark speckled zone near the boundary (x~450-1250, y~330-550): check whether the dense dark inclusions there are true cohesive-failure resin or beam/charging artefacts\", \"Dark patch on the left (x~350-700, y~500-820): boundary between medium-grey matrix and dark inclusions is diffuse\", \"Dark streak cluster near (700-1050, y~950-1150): included via the lower extension of S; confirm these streaks belong to the resin zone\", \"Lower bright region (y > ~1150) was excluded from S: verify it contains no additional <=114 cohesive-failure areas if a whole-button reading is preferred\"]}",
+  "analysis_dir": "results/zero-shot-augmented/019_01_augmented_bright/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 783.0,
+          "cy": 907.0,
+          "r": 586.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                215.0,
+                880.0
+              ],
+              [
+                245.0,
+                745.0
+              ],
+              [
+                300.0,
+                615.0
+              ],
+              [
+                390.0,
+                490.0
+              ],
+              [
+                500.0,
+                405.0
+              ],
+              [
+                640.0,
+                352.0
+              ],
+              [
+                790.0,
+                330.0
+              ],
+              [
+                935.0,
+                350.0
+              ],
+              [
+                1070.0,
+                402.0
+              ],
+              [
+                1190.0,
+                492.0
+              ],
+              [
+                1285.0,
+                600.0
+              ],
+              [
+                1345.0,
+                725.0
+              ],
+              [
+                1365.0,
+                860.0
+              ],
+              [
+                1230.0,
+                905.0
+              ],
+              [
+                1090.0,
+                1010.0
+              ],
+              [
+                960.0,
+                1130.0
+              ],
+              [
+                820.0,
+                1120.0
+              ],
+              [
+                700.0,
+                1030.0
+              ],
+              [
+                570.0,
+                930.0
+              ],
+              [
+                430.0,
+                950.0
+              ],
+              [
+                300.0,
+                925.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "019_01_augmented_bright/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1078745,
+        "visible_pixels": 1078745,
+        "missing_pixels": 0,
+        "search_pixels": 610845,
+        "conflict_pixels": 0,
+        "dark_pixels": 51377,
+        "dark_percent": 4.762664,
+        "cohesive_area_ratio_percent": 4.762664,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

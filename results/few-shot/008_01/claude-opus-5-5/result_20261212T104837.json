@@ -1,0 +1,160 @@
+{
+  "image": "008_01.png",
+  "model": "claude-opus-5-5",
+  "variant": "few-shot",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-12T10:48:37",
+  "elapsed_s": 88.08559583299211,
+  "requests": 2,
+  "input_tokens": 51914,
+  "output_tokens": 1658,
+  "result": {
+    "sample": "008",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "008_01.png",
+    "analysis_image": "008_01/claude-opus-5-5/overlay.png",
+    "circle_pixels": 785349,
+    "visible_pixels": 785349,
+    "dark_pixels": 200095,
+    "dark_percent": 25.478482,
+    "cohesive_area_ratio_percent": 25.478482,
+    "label": 2,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "The bonded area B is a circle fitted to three arcs of the inner resin-button boundary: the top arc (y≈290–300), the right arc (x≈1360) and the left arc (x≈365). Its centre is (865, 800) and its radius is 500 px. The large outer ring and the irregular fractured edge at the bottom were left out of the fit. The whole circle lies inside the image, so nothing is missing and no part is hidden. Residual-resin candidate patches came from the darker, speckled and striated surface in the upper half. The darkest clusters are in the upper right, around (1100–1300, 450–800), and along the top rim, around (750–1000, 310–380). The exposed-zirconia candidate patch came from the smoother, more uniform and brighter surface in the lower half, around (800–1000, 1000–1200). I estimated these brightness differences by eye and did not record numeric grey values for the patches. The search area S is a polygon covering the textured upper part. Its lower edge runs at a slant from the left rim at y≈760 to the lower-right rim at y≈1050, where the dark speckled texture stops and the smooth surface begins. Within S, only pixels with grey value ≤114 were counted as cohesive failure, including the linear dark striations and the band-shaped dark areas next to the bright rim. No region was judged a conflicting reading, so there are no conservative or expanded values.",
+    "review_locations": [
+      "Lower edge of S, which runs from the left rim at about (380, 760) to the lower-right rim at about (1280, 1050). The change from speckled texture to smooth surface is gradual here.",
+      "Upper-right rim band, around (1250–1360, 450–820). These are linear dark areas next to a bright edge line, and they may include topographic shadow.",
+      "Dark particle cluster at the left edge, around (410–500, 850–900). It is outside S but should be checked.",
+      "Fit of the lower part of the B circle, which is close to the irregular fractured lower edge of the button.",
+      "The bonded area was not provided, so the cohesive area in mm² could not be calculated."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"008\",\"cylinder\":\"01\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"008_01.png\",\"analysis_image\":\"008_01/claude-opus-5-5/overlay.png\",\"circle_pixels\":785349,\"visible_pixels\":785349,\"dark_pixels\":200095,\"dark_percent\":25.478482,\"cohesive_area_ratio_percent\":25.478482,\"label\":2,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":null,\"expanded_percent\":null},\"roi_rationale\":\"The bonded area B is a circle fitted to three arcs of the inner resin-button boundary: the top arc (y≈290–300), the right arc (x≈1360) and the left arc (x≈365). Its centre is (865, 800) and its radius is 500 px. The large outer ring and the irregular fractured edge at the bottom were left out of the fit. The whole circle lies inside the image, so nothing is missing and no part is hidden. Residual-resin candidate patches came from the darker, speckled and striated surface in the upper half. The darkest clusters are in the upper right, around (1100–1300, 450–800), and along the top rim, around (750–1000, 310–380). The exposed-zirconia candidate patch came from the smoother, more uniform and brighter surface in the lower half, around (800–1000, 1000–1200). I estimated these brightness differences by eye and did not record numeric grey values for the patches. The search area S is a polygon covering the textured upper part. Its lower edge runs at a slant from the left rim at y≈760 to the lower-right rim at y≈1050, where the dark speckled texture stops and the smooth surface begins. Within S, only pixels with grey value ≤114 were counted as cohesive failure, including the linear dark striations and the band-shaped dark areas next to the bright rim. No region was judged a conflicting reading, so there are no conservative or expanded values.\",\"review_locations\":[\"Lower edge of S, which runs from the left rim at about (380, 760) to the lower-right rim at about (1280, 1050). The change from speckled texture to smooth surface is gradual here.\",\"Upper-right rim band, around (1250–1360, 450–820). These are linear dark areas next to a bright edge line, and they may include topographic shadow.\",\"Dark particle cluster at the left edge, around (410–500, 850–900). It is outside S but should be checked.\",\"Fit of the lower part of the B circle, which is close to the irregular fractured lower edge of the button.\",\"The bonded area was not provided, so the cohesive area in mm² could not be calculated.\"]}",
+  "analysis_dir": "results/few-shot/008_01/claude-opus-5-5",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 865.0,
+          "cy": 800.0,
+          "r": 500.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                400.0,
+                600.0
+              ],
+              [
+                470.0,
+                450.0
+              ],
+              [
+                600.0,
+                330.0
+              ],
+              [
+                900.0,
+                290.0
+              ],
+              [
+                1100.0,
+                320.0
+              ],
+              [
+                1250.0,
+                420.0
+              ],
+              [
+                1340.0,
+                560.0
+              ],
+              [
+                1365.0,
+                800.0
+              ],
+              [
+                1340.0,
+                950.0
+              ],
+              [
+                1280.0,
+                1050.0
+              ],
+              [
+                1100.0,
+                900.0
+              ],
+              [
+                900.0,
+                820.0
+              ],
+              [
+                700.0,
+                790.0
+              ],
+              [
+                500.0,
+                780.0
+              ],
+              [
+                380.0,
+                760.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Circle fitted to the top arc (y≈290), right arc (x≈1360) and left arc (x≈365) of the inner button; lower irregular fractured edge not used."
+      },
+      "result": {
+        "analysis_image": "008_01/claude-opus-5-5/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 785349,
+        "visible_pixels": 785349,
+        "missing_pixels": 0,
+        "search_pixels": 442671,
+        "conflict_pixels": 0,
+        "dark_pixels": 200095,
+        "dark_percent": 25.478482,
+        "cohesive_area_ratio_percent": 25.478482,
+        "label": 2,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

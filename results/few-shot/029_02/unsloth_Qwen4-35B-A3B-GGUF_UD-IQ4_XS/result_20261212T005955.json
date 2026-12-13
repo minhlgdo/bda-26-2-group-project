@@ -1,0 +1,356 @@
+{
+  "image": "029_02.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "few-shot",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-12T00:59:55",
+  "elapsed_s": 135.84640258299623,
+  "requests": 3,
+  "input_tokens": 65558,
+  "output_tokens": 5398,
+  "result": {
+    "sample": "029",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "029_02.png",
+    "analysis_image": "029_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 889508,
+    "visible_pixels": 889508,
+    "dark_pixels": 80796,
+    "dark_percent": 9.083224,
+    "cohesive_area_ratio_percent": 9.083224,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "The inner bonding boundary was traced from the scalloped dark edge line at the top (x~460-1080), the step-like right edge (x~1300-1320, y~560-900) and the lower-left/lower arc (y~950-1410), excluding the faint larger outer ring and the delaminated shell fragments lying outside it. The whole button interior is covered by resin of similar mid-grey brightness, so the search area S was taken as the full inner surface (boundary polygon inset ~25 px). Reference comparison: relatively bright, smoother patches in the central-right area (e.g. around (950, 750), grey well above T) represent resin surface above threshold, while the numerous dark speckles, the speckled zone on the left (x~330-600, y~700-1100), the diagonal scratch/striae band in the lower-left quadrant and the dark boundary-adjacent crack lines along the top and right edges fall to or below T=114 and were counted as cohesive-failure candidates.",
+    "review_locations": [
+      "Left mid-surface speckled zone (x~330-600, y~700-1100) where dark speckle density is highest",
+      "Dark boundary crack lines along the top edge (x~620-1080, y~330-450) and right edge (x~1250-1320, y~650-1000) that were counted as cohesive failure",
+      "Diagonal striae band in the lower-left quadrant (x~450-1000, y~950-1300)",
+      "Upper-left lobe of the button near (470-680, 260-400) where the boundary trace meets the irregular lobe edge"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"029\", \"cylinder\": \"02\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"029_02.png\", \"analysis_image\": \"029_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 889508, \"visible_pixels\": 889508, \"dark_pixels\": 80796, \"dark_percent\": 9.083224, \"cohesive_area_ratio_percent\": 9.083224, \"label\": 1, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": null, \"expanded_percent\": null}, \"roi_rationale\": \"The inner bonding boundary was traced from the scalloped dark edge line at the top (x~460-1080), the step-like right edge (x~1300-1320, y~560-900) and the lower-left/lower arc (y~950-1410), excluding the faint larger outer ring and the delaminated shell fragments lying outside it. The whole button interior is covered by resin of similar mid-grey brightness, so the search area S was taken as the full inner surface (boundary polygon inset ~25 px). Reference comparison: relatively bright, smoother patches in the central-right area (e.g. around (950, 750), grey well above T) represent resin surface above threshold, while the numerous dark speckles, the speckled zone on the left (x~330-600, y~700-1100), the diagonal scratch/striae band in the lower-left quadrant and the dark boundary-adjacent crack lines along the top and right edges fall to or below T=114 and were counted as cohesive-failure candidates.\", \"review_locations\": [\"Left mid-surface speckled zone (x~330-600, y~700-1100) where dark speckle density is highest\", \"Dark boundary crack lines along the top edge (x~620-1080, y~330-450) and right edge (x~1250-1320, y~650-1000) that were counted as cohesive failure\", \"Diagonal striae band in the lower-left quadrant (x~450-1000, y~950-1300)\", \"Upper-left lobe of the button near (470-680, 260-400) where the boundary trace meets the irregular lobe edge\"]}",
+  "analysis_dir": "results/few-shot/029_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 830.0,
+          "cy": 880.0,
+          "rx": 595.0,
+          "ry": 625.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 835.0,
+            "cy": 880.0,
+            "r": 575.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "029_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1168205,
+        "visible_pixels": 1168205,
+        "missing_pixels": 0,
+        "search_pixels": 1038597,
+        "conflict_pixels": 0,
+        "dark_pixels": 134649,
+        "dark_percent": 11.526145,
+        "cohesive_area_ratio_percent": 11.526145,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "polygon",
+          "points": [
+            [
+              470.0,
+              290.0
+            ],
+            [
+              560.0,
+              258.0
+            ],
+            [
+              665.0,
+              300.0
+            ],
+            [
+              770.0,
+              330.0
+            ],
+            [
+              900.0,
+              352.0
+            ],
+            [
+              1010.0,
+              372.0
+            ],
+            [
+              1085.0,
+              395.0
+            ],
+            [
+              1180.0,
+              470.0
+            ],
+            [
+              1262.0,
+              560.0
+            ],
+            [
+              1300.0,
+              655.0
+            ],
+            [
+              1318.0,
+              760.0
+            ],
+            [
+              1300.0,
+              900.0
+            ],
+            [
+              1270.0,
+              1030.0
+            ],
+            [
+              1215.0,
+              1160.0
+            ],
+            [
+              1140.0,
+              1270.0
+            ],
+            [
+              1020.0,
+              1360.0
+            ],
+            [
+              880.0,
+              1410.0
+            ],
+            [
+              740.0,
+              1400.0
+            ],
+            [
+              600.0,
+              1330.0
+            ],
+            [
+              480.0,
+              1230.0
+            ],
+            [
+              395.0,
+              1100.0
+            ],
+            [
+              330.0,
+              960.0
+            ],
+            [
+              300.0,
+              810.0
+            ],
+            [
+              300.0,
+              660.0
+            ],
+            [
+              340.0,
+              500.0
+            ],
+            [
+              400.0,
+              385.0
+            ]
+          ]
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                495.0,
+                315.0
+              ],
+              [
+                575.0,
+                285.0
+              ],
+              [
+                675.0,
+                325.0
+              ],
+              [
+                775.0,
+                352.0
+              ],
+              [
+                900.0,
+                375.0
+              ],
+              [
+                1005.0,
+                395.0
+              ],
+              [
+                1075.0,
+                418.0
+              ],
+              [
+                1160.0,
+                488.0
+              ],
+              [
+                1238.0,
+                575.0
+              ],
+              [
+                1275.0,
+                662.0
+              ],
+              [
+                1292.0,
+                760.0
+              ],
+              [
+                1275.0,
+                895.0
+              ],
+              [
+                1245.0,
+                1020.0
+              ],
+              [
+                1192.0,
+                1140.0
+              ],
+              [
+                1122.0,
+                1245.0
+              ],
+              [
+                1010.0,
+                1332.0
+              ],
+              [
+                880.0,
+                1382.0
+              ],
+              [
+                750.0,
+                1372.0
+              ],
+              [
+                620.0,
+                1308.0
+              ],
+              [
+                505.0,
+                1212.0
+              ],
+              [
+                420.0,
+                1090.0
+              ],
+              [
+                355.0,
+                955.0
+              ],
+              [
+                325.0,
+                810.0
+              ],
+              [
+                325.0,
+                665.0
+              ],
+              [
+                362.0,
+                518.0
+              ],
+              [
+                420.0,
+                408.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Inner bonding boundary traced from the visible scalloped dark edge line at top (x 460-1080), the right-edge steps (x~1300-1320, y 560-900) and the lower-left/lower arc (y~950-1410), excluding the faint larger outer ring below it."
+      },
+      "result": {
+        "analysis_image": "029_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 889508,
+        "visible_pixels": 889508,
+        "missing_pixels": 0,
+        "search_pixels": 800739,
+        "conflict_pixels": 0,
+        "dark_pixels": 80796,
+        "dark_percent": 9.083224,
+        "cohesive_area_ratio_percent": 9.083224,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "image": "029_02.png",
+  "model": "claude-opus-5-5",
+  "variant": "few-shot",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-12T11:52:52",
+  "elapsed_s": 118.0639754159929,
+  "requests": 2,
+  "input_tokens": 52026,
+  "output_tokens": 1671,
+  "result": {
+    "sample": "029",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "029_02.png",
+    "analysis_image": "029_02/claude-opus-5-5/overlay.png",
+    "circle_pixels": 849453,
+    "visible_pixels": 849453,
+    "dark_pixels": 32246,
+    "dark_percent": 3.79609,
+    "cohesive_area_ratio_percent": 3.79609,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": 3.79609,
+      "expanded_percent": 9.349311
+    },
+    "roi_rationale": "B is a circle with centre (755, 900) and radius 520 px. It was fitted to three visible arcs of the inner button boundary: the bottom arc (about y 1420 near x 760), the right arc (about x 1240–1275, y 900–1100) and the left inner edge (about x 240–280, y 900–1100). The top was estimated from the button edge below the torn resin flap. The large outer resin rim was left out. The whole of B is inside the image, so nothing is missing. No reference patches were measured with the tool, so the patch coordinates and grey values are not recorded; the S choice below is a visual reading. The upper half of B (about y 385–900) has a fine grainy texture with dark speckles and is somewhat darker overall, so it was taken as the residual-resin candidate and used as S. The lower half (about y 900–1400) has smoother curved striations and was read as an exposed-zirconia candidate, but its texture looks like the striated areas that were marked as resin in the reference examples. It was therefore recorded as a conflict region rather than left out with certainty. Inside S, only pixels with grey value 114 or less were counted. These are mostly scattered dots, with a denser cluster at the left edge around x 300–450, y 750–900.",
+    "review_locations": [
+      "Lower striated half of B (y about 900–1400): it is not settled whether this is residual resin or exposed zirconia. Including it gives 9.35% instead of 3.80%; both are label 1.",
+      "Dense dark speckle cluster at the left edge (x about 300–450, y 750–900), next to the edge debris and fragments.",
+      "Top boundary estimate (y about 380) below the torn resin flap near x 600–1050.",
+      "Fit of the circle on the right side (x about 1240–1275), where the outer rim and the inner boundary are close together."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"029\",\"cylinder\":\"02\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"029_02.png\",\"analysis_image\":\"029_02/claude-opus-5-5/overlay.png\",\"circle_pixels\":849453,\"visible_pixels\":849453,\"dark_pixels\":32246,\"dark_percent\":3.79609,\"cohesive_area_ratio_percent\":3.79609,\"label\":1,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":3.79609,\"expanded_percent\":9.349311},\"roi_rationale\":\"B is a circle with centre (755, 900) and radius 520 px. It was fitted to three visible arcs of the inner button boundary: the bottom arc (about y 1420 near x 760), the right arc (about x 1240–1275, y 900–1100) and the left inner edge (about x 240–280, y 900–1100). The top was estimated from the button edge below the torn resin flap. The large outer resin rim was left out. The whole of B is inside the image, so nothing is missing. No reference patches were measured with the tool, so the patch coordinates and grey values are not recorded; the S choice below is a visual reading. The upper half of B (about y 385–900) has a fine grainy texture with dark speckles and is somewhat darker overall, so it was taken as the residual-resin candidate and used as S. The lower half (about y 900–1400) has smoother curved striations and was read as an exposed-zirconia candidate, but its texture looks like the striated areas that were marked as resin in the reference examples. It was therefore recorded as a conflict region rather than left out with certainty. Inside S, only pixels with grey value 114 or less were counted. These are mostly scattered dots, with a denser cluster at the left edge around x 300–450, y 750–900.\",\"review_locations\":[\"Lower striated half of B (y about 900–1400): it is not settled whether this is residual resin or exposed zirconia. Including it gives 9.35% instead of 3.80%; both are label 1.\",\"Dense dark speckle cluster at the left edge (x about 300–450, y 750–900), next to the edge debris and fragments.\",\"Top boundary estimate (y about 380) below the torn resin flap near x 600–1050.\",\"Fit of the circle on the right side (x about 1240–1275), where the outer rim and the inner boundary are close together.\"]}",
+  "analysis_dir": "results/few-shot/029_02/claude-opus-5-5",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 755.0,
+          "cy": 900.0,
+          "r": 520.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                300.0,
+                700.0
+              ],
+              [
+                420.0,
+                520.0
+              ],
+              [
+                600.0,
+                410.0
+              ],
+              [
+                800.0,
+                385.0
+              ],
+              [
+                1000.0,
+                420.0
+              ],
+              [
+                1150.0,
+                520.0
+              ],
+              [
+                1240.0,
+                680.0
+              ],
+              [
+                1270.0,
+                850.0
+              ],
+              [
+                1100.0,
+                900.0
+              ],
+              [
+                900.0,
+                880.0
+              ],
+              [
+                700.0,
+                900.0
+              ],
+              [
+                500.0,
+                920.0
+              ],
+              [
+                300.0,
+                900.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                300.0,
+                920.0
+              ],
+              [
+                500.0,
+                940.0
+              ],
+              [
+                700.0,
+                920.0
+              ],
+              [
+                900.0,
+                900.0
+              ],
+              [
+                1100.0,
+                920.0
+              ],
+              [
+                1265.0,
+                880.0
+              ],
+              [
+                1240.0,
+                1080.0
+              ],
+              [
+                1100.0,
+                1250.0
+              ],
+              [
+                900.0,
+                1350.0
+              ],
+              [
+                700.0,
+                1400.0
+              ],
+              [
+                500.0,
+                1330.0
+              ],
+              [
+                340.0,
+                1150.0
+              ]
+            ]
+          }
+        ],
+        "boundary_note": "Circle fitted to the inner bottom arc (~y 1420 near x 760), right inner arc (~x 1240-1275, y 900-1100) and left inner edge (~x 240-280, y 900-1100); top arc estimated from the button edge below the torn flap."
+      },
+      "result": {
+        "analysis_image": "029_02/claude-opus-5-5/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 849453,
+        "visible_pixels": 849453,
+        "missing_pixels": 0,
+        "search_pixels": 397774,
+        "conflict_pixels": 351446,
+        "dark_pixels": 32246,
+        "dark_percent": 3.79609,
+        "cohesive_area_ratio_percent": 3.79609,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 3.79609,
+          "expanded_percent": 9.349311
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

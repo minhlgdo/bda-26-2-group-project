@@ -1,0 +1,152 @@
+{
+  "image": "030_02.png",
+  "model": "mlx-community/Inkling-2-Mini-4bit",
+  "variant": "zero-shot",
+  "example_images": [],
+  "started_at": "2026-12-12T08:43:46",
+  "elapsed_s": 183.45146587499767,
+  "requests": 3,
+  "input_tokens": 30740,
+  "output_tokens": 5637,
+  "result": {
+    "sample": "030",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "030_02.png",
+    "analysis_image": "030_02/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+    "circle_pixels": 711673,
+    "visible_pixels": 711673,
+    "dark_pixels": 34930,
+    "dark_percent": 4.908153,
+    "cohesive_area_ratio_percent": 4.908153,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "The interior disk (rough, darker, crack-textured, inside the inner rim) was read as the residual-resin candidate/search area S, while the brighter, smoother annular ring and the far background were treated as exposed-zirconia/non-resin context and excluded from S. Per the BSE Z-contrast criterion, dark areas map to residual resin, so S was set to the inner disk rather than the ring; the boundary was fitted to the visible inner rim. The elongated dark linear feature on the upper-left (approx. x=400-560, y=540-830) and the fine dark crack network were read with the same T=114 criterion. No pixels are hidden (the full inner boundary is inside the frame), so V=B.",
+    "review_locations": [
+      "Upper-left elongated dark linear feature inside the disk (approx. x=420-560, y=540-825) - confirm it is crack/debris to count, not a rim artefact.",
+      "Top-left and top-right rim contact zone where the yellow boundary nearly grazes the dark rim - verify S does not swallow the rim line.",
+      "Fine dark speckle/crack field over the right (east) half of the disk - confirm the T=114 speckle reading is representative rather than boundary contamination.",
+      "Bottom rim and outer circle (approx. y=1400-1525) - verify it is genuinely outside B and not part of the button."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"030\",\"cylinder\":\"02\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"030_02.png\",\"analysis_image\":\"030_02/mlx-community_Inkling-2-Mini-4bit/overlay.png\",\"circle_pixels\":711673,\"visible_pixels\":711673,\"dark_pixels\":34930,\"dark_percent\":4.908153,\"cohesive_area_ratio_percent\":4.908153,\"label\":1,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":null,\"expanded_percent\":null},\"roi_rationale\":\"The interior disk (rough, darker, crack-textured, inside the inner rim) was read as the residual-resin candidate/search area S, while the brighter, smoother annular ring and the far background were treated as exposed-zirconia/non-resin context and excluded from S. Per the BSE Z-contrast criterion, dark areas map to residual resin, so S was set to the inner disk rather than the ring; the boundary was fitted to the visible inner rim. The elongated dark linear feature on the upper-left (approx. x=400-560, y=540-830) and the fine dark crack network were read with the same T=114 criterion. No pixels are hidden (the full inner boundary is inside the frame), so V=B.\",\"review_locations\":[\"Upper-left elongated dark linear feature inside the disk (approx. x=420-560, y=540-825) - confirm it is crack/debris to count, not a rim artefact.\",\"Top-left and top-right rim contact zone where the yellow boundary nearly grazes the dark rim - verify S does not swallow the rim line.\",\"Fine dark speckle/crack field over the right (east) half of the disk - confirm the T=114 speckle reading is representative rather than boundary contamination.\",\"Bottom rim and outer circle (approx. y=1400-1525) - verify it is genuinely outside B and not part of the button.\"]}",
+  "analysis_dir": "results/zero-shot/030_02/mlx-community_Inkling-2-Mini-4bit",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 855.0,
+          "cy": 908.0,
+          "rx": 472.0,
+          "ry": 485.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 855.0,
+            "cy": 908.0,
+            "rx": 472.0,
+            "ry": 485.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "030_02/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 719143,
+        "visible_pixels": 719143,
+        "missing_pixels": 0,
+        "search_pixels": 719143,
+        "conflict_pixels": 0,
+        "dark_pixels": 46312,
+        "dark_percent": 6.439887,
+        "cohesive_area_ratio_percent": 6.439887,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 855.0,
+          "cy": 905.0,
+          "rx": 470.0,
+          "ry": 482.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 855.0,
+            "cy": 905.0,
+            "rx": 452.0,
+            "ry": 464.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "030_02/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 711673,
+        "visible_pixels": 711673,
+        "missing_pixels": 0,
+        "search_pixels": 658849,
+        "conflict_pixels": 0,
+        "dark_pixels": 34930,
+        "dark_percent": 4.908153,
+        "cohesive_area_ratio_percent": 4.908153,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

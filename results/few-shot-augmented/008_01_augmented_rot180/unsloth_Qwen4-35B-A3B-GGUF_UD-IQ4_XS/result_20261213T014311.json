@@ -1,0 +1,120 @@
+{
+  "image": "008_01_augmented_rot180.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "few-shot-augmented",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-13T01:43:11",
+  "elapsed_s": 74.86060491700118,
+  "requests": 2,
+  "input_tokens": 39315,
+  "output_tokens": 3058,
+  "result": {
+    "sample": "008",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "008_01_augmented_rot180.png",
+    "analysis_image": "008_01_augmented_rot180/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 925411,
+    "visible_pixels": 925411,
+    "dark_pixels": 214314,
+    "dark_percent": 23.158791,
+    "cohesive_area_ratio_percent": 23.158791,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "B was fitted as a single ellipse through the four visible arcs of the dark bonding contour (top ~y150, left ~x175, bottom ~y1300, right ~x1200). Inside B, the surface shows two textures: a broad smooth zone across the middle (horizontal bright striations, ~y700-1150, x300-1150) interpreted as an exposed-zirconia candidate, and a surrounding speckled zone of small dark spots interpreted as residual-resin candidates, matching the reference examples' resin-vs-zirconia contrast. S therefore covers the upper speckled region, the speckled left flank and the darker speckled crescent along the bottom contour, and excludes the smooth striped central band. Within S, pixels with grey value <= 114 were counted as cohesive failure; these are the speckled dark spots and the dark boundary-crack lines, consistent with the reading criterion.",
+    "review_locations": [
+      "Jagged boundary band on the left flank (x~170-350, y~550-1100) where dark contour pixels are counted inside B",
+      "Upper edge of the smooth striped central band (y~700-850, x~400-1150) where speckled resin texture transitions to the bright striated zone",
+      "Bottom crescent (x~450-1000, y~1100-1300) whose speckled texture was included in S",
+      "Fitted ellipse slightly cuts the irregular top-left protrusion (x~300-450, y~250-480); confirm whether that sliver belongs to B"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"008\", \"cylinder\": \"01\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"008_01_augmented_rot180.png\", \"analysis_image\": \"008_01_augmented_rot180/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 925411, \"visible_pixels\": 925411, \"dark_pixels\": 214314, \"dark_percent\": 23.158791, \"cohesive_area_ratio_percent\": 23.158791, \"label\": 1, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": null, \"expanded_percent\": null}, \"roi_rationale\": \"B was fitted as a single ellipse through the four visible arcs of the dark bonding contour (top ~y150, left ~x175, bottom ~y1300, right ~x1200). Inside B, the surface shows two textures: a broad smooth zone across the middle (horizontal bright striations, ~y700-1150, x300-1150) interpreted as an exposed-zirconia candidate, and a surrounding speckled zone of small dark spots interpreted as residual-resin candidates, matching the reference examples' resin-vs-zirconia contrast. S therefore covers the upper speckled region, the speckled left flank and the darker speckled crescent along the bottom contour, and excludes the smooth striped central band. Within S, pixels with grey value <= 114 were counted as cohesive failure; these are the speckled dark spots and the dark boundary-crack lines, consistent with the reading criterion.\", \"review_locations\": [\"Jagged boundary band on the left flank (x~170-350, y~550-1100) where dark contour pixels are counted inside B\", \"Upper edge of the smooth striped central band (y~700-850, x~400-1150) where speckled resin texture transitions to the bright striated zone\", \"Bottom crescent (x~450-1000, y~1100-1300) whose speckled texture was included in S\", \"Fitted ellipse slightly cuts the irregular top-left protrusion (x~300-450, y~250-480); confirm whether that sliver belongs to B\"]}",
+  "analysis_dir": "results/few-shot-augmented/008_01_augmented_rot180/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 688.0,
+          "cy": 725.0,
+          "rx": 515.0,
+          "ry": 572.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 685.0,
+            "cy": 520.0,
+            "rx": 505.0,
+            "ry": 350.0,
+            "angle_deg": 0.0
+          },
+          {
+            "kind": "ellipse",
+            "cx": 290.0,
+            "cy": 850.0,
+            "rx": 120.0,
+            "ry": 280.0,
+            "angle_deg": 0.0
+          },
+          {
+            "kind": "ellipse",
+            "cx": 720.0,
+            "cy": 1190.0,
+            "rx": 430.0,
+            "ry": 120.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Full dark bonding contour visible on all sides (top ~y150, left ~x175, bottom ~y1300, right ~x1200); fitted as one ellipse through all four arcs."
+      },
+      "result": {
+        "analysis_image": "008_01_augmented_rot180/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 925411,
+        "visible_pixels": 925411,
+        "missing_pixels": 0,
+        "search_pixels": 709298,
+        "conflict_pixels": 0,
+        "dark_pixels": 214314,
+        "dark_percent": 23.158791,
+        "cohesive_area_ratio_percent": 23.158791,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

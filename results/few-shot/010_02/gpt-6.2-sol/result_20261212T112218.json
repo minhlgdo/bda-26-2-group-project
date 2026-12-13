@@ -1,0 +1,386 @@
+{
+  "image": "010_02.png",
+  "model": "gpt-6.2-sol",
+  "variant": "few-shot",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-12T11:22:18",
+  "elapsed_s": 68.49681241699727,
+  "requests": 2,
+  "input_tokens": 43010,
+  "output_tokens": 1290,
+  "result": {
+    "sample": "010",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "010_02.png",
+    "analysis_image": "010_02/gpt-6.2-sol/overlay.png",
+    "circle_pixels": 1033135,
+    "visible_pixels": 1033135,
+    "dark_pixels": 267679,
+    "dark_percent": 25.909392,
+    "cohesive_area_ratio_percent": 25.909392,
+    "label": 2,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": 24.782337,
+      "expanded_percent": 26.944978
+    },
+    "roi_rationale": "The inner ellipse was fitted to the upper arc and the visible left and right side arcs, then extended through the lower sector without following the irregular outer skirt. The fitted area is fully in frame. The residual-resin reference patch near (450, 660) contains clustered dark elongated markings with many pixels at or below 114. The exposed-zirconia reference patch near (815, 1190) is relatively brighter and more uniform, with sparse dark marks; these brightness comparisons are qualitative, not patch means. The representative search area follows the textured upper region and the connected diagonal band toward the lower-right rim, ending where the dark markings become sparse. Only pixels at or below 114 within that area were counted.",
+    "review_locations": [
+      "Check the diagonal transition from about (300, 750) through (780, 930) to (1230, 1230), where discontinuous dark streaks extend into smoother material. Excluding this transition gives class 1; including it gives class 2.",
+      "Check the dark strip beside the bright fragment near (1345, 1000), where the feature meets the fitted right-hand boundary.",
+      "Check the extrapolated lower inner arc near (810, 1428), where the irregular outer skirt continues below the fitted footprint."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\n  \"sample\": \"010\",\n  \"cylinder\": \"02\",\n  \"diameter_mm\": null,\n  \"maximum_load_N\": null,\n  \"bonded_area_mm2\": null,\n  \"SBS_MPa\": null,\n  \"cohesive_area_mm2\": null,\n  \"SEM_image\": \"010_02.png\",\n  \"analysis_image\": \"010_02/gpt-6.2-sol/overlay.png\",\n  \"circle_pixels\": 1033135,\n  \"visible_pixels\": 1033135,\n  \"dark_pixels\": 267679,\n  \"dark_percent\": 25.909392,\n  \"cohesive_area_ratio_percent\": 25.909392,\n  \"label\": 2,\n  \"calculation_method\": \"whole surface measured\",\n  \"threshold_T\": 114,\n  \"occlusion_ratio_percent\": null,\n  \"occlusion_location\": null,\n  \"reading_variation\": {\n    \"conservative_percent\": 24.782337,\n    \"expanded_percent\": 26.944978\n  },\n  \"roi_rationale\": \"The inner ellipse was fitted to the upper arc and the visible left and right side arcs, then extended through the lower sector without following the irregular outer skirt. The fitted area is fully in frame. The residual-resin reference patch near (450, 660) contains clustered dark elongated markings with many pixels at or below 114. The exposed-zirconia reference patch near (815, 1190) is relatively brighter and more uniform, with sparse dark marks; these brightness comparisons are qualitative, not patch means. The representative search area follows the textured upper region and the connected diagonal band toward the lower-right rim, ending where the dark markings become sparse. Only pixels at or below 114 within that area were counted.\",\n  \"review_locations\": [\n    \"Check the diagonal transition from about (300, 750) through (780, 930) to (1230, 1230), where discontinuous dark streaks extend into smoother material. Excluding this transition gives class 1; including it gives class 2.\",\n    \"Check the dark strip beside the bright fragment near (1345, 1000), where the feature meets the fitted right-hand boundary.\",\n    \"Check the extrapolated lower inner arc near (810, 1428), where the irregular outer skirt continues below the fitted footprint.\"\n  ]\n}",
+  "analysis_dir": "results/few-shot/010_02/gpt-6.2-sol",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 813.0,
+          "cy": 849.0,
+          "rx": 568.0,
+          "ry": 579.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                225.0,
+                245.0
+              ],
+              [
+                1400.0,
+                245.0
+              ],
+              [
+                1400.0,
+                1040.0
+              ],
+              [
+                1358.0,
+                1140.0
+              ],
+              [
+                1308.0,
+                1205.0
+              ],
+              [
+                1250.0,
+                1258.0
+              ],
+              [
+                1216.0,
+                1247.0
+              ],
+              [
+                1188.0,
+                1219.0
+              ],
+              [
+                1160.0,
+                1160.0
+              ],
+              [
+                1102.0,
+                1113.0
+              ],
+              [
+                1038.0,
+                1068.0
+              ],
+              [
+                982.0,
+                1036.0
+              ],
+              [
+                934.0,
+                1016.0
+              ],
+              [
+                878.0,
+                983.0
+              ],
+              [
+                829.0,
+                956.0
+              ],
+              [
+                778.0,
+                936.0
+              ],
+              [
+                734.0,
+                906.0
+              ],
+              [
+                682.0,
+                866.0
+              ],
+              [
+                631.0,
+                844.0
+              ],
+              [
+                579.0,
+                820.0
+              ],
+              [
+                532.0,
+                809.0
+              ],
+              [
+                486.0,
+                780.0
+              ],
+              [
+                451.0,
+                771.0
+              ],
+              [
+                416.0,
+                747.0
+              ],
+              [
+                378.0,
+                751.0
+              ],
+              [
+                342.0,
+                735.0
+              ],
+              [
+                306.0,
+                751.0
+              ],
+              [
+                279.0,
+                765.0
+              ],
+              [
+                225.0,
+                777.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                265.0,
+                752.0
+              ],
+              [
+                304.0,
+                724.0
+              ],
+              [
+                346.0,
+                708.0
+              ],
+              [
+                388.0,
+                721.0
+              ],
+              [
+                439.0,
+                734.0
+              ],
+              [
+                492.0,
+                748.0
+              ],
+              [
+                545.0,
+                778.0
+              ],
+              [
+                595.0,
+                790.0
+              ],
+              [
+                657.0,
+                812.0
+              ],
+              [
+                704.0,
+                845.0
+              ],
+              [
+                765.0,
+                884.0
+              ],
+              [
+                825.0,
+                920.0
+              ],
+              [
+                879.0,
+                943.0
+              ],
+              [
+                942.0,
+                974.0
+              ],
+              [
+                993.0,
+                1000.0
+              ],
+              [
+                1043.0,
+                1029.0
+              ],
+              [
+                1104.0,
+                1070.0
+              ],
+              [
+                1166.0,
+                1119.0
+              ],
+              [
+                1212.0,
+                1163.0
+              ],
+              [
+                1245.0,
+                1204.0
+              ],
+              [
+                1287.0,
+                1223.0
+              ],
+              [
+                1251.0,
+                1281.0
+              ],
+              [
+                1194.0,
+                1266.0
+              ],
+              [
+                1156.0,
+                1215.0
+              ],
+              [
+                1123.0,
+                1175.0
+              ],
+              [
+                1080.0,
+                1138.0
+              ],
+              [
+                1024.0,
+                1101.0
+              ],
+              [
+                965.0,
+                1066.0
+              ],
+              [
+                903.0,
+                1034.0
+              ],
+              [
+                839.0,
+                997.0
+              ],
+              [
+                782.0,
+                973.0
+              ],
+              [
+                722.0,
+                941.0
+              ],
+              [
+                666.0,
+                905.0
+              ],
+              [
+                607.0,
+                875.0
+              ],
+              [
+                548.0,
+                851.0
+              ],
+              [
+                492.0,
+                822.0
+              ],
+              [
+                443.0,
+                805.0
+              ],
+              [
+                389.0,
+                787.0
+              ],
+              [
+                345.0,
+                784.0
+              ],
+              [
+                300.0,
+                795.0
+              ],
+              [
+                251.0,
+                819.0
+              ]
+            ]
+          }
+        ],
+        "boundary_note": "Fit to the upper inner arc around (480,380)–(1110,360) and the left and right inner arcs around (250,850) and (1340,640); extrapolated through the lower sector, where the irregular outer skirt extends beyond the button footprint. The fitted inner boundary is wholly in frame."
+      },
+      "result": {
+        "analysis_image": "010_02/gpt-6.2-sol/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1033135,
+        "visible_pixels": 1033135,
+        "missing_pixels": 0,
+        "search_pixels": 632901,
+        "conflict_pixels": 79035,
+        "dark_pixels": 267679,
+        "dark_percent": 25.909392,
+        "cohesive_area_ratio_percent": 25.909392,
+        "label": 2,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 24.782337,
+          "expanded_percent": 26.944978
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

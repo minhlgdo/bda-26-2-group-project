@@ -1,0 +1,171 @@
+{
+  "image": "030_02.png",
+  "model": "claude-opus-5-5",
+  "variant": "few-shot",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-12T11:56:42",
+  "elapsed_s": 100.92742429199279,
+  "requests": 2,
+  "input_tokens": 52043,
+  "output_tokens": 1746,
+  "result": {
+    "sample": "030",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "030_02.png",
+    "analysis_image": "030_02/claude-opus-5-5/overlay.png",
+    "circle_pixels": 723749,
+    "visible_pixels": 723749,
+    "dark_pixels": 41070,
+    "dark_percent": 5.674619,
+    "cohesive_area_ratio_percent": 5.674619,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "I fitted B as a circle (centre about (853,908), r = 480 px) to the arcs of the inner bonding boundary that can be seen at the top (y≈428), left (x≈375), right (x≈1330) and bottom (y≈1388). I left out the large outer ring. The whole button is inside the image, so nothing is missing. For the residual-resin reference patch I used the upper part of B (around x 700–1100, y 500–900). It is a darker, rougher area with lines running roughly top to bottom, which looks like the resin areas marked in the reference examples. For the exposed-zirconia reference patch I used the lower band (around x 500–1200, y 1080–1350). It is a lighter, finely granular band with a fairly straight edge near y≈1040–1060. So S is the part of B above that edge. Inside S, only pixels with a grey value of 114 or less are counted. These are mostly small linear and spot-shaped dark areas, plus a band-shaped dark area along the upper-left edge of B. I did not set any conflict regions.",
+    "review_locations": [
+      "Upper-left edge of B (x≈390–560, y≈540–830): a linear dark band next to the detached curved strip. It may be a shadow or a step at the edge rather than residual resin.",
+      "Edge between the darker upper area and the lighter lower band (y≈1030–1065): check where S should end.",
+      "Right edge near x≈1300–1330, y≈880–1010: small dark linear areas close to the boundary and a loose fragment.",
+      "Left side of the boundary (x≈375–410, y≈830–1100): the boundary is cracked here, so the fitted circle may not follow it exactly."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"030\",\"cylinder\":\"02\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"030_02.png\",\"analysis_image\":\"030_02/claude-opus-5-5/overlay.png\",\"circle_pixels\":723749,\"visible_pixels\":723749,\"dark_pixels\":41070,\"dark_percent\":5.674619,\"cohesive_area_ratio_percent\":5.674619,\"label\":1,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":null,\"expanded_percent\":null},\"roi_rationale\":\"I fitted B as a circle (centre about (853,908), r = 480 px) to the arcs of the inner bonding boundary that can be seen at the top (y≈428), left (x≈375), right (x≈1330) and bottom (y≈1388). I left out the large outer ring. The whole button is inside the image, so nothing is missing. For the residual-resin reference patch I used the upper part of B (around x 700–1100, y 500–900). It is a darker, rougher area with lines running roughly top to bottom, which looks like the resin areas marked in the reference examples. For the exposed-zirconia reference patch I used the lower band (around x 500–1200, y 1080–1350). It is a lighter, finely granular band with a fairly straight edge near y≈1040–1060. So S is the part of B above that edge. Inside S, only pixels with a grey value of 114 or less are counted. These are mostly small linear and spot-shaped dark areas, plus a band-shaped dark area along the upper-left edge of B. I did not set any conflict regions.\",\"review_locations\":[\"Upper-left edge of B (x≈390–560, y≈540–830): a linear dark band next to the detached curved strip. It may be a shadow or a step at the edge rather than residual resin.\",\"Edge between the darker upper area and the lighter lower band (y≈1030–1065): check where S should end.\",\"Right edge near x≈1300–1330, y≈880–1010: small dark linear areas close to the boundary and a loose fragment.\",\"Left side of the boundary (x≈375–410, y≈830–1100): the boundary is cracked here, so the fitted circle may not follow it exactly.\"]}",
+  "analysis_dir": "results/few-shot/030_02/claude-opus-5-5",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 853.0,
+          "cy": 908.0,
+          "r": 480.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                380.0,
+                1062.0
+              ],
+              [
+                378.0,
+                900.0
+              ],
+              [
+                395.0,
+                780.0
+              ],
+              [
+                440.0,
+                670.0
+              ],
+              [
+                510.0,
+                580.0
+              ],
+              [
+                600.0,
+                505.0
+              ],
+              [
+                720.0,
+                450.0
+              ],
+              [
+                853.0,
+                432.0
+              ],
+              [
+                990.0,
+                450.0
+              ],
+              [
+                1110.0,
+                505.0
+              ],
+              [
+                1200.0,
+                580.0
+              ],
+              [
+                1270.0,
+                680.0
+              ],
+              [
+                1315.0,
+                800.0
+              ],
+              [
+                1330.0,
+                920.0
+              ],
+              [
+                1330.0,
+                1030.0
+              ],
+              [
+                1100.0,
+                1040.0
+              ],
+              [
+                800.0,
+                1050.0
+              ],
+              [
+                600.0,
+                1055.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Circle fitted to the inner bonding boundary arcs visible at the top (y≈428), left (x≈375), right (x≈1330) and bottom (y≈1388); the outer ring is excluded."
+      },
+      "result": {
+        "analysis_image": "030_02/claude-opus-5-5/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 723749,
+        "visible_pixels": 723749,
+        "missing_pixels": 0,
+        "search_pixels": 484136,
+        "conflict_pixels": 0,
+        "dark_pixels": 41070,
+        "dark_percent": 5.674619,
+        "cohesive_area_ratio_percent": 5.674619,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "image": "012_03_augmented_fliph.png",
+  "model": "gpt-6.2-sol",
+  "variant": "zero-shot-augmented",
+  "example_images": [],
+  "started_at": "2026-12-13T00:18:31",
+  "elapsed_s": 33.52423937499998,
+  "requests": 2,
+  "input_tokens": 17598,
+  "output_tokens": 1238,
+  "result": {
+    "sample": "012",
+    "cylinder": "03",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "012_03_augmented_fliph.png",
+    "analysis_image": "012_03_augmented_fliph/gpt-6.2-sol/overlay.png",
+    "circle_pixels": 993879,
+    "visible_pixels": 993879,
+    "dark_pixels": 837948,
+    "dark_percent": 84.310867,
+    "cohesive_area_ratio_percent": 84.310867,
+    "label": 4,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": 84.276657,
+      "expanded_percent": 87.77648
+    },
+    "roi_rationale": "The inner ellipse was fitted to the upper, left, right, and lower arcs near (790,379), (222,925), (1356,928), and (795,1490), excluding the wider outer ring. A darker, finely textured patch near (650,1050), predominantly at or below grey level 114 in the threshold overlay, served as the residual-resin reference. A relatively brighter mottled patch near (974,1340) in the lower oblique band served as an exposed-zirconia candidate reference; patch brightness was assessed comparatively, not by a separate grey-value average. The representative search area covers the darker inner field and the darker strip below the band. The brighter band was left out of the representative search area because its contrast was less consistent with the resin reference, but it was tested separately because its mottling and diffuse margins make the reading ambiguous. Only pixels at or below 114 contribute to any cohesive-failure count.",
+    "review_locations": [
+      "Lower oblique band spanning approximately x=550–1270 and y=1195–1415: check the diffuse bright-to-dark transitions and the isolated dark feature near (865,1368).",
+      "Upper-left inner arc near (370,550) and right inner arc near (1315,730): check that the fitted boundary follows the inner footprint rather than the adjacent dark linear features or the outer ring."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\n  \"sample\": \"012\",\n  \"cylinder\": \"03\",\n  \"diameter_mm\": null,\n  \"maximum_load_N\": null,\n  \"bonded_area_mm2\": null,\n  \"SBS_MPa\": null,\n  \"cohesive_area_mm2\": null,\n  \"SEM_image\": \"012_03_augmented_fliph.png\",\n  \"analysis_image\": \"012_03_augmented_fliph/gpt-6.2-sol/overlay.png\",\n  \"circle_pixels\": 993879,\n  \"visible_pixels\": 993879,\n  \"dark_pixels\": 837948,\n  \"dark_percent\": 84.310867,\n  \"cohesive_area_ratio_percent\": 84.310867,\n  \"label\": 4,\n  \"calculation_method\": \"whole surface measured\",\n  \"threshold_T\": 114,\n  \"occlusion_ratio_percent\": null,\n  \"occlusion_location\": null,\n  \"reading_variation\": {\n    \"conservative_percent\": 84.276657,\n    \"expanded_percent\": 87.77648\n  },\n  \"roi_rationale\": \"The inner ellipse was fitted to the upper, left, right, and lower arcs near (790,379), (222,925), (1356,928), and (795,1490), excluding the wider outer ring. A darker, finely textured patch near (650,1050), predominantly at or below grey level 114 in the threshold overlay, served as the residual-resin reference. A relatively brighter mottled patch near (974,1340) in the lower oblique band served as an exposed-zirconia candidate reference; patch brightness was assessed comparatively, not by a separate grey-value average. The representative search area covers the darker inner field and the darker strip below the band. The brighter band was left out of the representative search area because its contrast was less consistent with the resin reference, but it was tested separately because its mottling and diffuse margins make the reading ambiguous. Only pixels at or below 114 contribute to any cohesive-failure count.\",\n  \"review_locations\": [\n    \"Lower oblique band spanning approximately x=550–1270 and y=1195–1415: check the diffuse bright-to-dark transitions and the isolated dark feature near (865,1368).\",\n    \"Upper-left inner arc near (370,550) and right inner arc near (1315,730): check that the fitted boundary follows the inner footprint rather than the adjacent dark linear features or the outer ring.\"\n  ]\n}",
+  "analysis_dir": "results/zero-shot-augmented/012_03_augmented_fliph/gpt-6.2-sol",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 789.0,
+          "cy": 935.0,
+          "rx": 568.0,
+          "ry": 557.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                120.0,
+                290.0
+              ],
+              [
+                1440.0,
+                290.0
+              ],
+              [
+                1440.0,
+                1100.0
+              ],
+              [
+                1270.0,
+                1195.0
+              ],
+              [
+                1200.0,
+                1215.0
+              ],
+              [
+                1100.0,
+                1248.0
+              ],
+              [
+                1000.0,
+                1274.0
+              ],
+              [
+                900.0,
+                1304.0
+              ],
+              [
+                800.0,
+                1326.0
+              ],
+              [
+                700.0,
+                1340.0
+              ],
+              [
+                600.0,
+                1350.0
+              ],
+              [
+                550.0,
+                1359.0
+              ],
+              [
+                120.0,
+                1359.0
+              ]
+            ]
+          },
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                120.0,
+                1359.0
+              ],
+              [
+                550.0,
+                1359.0
+              ],
+              [
+                620.0,
+                1375.0
+              ],
+              [
+                715.0,
+                1402.0
+              ],
+              [
+                805.0,
+                1415.0
+              ],
+              [
+                900.0,
+                1409.0
+              ],
+              [
+                1000.0,
+                1387.0
+              ],
+              [
+                1090.0,
+                1350.0
+              ],
+              [
+                1170.0,
+                1311.0
+              ],
+              [
+                1240.0,
+                1265.0
+              ],
+              [
+                1270.0,
+                1195.0
+              ],
+              [
+                1440.0,
+                1100.0
+              ],
+              [
+                1440.0,
+                1520.0
+              ],
+              [
+                120.0,
+                1520.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                550.0,
+                1359.0
+              ],
+              [
+                600.0,
+                1350.0
+              ],
+              [
+                700.0,
+                1340.0
+              ],
+              [
+                800.0,
+                1326.0
+              ],
+              [
+                900.0,
+                1304.0
+              ],
+              [
+                1000.0,
+                1274.0
+              ],
+              [
+                1100.0,
+                1248.0
+              ],
+              [
+                1200.0,
+                1215.0
+              ],
+              [
+                1270.0,
+                1195.0
+              ],
+              [
+                1240.0,
+                1265.0
+              ],
+              [
+                1170.0,
+                1311.0
+              ],
+              [
+                1090.0,
+                1350.0
+              ],
+              [
+                1000.0,
+                1387.0
+              ],
+              [
+                900.0,
+                1409.0
+              ],
+              [
+                805.0,
+                1415.0
+              ],
+              [
+                715.0,
+                1402.0
+              ],
+              [
+                620.0,
+                1375.0
+              ]
+            ]
+          }
+        ],
+        "boundary_note": "Fit to the inner perimeter using upper arc near (790,379), left and right arcs near (222,925) and (1356,928), and lower arc near (795,1490), not the wider outer ring. The fitted inner footprint is fully on-image."
+      },
+      "result": {
+        "analysis_image": "012_03_augmented_fliph/gpt-6.2-sol/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 993879,
+        "visible_pixels": 993879,
+        "missing_pixels": 0,
+        "search_pixels": 938649,
+        "conflict_pixels": 55657,
+        "dark_pixels": 837948,
+        "dark_percent": 84.310867,
+        "cohesive_area_ratio_percent": 84.310867,
+        "label": 4,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 84.276657,
+          "expanded_percent": 87.77648
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

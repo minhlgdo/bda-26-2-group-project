@@ -1,0 +1,302 @@
+{
+  "image": "012_03_augmented_bright.png",
+  "model": "gpt-6.2-sol",
+  "variant": "few-shot-augmented",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-13T00:58:47",
+  "elapsed_s": 62.99901395800043,
+  "requests": 2,
+  "input_tokens": 42833,
+  "output_tokens": 1110,
+  "result": {
+    "sample": "012",
+    "cylinder": "03",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "012_03_augmented_bright.png",
+    "analysis_image": "012_03_augmented_bright/gpt-6.2-sol/overlay.png",
+    "circle_pixels": 985029,
+    "visible_pixels": 985029,
+    "dark_pixels": 327626,
+    "dark_percent": 33.260544,
+    "cohesive_area_ratio_percent": 33.260544,
+    "label": 2,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": 33.209987,
+      "expanded_percent": 35.391953
+    },
+    "roi_rationale": "The ellipse follows the upper, left, right, and bottom-center arcs of the inner rim, excluding the irregular outer flange. The full bonded footprint is visible. A patch near (1050, 1260) shows dark striations interspersed with brighter pixels; the threshold overlay confirms that many striation pixels are at or below 114. A patch near (550, 1335) in the brighter, mottled lower band served as the exposed-zirconia candidate by relative contrast. The representative search area follows the continuous textured field above and to the right of this band. Most of the lower band and adjacent rim were left out of the representative reading because isolated dark marks there do not clearly continue the surrounding texture. The expanded reading includes only pixels at or below 114 in that disputed region. The supplied PNG was thresholded without brightness correction.",
+    "review_locations": [
+      "Diffuse upper edge of the bright lower band, from approximately (280, 1215) to (970, 1355).",
+      "Isolated dark mark near (670, 1368) and narrow dark segments along the lower inner rim around x=450–850, y=1430–1490.",
+      "Dark traces adjacent to bright rim fragments on the upper-right arc around x=1100–1250, y=490–720."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\n  \"sample\": \"012\",\n  \"cylinder\": \"03\",\n  \"diameter_mm\": null,\n  \"maximum_load_N\": null,\n  \"bonded_area_mm2\": null,\n  \"SBS_MPa\": null,\n  \"cohesive_area_mm2\": null,\n  \"SEM_image\": \"012_03_augmented_bright.png\",\n  \"analysis_image\": \"012_03_augmented_bright/gpt-6.2-sol/overlay.png\",\n  \"circle_pixels\": 985029,\n  \"visible_pixels\": 985029,\n  \"dark_pixels\": 327626,\n  \"dark_percent\": 33.260544,\n  \"cohesive_area_ratio_percent\": 33.260544,\n  \"label\": 2,\n  \"calculation_method\": \"whole surface measured\",\n  \"threshold_T\": 114,\n  \"occlusion_ratio_percent\": null,\n  \"occlusion_location\": null,\n  \"reading_variation\": {\n    \"conservative_percent\": 33.209987,\n    \"expanded_percent\": 35.391953\n  },\n  \"roi_rationale\": \"The ellipse follows the upper, left, right, and bottom-center arcs of the inner rim, excluding the irregular outer flange. The full bonded footprint is visible. A patch near (1050, 1260) shows dark striations interspersed with brighter pixels; the threshold overlay confirms that many striation pixels are at or below 114. A patch near (550, 1335) in the brighter, mottled lower band served as the exposed-zirconia candidate by relative contrast. The representative search area follows the continuous textured field above and to the right of this band. Most of the lower band and adjacent rim were left out of the representative reading because isolated dark marks there do not clearly continue the surrounding texture. The expanded reading includes only pixels at or below 114 in that disputed region. The supplied PNG was thresholded without brightness correction.\",\n  \"review_locations\": [\n    \"Diffuse upper edge of the bright lower band, from approximately (280, 1215) to (970, 1355).\",\n    \"Isolated dark mark near (670, 1368) and narrow dark segments along the lower inner rim around x=450–850, y=1430–1490.\",\n    \"Dark traces adjacent to bright rim fragments on the upper-right arc around x=1100–1250, y=490–720.\"\n  ]\n}",
+  "analysis_dir": "results/few-shot-augmented/012_03_augmented_bright/gpt-6.2-sol",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 744.0,
+          "cy": 934.0,
+          "rx": 565.0,
+          "ry": 555.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                130.0,
+                330.0
+              ],
+              [
+                1380.0,
+                330.0
+              ],
+              [
+                1380.0,
+                1430.0
+              ],
+              [
+                1165.0,
+                1418.0
+              ],
+              [
+                1085.0,
+                1418.0
+              ],
+              [
+                1020.0,
+                1409.0
+              ],
+              [
+                980.0,
+                1392.0
+              ],
+              [
+                969.0,
+                1357.0
+              ],
+              [
+                917.0,
+                1350.0
+              ],
+              [
+                865.0,
+                1330.0
+              ],
+              [
+                811.0,
+                1314.0
+              ],
+              [
+                753.0,
+                1300.0
+              ],
+              [
+                703.0,
+                1295.0
+              ],
+              [
+                649.0,
+                1281.0
+              ],
+              [
+                585.0,
+                1267.0
+              ],
+              [
+                541.0,
+                1260.0
+              ],
+              [
+                486.0,
+                1249.0
+              ],
+              [
+                441.0,
+                1236.0
+              ],
+              [
+                398.0,
+                1224.0
+              ],
+              [
+                351.0,
+                1213.0
+              ],
+              [
+                317.0,
+                1207.0
+              ],
+              [
+                279.0,
+                1214.0
+              ],
+              [
+                239.0,
+                1230.0
+              ],
+              [
+                195.0,
+                1240.0
+              ],
+              [
+                130.0,
+                1240.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                195.0,
+                1237.0
+              ],
+              [
+                239.0,
+                1227.0
+              ],
+              [
+                279.0,
+                1211.0
+              ],
+              [
+                317.0,
+                1204.0
+              ],
+              [
+                351.0,
+                1210.0
+              ],
+              [
+                398.0,
+                1221.0
+              ],
+              [
+                441.0,
+                1233.0
+              ],
+              [
+                486.0,
+                1246.0
+              ],
+              [
+                541.0,
+                1257.0
+              ],
+              [
+                585.0,
+                1264.0
+              ],
+              [
+                649.0,
+                1278.0
+              ],
+              [
+                703.0,
+                1292.0
+              ],
+              [
+                753.0,
+                1297.0
+              ],
+              [
+                811.0,
+                1311.0
+              ],
+              [
+                865.0,
+                1327.0
+              ],
+              [
+                917.0,
+                1347.0
+              ],
+              [
+                969.0,
+                1354.0
+              ],
+              [
+                980.0,
+                1389.0
+              ],
+              [
+                1020.0,
+                1406.0
+              ],
+              [
+                1085.0,
+                1415.0
+              ],
+              [
+                1165.0,
+                1415.0
+              ],
+              [
+                1380.0,
+                1427.0
+              ],
+              [
+                1380.0,
+                1510.0
+              ],
+              [
+                195.0,
+                1510.0
+              ]
+            ]
+          }
+        ],
+        "boundary_note": "Fit to the inner rim using the upper arc, left and right side arcs, and the lower arc near the bottom center; the irregular outer flange is excluded. The fitted footprint is entirely in frame."
+      },
+      "result": {
+        "analysis_image": "012_03_augmented_bright/gpt-6.2-sol/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 985029,
+        "visible_pixels": 985029,
+        "missing_pixels": 0,
+        "search_pixels": 873124,
+        "conflict_pixels": 114442,
+        "dark_pixels": 327626,
+        "dark_percent": 33.260544,
+        "cohesive_area_ratio_percent": 33.260544,
+        "label": 2,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 33.209987,
+          "expanded_percent": 35.391953
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

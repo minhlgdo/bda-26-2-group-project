@@ -1,0 +1,152 @@
+{
+  "image": "008_02.png",
+  "model": "gemini-4-neon",
+  "variant": "zero-shot",
+  "example_images": [],
+  "started_at": "2026-12-12T11:28:15",
+  "elapsed_s": 97.70305174999521,
+  "requests": 3,
+  "input_tokens": 30346,
+  "output_tokens": 7776,
+  "result": {
+    "sample": "008",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "008_02.png",
+    "analysis_image": "008_02/gemini-4-neon/overlay.png",
+    "circle_pixels": 998883,
+    "visible_pixels": 998883,
+    "dark_pixels": 821783,
+    "dark_percent": 82.270196,
+    "cohesive_area_ratio_percent": 82.270196,
+    "label": 4,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "The inner bonding boundary B was fitted as an ellipse (cx=844, cy=748, rx=576, ry=552, angle=40 deg) along the circular resin button rim, excluding the faint outer flash/bevel ring. Reference patches for exposed zirconia outside the button (e.g., around (200, 200) in bright AIM tiles and (1450, 500) in medium AIM tiles) show higher BSE brightness than the fractured composite resin inside B (e.g., central reference patch around (840, 750) and upper-right patch around (1050, 500), both predominantly <= 114 with continuous resin fracture hackle and filler/void morphology). Because the entire visible surface within B exhibits continuous residual-resin morphology with no exposed-zirconia islands, the search area S was set to the full bonded area B, and the fixed threshold T = 114 was applied to the uncorrected 8-bit grey values.",
+    "review_locations": [
+      "Left and upper-left inner rim near 8, 10, and 11 o'clock where brighter AIM stitching tiles overlap the button edge and raise grey values above 114",
+      "Lower third of the bonded surface (y = 900-1300) where residual resin grey values hover near T = 114, creating speckled red/light-blue classification",
+      "Lower-right boundary (4:30-5:30 o'clock) between the inner bonding rim and the outer sloped bevel/flash",
+      "Bottom-left dark edge groove (6:00-7:30 o'clock) immediately inside the bonding boundary"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"008\", \"cylinder\": \"02\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"008_02.png\", \"analysis_image\": \"008_02/gemini-4-neon/overlay.png\", \"circle_pixels\": 998883, \"visible_pixels\": 998883, \"dark_pixels\": 821783, \"dark_percent\": 82.270196, \"cohesive_area_ratio_percent\": 82.270196, \"label\": 4, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": null, \"expanded_percent\": null}, \"roi_rationale\": \"The inner bonding boundary B was fitted as an ellipse (cx=844, cy=748, rx=576, ry=552, angle=40 deg) along the circular resin button rim, excluding the faint outer flash/bevel ring. Reference patches for exposed zirconia outside the button (e.g., around (200, 200) in bright AIM tiles and (1450, 500) in medium AIM tiles) show higher BSE brightness than the fractured composite resin inside B (e.g., central reference patch around (840, 750) and upper-right patch around (1050, 500), both predominantly <= 114 with continuous resin fracture hackle and filler/void morphology). Because the entire visible surface within B exhibits continuous residual-resin morphology with no exposed-zirconia islands, the search area S was set to the full bonded area B, and the fixed threshold T = 114 was applied to the uncorrected 8-bit grey values.\", \"review_locations\": [\"Left and upper-left inner rim near 8, 10, and 11 o'clock where brighter AIM stitching tiles overlap the button edge and raise grey values above 114\", \"Lower third of the bonded surface (y = 900-1300) where residual resin grey values hover near T = 114, creating speckled red/light-blue classification\", \"Lower-right boundary (4:30-5:30 o'clock) between the inner bonding rim and the outer sloped bevel/flash\", \"Bottom-left dark edge groove (6:00-7:30 o'clock) immediately inside the bonding boundary\"]}",
+  "analysis_dir": "results/zero-shot/008_02/gemini-4-neon",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 838.0,
+          "cy": 748.0,
+          "rx": 566.0,
+          "ry": 560.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 838.0,
+            "cy": 748.0,
+            "rx": 566.0,
+            "ry": 560.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "008_02/gemini-4-neon/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 995681,
+        "visible_pixels": 995681,
+        "missing_pixels": 0,
+        "search_pixels": 995681,
+        "conflict_pixels": 0,
+        "dark_pixels": 820494,
+        "dark_percent": 82.405309,
+        "cohesive_area_ratio_percent": 82.405309,
+        "label": 4,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 844.0,
+          "cy": 748.0,
+          "rx": 576.0,
+          "ry": 552.0,
+          "angle_deg": 40.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 844.0,
+            "cy": 748.0,
+            "rx": 576.0,
+            "ry": 552.0,
+            "angle_deg": 40.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "008_02/gemini-4-neon/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 998883,
+        "visible_pixels": 998883,
+        "missing_pixels": 0,
+        "search_pixels": 998883,
+        "conflict_pixels": 0,
+        "dark_pixels": 821783,
+        "dark_percent": 82.270196,
+        "cohesive_area_ratio_percent": 82.270196,
+        "label": 4,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

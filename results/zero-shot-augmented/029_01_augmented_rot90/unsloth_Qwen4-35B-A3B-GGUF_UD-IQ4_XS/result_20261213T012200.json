@@ -1,0 +1,417 @@
+{
+  "image": "029_01_augmented_rot90.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "zero-shot-augmented",
+  "example_images": [],
+  "started_at": "2026-12-13T01:22:00",
+  "elapsed_s": 153.8130934589999,
+  "requests": 3,
+  "input_tokens": 38060,
+  "output_tokens": 7533,
+  "result": {
+    "sample": "029",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "029_01_augmented_rot90.png",
+    "analysis_image": "029_01_augmented_rot90/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 893142,
+    "visible_pixels": 893142,
+    "dark_pixels": 41729,
+    "dark_percent": 4.672157,
+    "cohesive_area_ratio_percent": 4.672157,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": 4.409041,
+      "expanded_percent": 5.038728
+    },
+    "roi_rationale": "The inner bonding boundary was traced as a polygon along the fully visible button perimeter (excluding the large outer embedding ring), so the whole bonded surface is observed and no missing area M applies. Within B, two texture types were compared: (1) a moderately dark, finely speckled granular band following the upper and left arcs of the button (reference patch at ~(800,400) and ~(650,800), mean grey well below the smooth bright region) interpreted as residual-resin/debris candidate, and (2) the smooth bright area in the right-central part (reference patch ~(1250,900)) interpreted as exposed zirconia. Search area S was therefore set to the speckled dark band (upper arc plus left crescent, extending to the lower-left dark lobe), and T = 114 was applied within S. A second ellipse (orange) over the sparser speckle field in the centre (around (1100,650)) was declared a conflicting region: it has the same speckle character but much lower areal density, so a conservative mask excludes it and an expanded mask includes only its pixels with grey value <= 114.",
+    "review_locations": [
+      "Central speckle field around (1100, 650) px, orange ellipse: whether the sparse dark speckles there represent residual resin (affects expanded vs conservative ratio)",
+      "Upper-right step/lip at ~(1240-1270, 300-335) px: included in the boundary polygon as part of the button edge",
+      "Lower-left dark lobe near (750-950, 1150-1270) px: dark band included in S; check its lower margin at the button edge",
+      "Bright charging artefact in the lower-left corner of the image lies outside B and does not affect counts"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"029\", \"cylinder\": \"01\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"029_01_augmented_rot90.png\", \"analysis_image\": \"029_01_augmented_rot90/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 893142, \"visible_pixels\": 893142, \"dark_pixels\": 41729, \"dark_percent\": 4.672157, \"cohesive_area_ratio_percent\": 4.672157, \"label\": 1, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": 4.409041, \"expanded_percent\": 5.038728}, \"roi_rationale\": \"The inner bonding boundary was traced as a polygon along the fully visible button perimeter (excluding the large outer embedding ring), so the whole bonded surface is observed and no missing area M applies. Within B, two texture types were compared: (1) a moderately dark, finely speckled granular band following the upper and left arcs of the button (reference patch at ~(800,400) and ~(650,800), mean grey well below the smooth bright region) interpreted as residual-resin/debris candidate, and (2) the smooth bright area in the right-central part (reference patch ~(1250,900)) interpreted as exposed zirconia. Search area S was therefore set to the speckled dark band (upper arc plus left crescent, extending to the lower-left dark lobe), and T = 114 was applied within S. A second ellipse (orange) over the sparser speckle field in the centre (around (1100,650)) was declared a conflicting region: it has the same speckle character but much lower areal density, so a conservative mask excludes it and an expanded mask includes only its pixels with grey value <= 114.\", \"review_locations\": [\"Central speckle field around (1100, 650) px, orange ellipse: whether the sparse dark speckles there represent residual resin (affects expanded vs conservative ratio)\", \"Upper-right step/lip at ~(1240-1270, 300-335) px: included in the boundary polygon as part of the button edge\", \"Lower-left dark lobe near (750-950, 1150-1270) px: dark band included in S; check its lower margin at the button edge\", \"Bright charging artefact in the lower-left corner of the image lies outside B and does not affect counts\"]}",
+  "analysis_dir": "results/zero-shot-augmented/029_01_augmented_rot90/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 1030.0,
+          "cy": 828.0,
+          "rx": 470.0,
+          "ry": 562.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                660.0,
+                520.0
+              ],
+              [
+                780.0,
+                380.0
+              ],
+              [
+                950.0,
+                300.0
+              ],
+              [
+                1150.0,
+                320.0
+              ],
+              [
+                1150.0,
+                560.0
+              ],
+              [
+                980.0,
+                560.0
+              ],
+              [
+                900.0,
+                650.0
+              ],
+              [
+                880.0,
+                820.0
+              ],
+              [
+                960.0,
+                1000.0
+              ],
+              [
+                960.0,
+                1200.0
+              ],
+              [
+                820.0,
+                1270.0
+              ],
+              [
+                700.0,
+                1150.0
+              ],
+              [
+                620.0,
+                950.0
+              ],
+              [
+                610.0,
+                750.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "ellipse",
+            "cx": 1100.0,
+            "cy": 650.0,
+            "rx": 200.0,
+            "ry": 240.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "boundary_note": "Full bonding boundary of the button is visible; an ellipse was fitted to the whole perimeter (top arc ~y=265 at x~880, right edge ~x=1500, bottom ~y=1390, left ~x=560). Boundary is irregular with a step at the upper-right lobe; the ellipse approximates it."
+      },
+      "result": {
+        "analysis_image": "029_01_augmented_rot90/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 829781,
+        "visible_pixels": 829781,
+        "missing_pixels": 0,
+        "search_pixels": 291596,
+        "conflict_pixels": 150773,
+        "dark_pixels": 35538,
+        "dark_percent": 4.282817,
+        "cohesive_area_ratio_percent": 4.282817,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 3.99961,
+          "expanded_percent": 4.677379
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "polygon",
+          "points": [
+            [
+              880.0,
+              268.0
+            ],
+            [
+              1000.0,
+              270.0
+            ],
+            [
+              1100.0,
+              308.0
+            ],
+            [
+              1160.0,
+              300.0
+            ],
+            [
+              1240.0,
+              332.0
+            ],
+            [
+              1268.0,
+              315.0
+            ],
+            [
+              1350.0,
+              318.0
+            ],
+            [
+              1420.0,
+              325.0
+            ],
+            [
+              1490.0,
+              360.0
+            ],
+            [
+              1500.0,
+              500.0
+            ],
+            [
+              1505.0,
+              700.0
+            ],
+            [
+              1495.0,
+              880.0
+            ],
+            [
+              1470.0,
+              1000.0
+            ],
+            [
+              1445.0,
+              1100.0
+            ],
+            [
+              1420.0,
+              1200.0
+            ],
+            [
+              1380.0,
+              1280.0
+            ],
+            [
+              1330.0,
+              1330.0
+            ],
+            [
+              1250.0,
+              1370.0
+            ],
+            [
+              1150.0,
+              1390.0
+            ],
+            [
+              1080.0,
+              1360.0
+            ],
+            [
+              1000.0,
+              1345.0
+            ],
+            [
+              900.0,
+              1335.0
+            ],
+            [
+              800.0,
+              1320.0
+            ],
+            [
+              700.0,
+              1290.0
+            ],
+            [
+              650.0,
+              1250.0
+            ],
+            [
+              610.0,
+              1180.0
+            ],
+            [
+              585.0,
+              1080.0
+            ],
+            [
+              565.0,
+              950.0
+            ],
+            [
+              560.0,
+              820.0
+            ],
+            [
+              565.0,
+              700.0
+            ],
+            [
+              585.0,
+              600.0
+            ],
+            [
+              615.0,
+              500.0
+            ],
+            [
+              700.0,
+              400.0
+            ],
+            [
+              760.0,
+              320.0
+            ]
+          ]
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                610.0,
+                540.0
+              ],
+              [
+                700.0,
+                385.0
+              ],
+              [
+                850.0,
+                295.0
+              ],
+              [
+                1000.0,
+                285.0
+              ],
+              [
+                1150.0,
+                320.0
+              ],
+              [
+                1150.0,
+                560.0
+              ],
+              [
+                980.0,
+                560.0
+              ],
+              [
+                900.0,
+                650.0
+              ],
+              [
+                880.0,
+                820.0
+              ],
+              [
+                960.0,
+                1000.0
+              ],
+              [
+                960.0,
+                1200.0
+              ],
+              [
+                820.0,
+                1270.0
+              ],
+              [
+                700.0,
+                1150.0
+              ],
+              [
+                620.0,
+                1000.0
+              ],
+              [
+                575.0,
+                850.0
+              ],
+              [
+                580.0,
+                690.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "ellipse",
+            "cx": 1100.0,
+            "cy": 650.0,
+            "rx": 200.0,
+            "ry": 240.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "boundary_note": "The bonding boundary is fully visible; a polygon was traced along the observed button perimeter (top arc y~270 at x~880-1000, right edge x~1500, bottom y~1390, left edge x~560). The upper-right step/lip at x~1240-1270 is included as part of the button edge."
+      },
+      "result": {
+        "analysis_image": "029_01_augmented_rot90/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 893142,
+        "visible_pixels": 893142,
+        "missing_pixels": 0,
+        "search_pixels": 328122,
+        "conflict_pixels": 150773,
+        "dark_pixels": 41729,
+        "dark_percent": 4.672157,
+        "cohesive_area_ratio_percent": 4.672157,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 4.409041,
+          "expanded_percent": 5.038728
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

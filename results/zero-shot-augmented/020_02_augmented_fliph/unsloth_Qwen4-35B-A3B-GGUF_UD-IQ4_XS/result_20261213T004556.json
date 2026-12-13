@@ -1,0 +1,144 @@
+{
+  "image": "020_02_augmented_fliph.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "zero-shot-augmented",
+  "example_images": [],
+  "started_at": "2026-12-13T00:45:56",
+  "elapsed_s": 90.37719320799988,
+  "requests": 4,
+  "input_tokens": 41750,
+  "output_tokens": 3702,
+  "result": {
+    "sample": "020",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "020_02_augmented_fliph.png",
+    "analysis_image": "020_02_augmented_fliph/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1188165,
+    "visible_pixels": 1188165,
+    "dark_pixels": 132694,
+    "dark_percent": 11.167978,
+    "cohesive_area_ratio_percent": 11.167978,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "The bonded area is the large inner resin button, fitted as a circle (center ~650,875 px; r ~615 px) from the visible boundary arcs at the top (through (830,255)), upper right ((1120,400)), right ((1265,820)), bottom ((750,1490)) and left (~(35,875)); the surrounding bright smooth zirconia and rough peripheral debris were excluded. Reference patches: the smooth, uniform mid-grey upper-central region (~mean grey clearly above T, homogeneous residual-resin candidate, e.g. around (700,500)) and the bright, featureless region outside the button at the top right (exposed-zirconia candidate, clearly brighter). Because dark cohesive-failure-candidate pixels (porous/dark speckled texture, linear and band-shaped dark areas) occur across the whole button rather than in one localized zone, the search area S was taken as the entire bonded surface, and all pixels with original grey value <= 114 within S were counted as cohesive-failure candidates. The main concentration of dark pixels is the speckled band across the lower-central button (roughly y 950-1400, x 150-1150) and along the left inner edge; the smooth upper region contributes only sparse isolated dark specks. No conflicting regions with ambiguous inclusion were identified, so no conservative/expanded variation applies.",
+    "review_locations": [
+      "Lower-central speckled dark band (approx. x 150-1150, y 950-1400): verify whether the dark speckles are residual resin/cohesive failure or pores/debris within the resin",
+      "Left inner edge rough band (approx. x 40-140, y 620-1250): dark irregular streaks adjacent to the boundary, partly counted in C",
+      "Lower boundary region near (500-1000, 1400-1500): fitted circle passes close to the image bottom and through rough peripheral texture; confirm the boundary placement",
+      "Upper-right boundary near (1100-1270, 350-830): jagged boundary segments where resin debris overlaps the fitted arc"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"020\", \"cylinder\": \"02\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"020_02_augmented_fliph.png\", \"analysis_image\": \"020_02_augmented_fliph/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 1188165, \"visible_pixels\": 1188165, \"dark_pixels\": 132694, \"dark_percent\": 11.167978, \"cohesive_area_ratio_percent\": 11.167978, \"label\": 1, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": null, \"expanded_percent\": null}, \"roi_rationale\": \"The bonded area is the large inner resin button, fitted as a circle (center ~650,875 px; r ~615 px) from the visible boundary arcs at the top (through (830,255)), upper right ((1120,400)), right ((1265,820)), bottom ((750,1490)) and left (~(35,875)); the surrounding bright smooth zirconia and rough peripheral debris were excluded. Reference patches: the smooth, uniform mid-grey upper-central region (~mean grey clearly above T, homogeneous residual-resin candidate, e.g. around (700,500)) and the bright, featureless region outside the button at the top right (exposed-zirconia candidate, clearly brighter). Because dark cohesive-failure-candidate pixels (porous/dark speckled texture, linear and band-shaped dark areas) occur across the whole button rather than in one localized zone, the search area S was taken as the entire bonded surface, and all pixels with original grey value <= 114 within S were counted as cohesive-failure candidates. The main concentration of dark pixels is the speckled band across the lower-central button (roughly y 950-1400, x 150-1150) and along the left inner edge; the smooth upper region contributes only sparse isolated dark specks. No conflicting regions with ambiguous inclusion were identified, so no conservative/expanded variation applies.\", \"review_locations\": [\"Lower-central speckled dark band (approx. x 150-1150, y 950-1400): verify whether the dark speckles are residual resin/cohesive failure or pores/debris within the resin\", \"Left inner edge rough band (approx. x 40-140, y 620-1250): dark irregular streaks adjacent to the boundary, partly counted in C\", \"Lower boundary region near (500-1000, 1400-1500): fitted circle passes close to the image bottom and through rough peripheral texture; confirm the boundary placement\", \"Upper-right boundary near (1100-1270, 350-830): jagged boundary segments where resin debris overlaps the fitted arc\"]}",
+  "analysis_dir": "results/zero-shot-augmented/020_02_augmented_fliph/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 650.0,
+          "cy": 875.0,
+          "r": 615.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 650.0,
+            "cy": 875.0,
+            "r": 615.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Boundary fitted from visible arcs: upper arc from ~(280,390) through (830,255) to (1120,400), right arc to ~(1265,820), lower arc through ~(1050,1400)-(750,1490), left arc near (30,875). Fitted circle center (650,875), r=615."
+      },
+      "result": {
+        "analysis_image": "020_02_augmented_fliph/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1188165,
+        "visible_pixels": 1188165,
+        "missing_pixels": 0,
+        "search_pixels": 1188165,
+        "conflict_pixels": 0,
+        "dark_pixels": 132694,
+        "dark_percent": 11.167978,
+        "cohesive_area_ratio_percent": 11.167978,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 650.0,
+          "cy": 875.0,
+          "r": 615.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 650.0,
+            "cy": 875.0,
+            "r": 615.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Final. Boundary fitted from visible arcs: upper-left arc ~(200,430)-(500,290), upper arc through (830,255), upper-right arc (1000,300)-(1120,400), right arc to ~(1265,820), lower arc through (1050,1400)-(750,1490), left arc near (35,875). Search area taken as the whole bonded surface because residual-resin candidates (dark pixels <=114) occur across the entire button."
+      },
+      "result": {
+        "analysis_image": "020_02_augmented_fliph/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1188165,
+        "visible_pixels": 1188165,
+        "missing_pixels": 0,
+        "search_pixels": 1188165,
+        "conflict_pixels": 0,
+        "dark_pixels": 132694,
+        "dark_percent": 11.167978,
+        "cohesive_area_ratio_percent": 11.167978,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "image": "020_01.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "few-shot",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-12T00:36:46",
+  "elapsed_s": 86.9596259999962,
+  "requests": 3,
+  "input_tokens": 57478,
+  "output_tokens": 3945,
+  "result": {
+    "sample": "020",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "020_01.png",
+    "analysis_image": "020_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1449809,
+    "visible_pixels": 1449386,
+    "dark_pixels": 69619,
+    "dark_percent": 4.803344,
+    "cohesive_area_ratio_percent": 4.803344,
+    "label": 1,
+    "calculation_method": "estimated from visible-area ratio",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": 0.029176,
+    "occlusion_location": "A very small sliver of B extends just past the right image edge at mid-height (~x=1530, y~800-1000), marked by the magenta band; the rest of the bonded boundary is visible inside the image.",
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "B was fitted as an ellipse to the visible resin margins: top ragged edge (~y 260-380 for x 550-1300), left margin and lobe (~x 110-250, y 550-1050), right margin (~x 1500-1540, y 500-1100) and bottom margin (~y 1480-1530). The whole inner button surface is residual-resin candidate territory (uniform mid-grey with scattered dark speck/linear features similar to the resin-covered areas in the reference examples), so S was taken as a circle (cx=830, cy=880, r=640) just inside B covering the speckled texture. Within S, pixels with original grey value <= 114 (dark specks, short dark streaks in the centre and the dense dark band in the lower-right quadrant) were counted as cohesive-failure candidates; the bright background outside B and the bright outer debris ring were excluded.",
+    "review_locations": [
+      "Lower-right dark textured band (approx x 950-1400, y 1250-1500): dense dark speckles and linear dark areas - confirm these are cohesive-failure candidates and not shadow/edge effects.",
+      "Central speckle field (approx x 600-1100, y 550-1000): scattered fine dark specks just above/below the threshold - borderline grey values near 114.",
+      "Left smooth bright lobe inside B (approx x 200-600, y 550-1150): smooth, bright, nearly free of dark specks; included in S but contributes almost no dark pixels - verify it is residual resin and not exposed zirconia.",
+      "Right image edge (~x 1520-1536, y 800-1000): tiny clipped sliver of B (missing area M)."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"020\",\"cylinder\":\"01\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"020_01.png\",\"analysis_image\":\"020_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\",\"circle_pixels\":1449809,\"visible_pixels\":1449386,\"dark_pixels\":69619,\"dark_percent\":4.803344,\"cohesive_area_ratio_percent\":4.803344,\"label\":1,\"calculation_method\":\"estimated from visible-area ratio\",\"threshold_T\":114,\"occlusion_ratio_percent\":0.029176,\"occlusion_location\":\"A very small sliver of B extends just past the right image edge at mid-height (~x=1530, y~800-1000), marked by the magenta band; the rest of the bonded boundary is visible inside the image.\",\"reading_variation\":{\"conservative_percent\":null,\"expanded_percent\":null},\"roi_rationale\":\"B was fitted as an ellipse to the visible resin margins: top ragged edge (~y 260-380 for x 550-1300), left margin and lobe (~x 110-250, y 550-1050), right margin (~x 1500-1540, y 500-1100) and bottom margin (~y 1480-1530). The whole inner button surface is residual-resin candidate territory (uniform mid-grey with scattered dark speck/linear features similar to the resin-covered areas in the reference examples), so S was taken as a circle (cx=830, cy=880, r=640) just inside B covering the speckled texture. Within S, pixels with original grey value <= 114 (dark specks, short dark streaks in the centre and the dense dark band in the lower-right quadrant) were counted as cohesive-failure candidates; the bright background outside B and the bright outer debris ring were excluded.\",\"review_locations\":[\"Lower-right dark textured band (approx x 950-1400, y 1250-1500): dense dark speckles and linear dark areas - confirm these are cohesive-failure candidates and not shadow/edge effects.\",\"Central speckle field (approx x 600-1100, y 550-1000): scattered fine dark specks just above/below the threshold - borderline grey values near 114.\",\"Left smooth bright lobe inside B (approx x 200-600, y 550-1150): smooth, bright, nearly free of dark specks; included in S but contributes almost no dark pixels - verify it is residual resin and not exposed zirconia.\",\"Right image edge (~x 1520-1536, y 800-1000): tiny clipped sliver of B (missing area M).\"]}",
+  "analysis_dir": "results/few-shot/020_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 830.0,
+          "cy": 880.0,
+          "rx": 710.0,
+          "ry": 650.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 830.0,
+            "cy": 880.0,
+            "r": 640.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Boundary fitted to the visible outer resin margins: top arc near y~250-380 (x 550-1200), left margin near x~110-250 (y 550-1050), right margin near x~1500-1540 (y 500-1100), bottom margin near y~1480-1530 (x 600-1100). Ellipse used; bottom of the button may be marginally clipped at the image edge."
+      },
+      "result": {
+        "analysis_image": "020_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1449809,
+        "visible_pixels": 1449386,
+        "missing_pixels": 423,
+        "search_pixels": 1286729,
+        "conflict_pixels": 0,
+        "dark_pixels": 69619,
+        "dark_percent": 4.803344,
+        "cohesive_area_ratio_percent": 4.803344,
+        "label": 1,
+        "calculation_method": "estimated from visible-area ratio",
+        "occlusion_ratio_percent": 0.029176,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

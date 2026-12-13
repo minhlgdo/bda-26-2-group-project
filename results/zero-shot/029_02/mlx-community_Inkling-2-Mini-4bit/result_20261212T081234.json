@@ -1,0 +1,152 @@
+{
+  "image": "029_02.png",
+  "model": "mlx-community/Inkling-2-Mini-4bit",
+  "variant": "zero-shot",
+  "example_images": [],
+  "started_at": "2026-12-12T08:12:34",
+  "elapsed_s": 559.3127930409973,
+  "requests": 3,
+  "input_tokens": 48933,
+  "output_tokens": 16811,
+  "result": {
+    "sample": "029",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "029_02.png",
+    "analysis_image": "029_02/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+    "circle_pixels": 1073149,
+    "visible_pixels": 1073149,
+    "dark_pixels": 156205,
+    "dark_percent": 14.555761,
+    "cohesive_area_ratio_percent": 14.555761,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "Bright speckled central/right disk is the exposed-zirconia-like reference (e.g. ~850,700); darker lower-left ridged band and edge/rim/cracked regions are the residual-resin candidate references (e.g. ~330,900 and ~620,1370). Dark speckles/linear bands occur across much of the disk, so S was set to the full bonded disk rather than only one sub-band, with T=114 separating red from light blue inside S.",
+    "review_locations": [
+      "upper-right smooth ribbon/jagged rim around (1050,390)-(1300,600)",
+      "left angular/jagged rim around (220,520)-(250,700)",
+      "lower-left diagonal-striped band and bottom rim cracks around (500,1200)-(900,1450)",
+      "top-left rim/faint diagonal artifact around (420,360)-(620,280)"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"029\",\"cylinder\":\"02\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"029_02.png\",\"analysis_image\":\"029_02/mlx-community_Inkling-2-Mini-4bit/overlay.png\",\"circle_pixels\":1073149,\"visible_pixels\":1073149,\"dark_pixels\":156205,\"dark_percent\":14.555761,\"cohesive_area_ratio_percent\":14.555761,\"label\":1,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":null,\"expanded_percent\":null},\"roi_rationale\":\"Bright speckled central/right disk is the exposed-zirconia-like reference (e.g. ~850,700); darker lower-left ridged band and edge/rim/cracked regions are the residual-resin candidate references (e.g. ~330,900 and ~620,1370). Dark speckles/linear bands occur across much of the disk, so S was set to the full bonded disk rather than only one sub-band, with T=114 separating red from light blue inside S.\",\"review_locations\":[\"upper-right smooth ribbon/jagged rim around (1050,390)-(1300,600)\",\"left angular/jagged rim around (220,520)-(250,700)\",\"lower-left diagonal-striped band and bottom rim cracks around (500,1200)-(900,1450)\",\"top-left rim/faint diagonal artifact around (420,360)-(620,280)\"]}",
+  "analysis_dir": "results/zero-shot/029_02/mlx-community_Inkling-2-Mini-4bit",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 770.0,
+          "cy": 860.0,
+          "rx": 575.0,
+          "ry": 615.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 770.0,
+            "cy": 860.0,
+            "rx": 575.0,
+            "ry": 615.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "029_02/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1110873,
+        "visible_pixels": 1110873,
+        "missing_pixels": 0,
+        "search_pixels": 1110873,
+        "conflict_pixels": 0,
+        "dark_pixels": 162732,
+        "dark_percent": 14.649019,
+        "cohesive_area_ratio_percent": 14.649019,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 765.0,
+          "cy": 855.0,
+          "rx": 560.0,
+          "ry": 610.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 765.0,
+            "cy": 855.0,
+            "rx": 560.0,
+            "ry": 610.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "029_02/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1073149,
+        "visible_pixels": 1073149,
+        "missing_pixels": 0,
+        "search_pixels": 1073149,
+        "conflict_pixels": 0,
+        "dark_pixels": 156205,
+        "dark_percent": 14.555761,
+        "cohesive_area_ratio_percent": 14.555761,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

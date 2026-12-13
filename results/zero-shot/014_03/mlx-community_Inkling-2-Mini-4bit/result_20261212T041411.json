@@ -1,0 +1,235 @@
+{
+  "image": "014_03.png",
+  "model": "mlx-community/Inkling-2-Mini-4bit",
+  "variant": "zero-shot",
+  "example_images": [],
+  "started_at": "2026-12-12T04:14:11",
+  "elapsed_s": 1726.8796109999967,
+  "requests": 5,
+  "input_tokens": 135929,
+  "output_tokens": 52361,
+  "result": {
+    "sample": "014",
+    "cylinder": "03",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "014_03.png",
+    "analysis_image": "014_03/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+    "circle_pixels": 967597,
+    "visible_pixels": 967597,
+    "dark_pixels": 672060,
+    "dark_percent": 69.46,
+    "cohesive_area_ratio_percent": 69.46,
+    "label": 3,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": 69.46,
+      "expanded_percent": 69.46
+    },
+    "roi_rationale": "Bonded area B = the small inner resin-button disk (large thin outer ring/rim excluded). Boundary fitted from the visible arcs: bottom/right/left rim-adjacent edge (~r 555, centre ~(735,790)) and the jagged cracked top rim (~y 230-260); the upper-left/right boundary arcs remain partly behind the flat upper panel but the disk interior is fully imaged. Search area S = the whole inner disk; reference patches: residual-resin candidate = densely stippled dark interior (lower-centre/lower-right, grey <= ~114); exposed-zirconia candidate = smooth upper-left interior and the crisp bright white square (>114). Threshold T = 114 applied uniformly; C = pixels with grey value 0-114 within S.",
+    "review_locations": [
+      "Upper-right edge of the inner disk (x ~1110-1170, y ~395-445): a thin sliver of the boundary is partly tucked behind the flat right-hand panel; confirm the boundary fit and that only a tiny sliver (~0.2% of B) is hidden.",
+      "Crisp bright white square at x ~450-662, y ~452-662: treated as a conflict region (artifact/mask vs genuine feature); it is bright, so it changes neither the numerator nor the ratio either way. Confirm the exclusion/inclusion treatment if the instrument info bar or a mask was expected there.",
+      "Left-lower cracked/sheared rim zone and the densely stippled lower-center band are the dominant cohesive-failure (dark, <=114) areas; verify the 114 cutoff along the cracked-rim boundaries rather than only in the smoothest regions."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"014\",\"cylinder\":\"03\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"014_03.png\",\"analysis_image\":\"014_03/mlx-community_Inkling-2-Mini-4bit/overlay.png\",\"circle_pixels\":967597,\"visible_pixels\":967597,\"dark_pixels\":672060,\"dark_percent\":69.46,\"cohesive_area_ratio_percent\":69.46,\"label\":3,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":69.46,\"expanded_percent\":69.46},\"roi_rationale\":\"Bonded area B = the small inner resin-button disk (large thin outer ring/rim excluded). Boundary fitted from the visible arcs: bottom/right/left rim-adjacent edge (~r 555, centre ~(735,790)) and the jagged cracked top rim (~y 230-260); the upper-left/right boundary arcs remain partly behind the flat upper panel but the disk interior is fully imaged. Search area S = the whole inner disk; reference patches: residual-resin candidate = densely stippled dark interior (lower-centre/lower-right, grey <= ~114); exposed-zirconia candidate = smooth upper-left interior and the crisp bright white square (>114). Threshold T = 114 applied uniformly; C = pixels with grey value 0-114 within S.\",\"review_locations\":[\"Upper-right edge of the inner disk (x ~1110-1170, y ~395-445): a thin sliver of the boundary is partly tucked behind the flat right-hand panel; confirm the boundary fit and that only a tiny sliver (~0.2% of B) is hidden.\",\"Crisp bright white square at x ~450-662, y ~452-662: treated as a conflict region (artifact/mask vs genuine feature); it is bright, so it changes neither the numerator nor the ratio either way. Confirm the exclusion/inclusion treatment if the instrument info bar or a mask was expected there.\",\"Left-lower cracked/sheared rim zone and the densely stippled lower-center band are the dominant cohesive-failure (dark, <=114) areas; verify the 114 cutoff along the cracked-rim boundaries rather than only in the smoothest regions.\"]}",
+  "analysis_dir": "results/zero-shot/014_03/mlx-community_Inkling-2-Mini-4bit",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 715.0,
+          "cy": 770.0,
+          "r": 560.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 715.0,
+            "cy": 770.0,
+            "r": 560.0
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                450.0,
+                452.0
+              ],
+              [
+                662.0,
+                452.0
+              ],
+              [
+                662.0,
+                662.0
+              ],
+              [
+                450.0,
+                662.0
+              ]
+            ]
+          }
+        ],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "014_03/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 985093,
+        "visible_pixels": 985093,
+        "missing_pixels": 0,
+        "search_pixels": 985093,
+        "conflict_pixels": 44943,
+        "dark_pixels": 685013,
+        "dark_percent": 69.537901,
+        "cohesive_area_ratio_percent": 69.537901,
+        "label": 3,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 69.537901,
+          "expanded_percent": 69.537901
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 735.0,
+          "cy": 790.0,
+          "r": 555.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 735.0,
+            "cy": 790.0,
+            "r": 555.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "014_03/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 967597,
+        "visible_pixels": 967597,
+        "missing_pixels": 0,
+        "search_pixels": 967597,
+        "conflict_pixels": 0,
+        "dark_pixels": 672060,
+        "dark_percent": 69.456602,
+        "cohesive_area_ratio_percent": 69.456602,
+        "label": 3,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 3,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 735.0,
+          "cy": 790.0,
+          "r": 555.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 735.0,
+            "cy": 790.0,
+            "r": 555.0
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                450.0,
+                452.0
+              ],
+              [
+                662.0,
+                452.0
+              ],
+              [
+                662.0,
+                662.0
+              ],
+              [
+                450.0,
+                662.0
+              ]
+            ]
+          }
+        ],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "014_03/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 967597,
+        "visible_pixels": 967597,
+        "missing_pixels": 0,
+        "search_pixels": 967597,
+        "conflict_pixels": 44943,
+        "dark_pixels": 672060,
+        "dark_percent": 69.456602,
+        "cohesive_area_ratio_percent": 69.456602,
+        "label": 3,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 69.456602,
+          "expanded_percent": 69.456602
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

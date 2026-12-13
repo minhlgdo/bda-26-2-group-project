@@ -1,0 +1,214 @@
+{
+  "image": "025_02.png",
+  "model": "claude-opus-5-5",
+  "variant": "zero-shot",
+  "example_images": [],
+  "started_at": "2026-12-12T10:53:30",
+  "elapsed_s": 28.21036933400319,
+  "requests": 2,
+  "input_tokens": 24511,
+  "output_tokens": 1922,
+  "result": {
+    "sample": "025",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "025_02.png",
+    "analysis_image": "025_02/claude-opus-5-5/overlay.png",
+    "circle_pixels": 1147021,
+    "visible_pixels": 1147021,
+    "dark_pixels": 58178,
+    "dark_percent": 5.072095,
+    "cohesive_area_ratio_percent": 5.072095,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "B is an ellipse fitted to the inner resin button edge, using the top (~y 95), left (~x 200), right (~x 1345) and bottom (~y 1360) arcs. It excludes the large outer ring that extends to about y 1500. The whole surface inside B lies within the image, so nothing is missing. The residual-resin reference patch is in the lower-left dark granular band (~x 300–700, y 800–1250). The exposed-zirconia reference patch is the upper bright striated area (~x 500–1000, y 200–600). S is the darker, granular lower region of the surface, plus the dark band in the lower right (~x 930–1300, y 880–1300). S excludes the lighter tongue in the lower centre (~x 800–930, y 900–1300) and the bright upper half. Within S, C counts only pixels with grey value ≤114. These are mostly small linear and spot-shaped dark areas, many of them edges next to bright rims.",
+    "review_locations": [
+      "Edge of the dark area along the upper boundary of S (~y 710–900), where the shift from dark to bright is gradual",
+      "Lighter tongue in the lower centre (~x 800–930, y 950–1300) left out of S",
+      "Dark crack/debris band at the bottom edge (~x 820–940, y 1300–1350) and the lower-left edge (~x 400–480, y 1200–1260), which may be edge shading rather than resin",
+      "Fragments in the lower right (~x 1060–1110, y 1015–1090)",
+      "Dense dark spots in the centre (~x 800–1000, y 650–900) outside S"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"025\",\"cylinder\":\"02\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"025_02.png\",\"analysis_image\":\"025_02/claude-opus-5-5/overlay.png\",\"circle_pixels\":1147021,\"visible_pixels\":1147021,\"dark_pixels\":58178,\"dark_percent\":5.072095,\"cohesive_area_ratio_percent\":5.072095,\"label\":1,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":null,\"expanded_percent\":null},\"roi_rationale\":\"B is an ellipse fitted to the inner resin button edge, using the top (~y 95), left (~x 200), right (~x 1345) and bottom (~y 1360) arcs. It excludes the large outer ring that extends to about y 1500. The whole surface inside B lies within the image, so nothing is missing. The residual-resin reference patch is in the lower-left dark granular band (~x 300–700, y 800–1250). The exposed-zirconia reference patch is the upper bright striated area (~x 500–1000, y 200–600). S is the darker, granular lower region of the surface, plus the dark band in the lower right (~x 930–1300, y 880–1300). S excludes the lighter tongue in the lower centre (~x 800–930, y 900–1300) and the bright upper half. Within S, C counts only pixels with grey value ≤114. These are mostly small linear and spot-shaped dark areas, many of them edges next to bright rims.\",\"review_locations\":[\"Edge of the dark area along the upper boundary of S (~y 710–900), where the shift from dark to bright is gradual\",\"Lighter tongue in the lower centre (~x 800–930, y 950–1300) left out of S\",\"Dark crack/debris band at the bottom edge (~x 820–940, y 1300–1350) and the lower-left edge (~x 400–480, y 1200–1260), which may be edge shading rather than resin\",\"Fragments in the lower right (~x 1060–1110, y 1015–1090)\",\"Dense dark spots in the centre (~x 800–1000, y 650–900) outside S\"]}",
+  "analysis_dir": "results/zero-shot/025_02/claude-opus-5-5",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 772.0,
+          "cy": 728.0,
+          "rx": 575.0,
+          "ry": 635.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                215.0,
+                725.0
+              ],
+              [
+                400.0,
+                705.0
+              ],
+              [
+                600.0,
+                715.0
+              ],
+              [
+                750.0,
+                760.0
+              ],
+              [
+                870.0,
+                830.0
+              ],
+              [
+                900.0,
+                900.0
+              ],
+              [
+                820.0,
+                960.0
+              ],
+              [
+                780.0,
+                1040.0
+              ],
+              [
+                810.0,
+                1080.0
+              ],
+              [
+                800.0,
+                1180.0
+              ],
+              [
+                850.0,
+                1270.0
+              ],
+              [
+                900.0,
+                1300.0
+              ],
+              [
+                930.0,
+                1170.0
+              ],
+              [
+                1050.0,
+                1030.0
+              ],
+              [
+                1150.0,
+                970.0
+              ],
+              [
+                1240.0,
+                930.0
+              ],
+              [
+                1305.0,
+                880.0
+              ],
+              [
+                1290.0,
+                1000.0
+              ],
+              [
+                1240.0,
+                1100.0
+              ],
+              [
+                1150.0,
+                1200.0
+              ],
+              [
+                1000.0,
+                1300.0
+              ],
+              [
+                900.0,
+                1340.0
+              ],
+              [
+                800.0,
+                1358.0
+              ],
+              [
+                650.0,
+                1345.0
+              ],
+              [
+                500.0,
+                1280.0
+              ],
+              [
+                380.0,
+                1180.0
+              ],
+              [
+                290.0,
+                1060.0
+              ],
+              [
+                240.0,
+                960.0
+              ],
+              [
+                215.0,
+                850.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Ellipse fitted to the inner button edge: top arc (~y 90), left arc (x~200), right arc (x~1340), bottom arc (y~1360)"
+      },
+      "result": {
+        "analysis_image": "025_02/claude-opus-5-5/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1147021,
+        "visible_pixels": 1147021,
+        "missing_pixels": 0,
+        "search_pixels": 395290,
+        "conflict_pixels": 0,
+        "dark_pixels": 58178,
+        "dark_percent": 5.072095,
+        "cohesive_area_ratio_percent": 5.072095,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

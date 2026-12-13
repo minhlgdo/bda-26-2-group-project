@@ -1,0 +1,20 @@
+{
+  "image": "010_01.png",
+  "model": "mlx-community/Inkling-2-Mini-4bit",
+  "variant": "few-shot",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-12T10:28:59",
+  "elapsed_s": 161.6503874159971,
+  "requests": 1,
+  "input_tokens": 13924,
+  "output_tokens": 5346,
+  "result": null,
+  "error": "Exceeded maximum output retries (0)",
+  "raw_text": "{\"name\":\"save_analysis_image\",\"args\":{\"bonded_boundary\":{\"angle_deg\":0,\"cx\":735,\"cy\":850,\"kind\":\"ellipse\",\"rx\":565,\"ry\":605},\"conflict_regions\":null,\"search_area\":[{\"angle_deg\":0,\"cx\":735,\"cy\":850,\"kind\":\"ellipse\",\"rx\":545,\"ry\":585}]}}",
+  "analysis_dir": null,
+  "analysis_calls": []
+}

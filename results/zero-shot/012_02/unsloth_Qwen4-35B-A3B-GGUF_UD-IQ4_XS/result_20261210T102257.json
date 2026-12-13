@@ -1,0 +1,147 @@
+{
+  "image": "012_02.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "started_at": "2026-12-10T10:22:57",
+  "elapsed_s": 146.6450186659995,
+  "requests": 3,
+  "input_tokens": 30203,
+  "output_tokens": 7544,
+  "result": {
+    "sample": "012",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "012_02.png",
+    "analysis_image": "012_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 985093,
+    "visible_pixels": 985093,
+    "dark_pixels": 73740,
+    "dark_percent": 7.485588,
+    "cohesive_area_ratio_percent": 7.485588,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": 5.435324,
+      "expanded_percent": 9.211313
+    },
+    "roi_rationale": "Total bonded area B was fitted as a circle (centre ~765, 920 px; r ~560 px) to the dark resin rim visible on the top, left, upper-right and bottom arcs of the button; the large smooth grey background outside the rim was excluded. Search area S was set as the central disc (centre ~760, 950 px; r ~450 px) covering the striated, moderately grey central fracture surface where residual-resin candidates (linear and patchy dark features, grey <= 114) occur adjacent to brighter areas; the outer rim annulus was excluded because its dark lines are edge/debonding cracks rather than cohesive-failure texture. The bright, rough crescent on the right side (roughly x 950-1270, y 660-1360, between the inner dark arc and the rim) has a mixed reading - its bright rough morphology suggests exposed zirconia, but it contains numerous dark specks meeting T = 114 - so it was recorded as a conflict region: excluded in the conservative mask, included in the expanded mask. A bright charging/exclusion band over the lower-left image corner overlaps part of B but carries no specimen contrast information; the remainder of the bonded surface is fully visible, so the whole-surface formula was used.",
+    "review_locations": [
+      "Bright rough crescent on the right of the button (approx. x 950-1270, y 660-1360): residual resin vs exposed zirconia - drives conservative (5.44%) vs expanded (9.21%) ratio",
+      "Dark band-shaped region near the bottom of the search area (approx. x 480-780, y 1200-1400): dense dark linear features counted in C",
+      "Dark isolated spots near the left of the search area (approx. x 340-390, y 900-980)",
+      "Lower-left image corner (approx. x < 450, y > 1030): bright charging/exclusion band overlapping part of B; surface detail not readable there",
+      "Top rim notch region (approx. x 800-1000, y 350-450): boundary fit relies on extrapolation around this irregular segment"
+    ],
+    "label": 1
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"012\",\"cylinder\":\"02\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"012_02.png\",\"analysis_image\":\"012_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\",\"circle_pixels\":985093,\"visible_pixels\":985093,\"dark_pixels\":73740,\"dark_percent\":7.485588,\"cohesive_area_ratio_percent\":7.485588,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":5.435324,\"expanded_percent\":9.211313},\"roi_rationale\":\"Total bonded area B was fitted as a circle (centre ~765, 920 px; r ~560 px) to the dark resin rim visible on the top, left, upper-right and bottom arcs of the button; the large smooth grey background outside the rim was excluded. Search area S was set as the central disc (centre ~760, 950 px; r ~450 px) covering the striated, moderately grey central fracture surface where residual-resin candidates (linear and patchy dark features, grey <= 114) occur adjacent to brighter areas; the outer rim annulus was excluded because its dark lines are edge/debonding cracks rather than cohesive-failure texture. The bright, rough crescent on the right side (roughly x 950-1270, y 660-1360, between the inner dark arc and the rim) has a mixed reading - its bright rough morphology suggests exposed zirconia, but it contains numerous dark specks meeting T = 114 - so it was recorded as a conflict region: excluded in the conservative mask, included in the expanded mask. A bright charging/exclusion band over the lower-left image corner overlaps part of B but carries no specimen contrast information; the remainder of the bonded surface is fully visible, so the whole-surface formula was used.\",\"review_locations\":[\"Bright rough crescent on the right of the button (approx. x 950-1270, y 660-1360): residual resin vs exposed zirconia - drives conservative (5.44%) vs expanded (9.21%) ratio\",\"Dark band-shaped region near the bottom of the search area (approx. x 480-780, y 1200-1400): dense dark linear features counted in C\",\"Dark isolated spots near the left of the search area (approx. x 340-390, y 900-980)\",\"Lower-left image corner (approx. x < 450, y > 1030): bright charging/exclusion band overlapping part of B; surface detail not readable there\",\"Top rim notch region (approx. x 800-1000, y 350-450): boundary fit relies on extrapolation around this irregular segment\"]}",
+  "analysis_dir": "results/zero-shot/012_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 765.0,
+          "cy": 920.0,
+          "r": 560.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 760.0,
+            "cy": 950.0,
+            "r": 450.0
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                950.0,
+                700.0
+              ],
+              [
+                1050.0,
+                660.0
+              ],
+              [
+                1180.0,
+                740.0
+              ],
+              [
+                1270.0,
+                900.0
+              ],
+              [
+                1260.0,
+                1080.0
+              ],
+              [
+                1180.0,
+                1260.0
+              ],
+              [
+                1030.0,
+                1360.0
+              ],
+              [
+                940.0,
+                1330.0
+              ],
+              [
+                1010.0,
+                1180.0
+              ],
+              [
+                1060.0,
+                1000.0
+              ],
+              [
+                1020.0,
+                850.0
+              ]
+            ]
+          }
+        ],
+        "boundary_note": "Inner bonding boundary fitted to the dark resin rim visible on the top, left, upper-right and bottom arcs of the button; the lower-left portion of the boundary is covered by a bright charging/exclusion band and was extrapolated from the surrounding arcs."
+      },
+      "result": {
+        "analysis_image": "012_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 985093,
+        "visible_pixels": 985093,
+        "missing_pixels": 0,
+        "search_pixels": 636121,
+        "conflict_pixels": 137796,
+        "dark_pixels": 73740,
+        "dark_percent": 7.485588,
+        "cohesive_area_ratio_percent": 7.485588,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 5.435324,
+          "expanded_percent": 9.211313
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ],
+  "variant": "zero-shot",
+  "prompt_version": "old (copied from results_old_prompt, run 2026-12-10)",
+  "label_note": "label derived afterwards from cohesive_area_ratio_percent (old schema had none)"
+}

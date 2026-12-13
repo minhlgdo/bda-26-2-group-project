@@ -1,0 +1,125 @@
+{
+  "image": "025_01.png",
+  "model": "claude-opus-5-5",
+  "variant": "zero-shot",
+  "example_images": [],
+  "started_at": "2026-12-12T10:52:55",
+  "elapsed_s": 34.40813095899648,
+  "requests": 2,
+  "input_tokens": 24319,
+  "output_tokens": 1910,
+  "result": {
+    "sample": "025",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "025_01.png",
+    "analysis_image": "025_01/claude-opus-5-5/overlay.png",
+    "circle_pixels": 1078573,
+    "visible_pixels": 1078573,
+    "dark_pixels": 100578,
+    "dark_percent": 9.325099,
+    "cohesive_area_ratio_percent": 9.325099,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "I fitted an ellipse for B (centre 752,815; semi-axes 552 x 622 px) to four inner arcs: the top arc (y≈190, x 570–1100), the left edge (x≈200), the right edge (x≈1300) and the bottom arc (y≈1435). This boundary excludes the large outer circle (x≈100–1410, top y≈65). The whole button is inside the image, so nothing is missing (M = 0). I chose reference patches by eye and did not measure their grey values. The residual-resin patch is in the rough, darker, pitted upper and upper-right zone (around x 600–1000, y 220–300 and x 750–900, y 500–600). The exposed-zirconia patch is in the smoother, more even grey lower half (around x 600–900, y 1000–1300). I took S as the upper part of B above a diagonal line from (200,560) through (800,820) to (1310,960). This follows the visible change from rough, dark texture above to smoother, brighter texture below. Within S, C is every pixel with an original grey value of 114 or less.",
+    "review_locations": [
+      "Lower-left band inside B (x 200–500, y 600–950): this is ridged texture with dark pits and lies outside S. If it is residual resin, the ratio would go up.",
+      "Diagonal edge of S between (200,560) and (1310,960): the shift from rough to smooth texture is gradual, so check where this line is placed.",
+      "Upper-left dark linear areas next to the bright cracked rim (x 280–450, y 300–450): these may be crack shadows rather than resin.",
+      "Right and lower-right edge of B (x 1150–1300, y 950–1300): the boundary is irregular and there is a separate fragment band. Check how well the ellipse fits here."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"025\",\"cylinder\":\"01\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"025_01.png\",\"analysis_image\":\"025_01/claude-opus-5-5/overlay.png\",\"circle_pixels\":1078573,\"visible_pixels\":1078573,\"dark_pixels\":100578,\"dark_percent\":9.325099,\"cohesive_area_ratio_percent\":9.325099,\"label\":1,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":null,\"expanded_percent\":null},\"roi_rationale\":\"I fitted an ellipse for B (centre 752,815; semi-axes 552 x 622 px) to four inner arcs: the top arc (y≈190, x 570–1100), the left edge (x≈200), the right edge (x≈1300) and the bottom arc (y≈1435). This boundary excludes the large outer circle (x≈100–1410, top y≈65). The whole button is inside the image, so nothing is missing (M = 0). I chose reference patches by eye and did not measure their grey values. The residual-resin patch is in the rough, darker, pitted upper and upper-right zone (around x 600–1000, y 220–300 and x 750–900, y 500–600). The exposed-zirconia patch is in the smoother, more even grey lower half (around x 600–900, y 1000–1300). I took S as the upper part of B above a diagonal line from (200,560) through (800,820) to (1310,960). This follows the visible change from rough, dark texture above to smoother, brighter texture below. Within S, C is every pixel with an original grey value of 114 or less.\",\"review_locations\":[\"Lower-left band inside B (x 200–500, y 600–950): this is ridged texture with dark pits and lies outside S. If it is residual resin, the ratio would go up.\",\"Diagonal edge of S between (200,560) and (1310,960): the shift from rough to smooth texture is gradual, so check where this line is placed.\",\"Upper-left dark linear areas next to the bright cracked rim (x 280–450, y 300–450): these may be crack shadows rather than resin.\",\"Right and lower-right edge of B (x 1150–1300, y 950–1300): the boundary is irregular and there is a separate fragment band. Check how well the ellipse fits here.\"]}",
+  "analysis_dir": "results/zero-shot/025_01/claude-opus-5-5",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 752.0,
+          "cy": 815.0,
+          "rx": 552.0,
+          "ry": 622.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                200.0,
+                560.0
+              ],
+              [
+                500.0,
+                700.0
+              ],
+              [
+                800.0,
+                820.0
+              ],
+              [
+                1100.0,
+                900.0
+              ],
+              [
+                1310.0,
+                960.0
+              ],
+              [
+                1310.0,
+                180.0
+              ],
+              [
+                200.0,
+                180.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Ellipse fitted to the inner arcs: the top arc (y≈190, x 570–1100), the left edge (x≈200, y 500–900), the right edge (x≈1300, y 600–950) and the bottom arc (y≈1435, x 450–1000)."
+      },
+      "result": {
+        "analysis_image": "025_01/claude-opus-5-5/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1078573,
+        "visible_pixels": 1078573,
+        "missing_pixels": 0,
+        "search_pixels": 507117,
+        "conflict_pixels": 0,
+        "dark_pixels": 100578,
+        "dark_percent": 9.325099,
+        "cohesive_area_ratio_percent": 9.325099,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

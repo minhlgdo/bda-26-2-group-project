@@ -1,0 +1,101 @@
+{
+  "image": "020_04_augmented_rot90.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "few-shot-augmented",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-13T02:33:03",
+  "elapsed_s": 85.63662850000037,
+  "requests": 4,
+  "input_tokens": 81757,
+  "output_tokens": 3850,
+  "result": {
+    "sample": "020",
+    "cylinder": "04",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "020_04_augmented_rot90.png",
+    "analysis_image": "020_04_augmented_rot90/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1093557,
+    "visible_pixels": 1093557,
+    "dark_pixels": 103567,
+    "dark_percent": 9.470654,
+    "cohesive_area_ratio_percent": 9.470654,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "The inner bonding boundary of the resin button was fitted as one circle (centre ~872,745; r ~590 px) using the four continuous visible arcs (top, left, right, bottom); the large outer circle of the mount was excluded. Reference-patch comparison: a patch on the right hemisphere (e.g. ~1150,750) shows smooth uniform mid-grey with only sparse isolated dark pinholes - exposed-zirconia candidate; a patch on the left (e.g. ~500,800) shows a dense field of dark irregular speckles, linear dark streaks and flake shadows (grey mostly <=114) - residual-resin candidate. The search area S was therefore taken as the left elliptical zone (centre ~580,790; rx ~330, ry ~460) encompassing that densely speckled dark texture and the dark linear streak cluster near (450-700, 500-800), stopping before the smooth bright right hemisphere. Within S, all pixels with original grey value <= 114 were counted as cohesive failure C; the sparse isolated dark pinholes on the bright right hemisphere resemble zirconia surface speckle seen in the reference examples and were not searched.",
+    "review_locations": [
+      "Intermediate-density speckle band at x~900-1100, y~300-1000 (between the dense dark resin zone and the smooth bright zirconia area): its sparse dark speckles were left outside S; including them would raise the ratio slightly.",
+      "Bright flake-like debris at top-left (~450-750, 180-400) and at the bottom edge (~750-830, 1370-1450): treated as detached fragments outside the bonded surface.",
+      "Thin resin skirt along the lower boundary (y~1250-1370) and the wavy upper edge with adhering debris: excluded as outside the fitted inner bonding boundary circle."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"020\", \"cylinder\": \"04\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"020_04_augmented_rot90.png\", \"analysis_image\": \"020_04_augmented_rot90/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 1093557, \"visible_pixels\": 1093557, \"dark_pixels\": 103567, \"dark_percent\": 9.470654, \"cohesive_area_ratio_percent\": 9.470654, \"label\": 1, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": null, \"expanded_percent\": null}, \"roi_rationale\": \"The inner bonding boundary of the resin button was fitted as one circle (centre ~872,745; r ~590 px) using the four continuous visible arcs (top, left, right, bottom); the large outer circle of the mount was excluded. Reference-patch comparison: a patch on the right hemisphere (e.g. ~1150,750) shows smooth uniform mid-grey with only sparse isolated dark pinholes - exposed-zirconia candidate; a patch on the left (e.g. ~500,800) shows a dense field of dark irregular speckles, linear dark streaks and flake shadows (grey mostly <=114) - residual-resin candidate. The search area S was therefore taken as the left elliptical zone (centre ~580,790; rx ~330, ry ~460) encompassing that densely speckled dark texture and the dark linear streak cluster near (450-700, 500-800), stopping before the smooth bright right hemisphere. Within S, all pixels with original grey value <= 114 were counted as cohesive failure C; the sparse isolated dark pinholes on the bright right hemisphere resemble zirconia surface speckle seen in the reference examples and were not searched.\", \"review_locations\": [\"Intermediate-density speckle band at x~900-1100, y~300-1000 (between the dense dark resin zone and the smooth bright zirconia area): its sparse dark speckles were left outside S; including them would raise the ratio slightly.\", \"Bright flake-like debris at top-left (~450-750, 180-400) and at the bottom edge (~750-830, 1370-1450): treated as detached fragments outside the bonded surface.\", \"Thin resin skirt along the lower boundary (y~1250-1370) and the wavy upper edge with adhering debris: excluded as outside the fitted inner bonding boundary circle.\"]}",
+  "analysis_dir": "results/few-shot-augmented/020_04_augmented_rot90/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 872.0,
+          "cy": 745.0,
+          "r": 590.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 580.0,
+            "cy": 790.0,
+            "rx": 330.0,
+            "ry": 460.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Boundary fitted to the visible arcs of the resin button: upper arc (y~110-140, x~700-1100), left arc (x~285-300, y~500-900), right arc (x~1440-1460, y~600-900) and lower arc (y~1330-1370, x~700-1000); all four arcs continuous, so a single circle approximates the inner bonding boundary."
+      },
+      "result": {
+        "analysis_image": "020_04_augmented_rot90/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1093557,
+        "visible_pixels": 1093557,
+        "missing_pixels": 0,
+        "search_pixels": 445426,
+        "conflict_pixels": 0,
+        "dark_pixels": 103567,
+        "dark_percent": 9.470654,
+        "cohesive_area_ratio_percent": 9.470654,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

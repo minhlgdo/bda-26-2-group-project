@@ -1,0 +1,344 @@
+{
+  "image": "012_03.png",
+  "model": "gpt-6.2-sol",
+  "variant": "zero-shot",
+  "example_images": [],
+  "started_at": "2026-12-12T00:56:04",
+  "elapsed_s": 44.62277066700335,
+  "requests": 2,
+  "input_tokens": 17754,
+  "output_tokens": 1410,
+  "result": {
+    "sample": "012",
+    "cylinder": "03",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "012_03.png",
+    "analysis_image": "012_03/gpt-6.2-sol/overlay.png",
+    "circle_pixels": 986855,
+    "visible_pixels": 986855,
+    "dark_pixels": 819434,
+    "dark_percent": 83.034894,
+    "cohesive_area_ratio_percent": 83.034894,
+    "label": 4,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": 82.296994,
+      "expanded_percent": 87.732139
+    },
+    "roi_rationale": "The inner footprint was fitted to the visible upper, left, right, and lower arcs, interpolating across the weak lower-right segment and excluding the wider outer rim. The entire fitted footprint is in frame. A dark, finely textured patch near (1010, 1160) served as the residual-resin reference; a relatively brighter, mottled patch near (550, 1330) served as the exposed-zirconia candidate reference. Patch brightness was compared visually, not quantified separately. The representative search area follows the broadly continuous textured interior but excludes the brighter lower band, whose mixed contrast warrants an expanded reading. Narrow dark lines next to brighter edges at the left and right inner rims were retained in the representative search area and excluded in the conservative reading. Only pixels at or below grey value 114 were counted within each search mask.",
+    "review_locations": [
+      "Oblique lower band from approximately (255, 1200) through (550, 1330) to (975, 1355): check the diffuse transition between the brighter mottled band and the darker interior.",
+      "Left inner rim near x=180–205, y=765–1040, and right inner rim near x=1270–1320, y=740–1030: check dark linear segments adjacent to brighter edges.",
+      "Weak lower-right inner arc: verify that the fitted boundary follows the button footprint rather than the outer rim."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\n  \"sample\": \"012\",\n  \"cylinder\": \"03\",\n  \"diameter_mm\": null,\n  \"maximum_load_N\": null,\n  \"bonded_area_mm2\": null,\n  \"SBS_MPa\": null,\n  \"cohesive_area_mm2\": null,\n  \"SEM_image\": \"012_03.png\",\n  \"analysis_image\": \"012_03/gpt-6.2-sol/overlay.png\",\n  \"circle_pixels\": 986855,\n  \"visible_pixels\": 986855,\n  \"dark_pixels\": 819434,\n  \"dark_percent\": 83.034894,\n  \"cohesive_area_ratio_percent\": 83.034894,\n  \"label\": 4,\n  \"calculation_method\": \"whole surface measured\",\n  \"threshold_T\": 114,\n  \"occlusion_ratio_percent\": null,\n  \"occlusion_location\": null,\n  \"reading_variation\": {\n    \"conservative_percent\": 82.296994,\n    \"expanded_percent\": 87.732139\n  },\n  \"roi_rationale\": \"The inner footprint was fitted to the visible upper, left, right, and lower arcs, interpolating across the weak lower-right segment and excluding the wider outer rim. The entire fitted footprint is in frame. A dark, finely textured patch near (1010, 1160) served as the residual-resin reference; a relatively brighter, mottled patch near (550, 1330) served as the exposed-zirconia candidate reference. Patch brightness was compared visually, not quantified separately. The representative search area follows the broadly continuous textured interior but excludes the brighter lower band, whose mixed contrast warrants an expanded reading. Narrow dark lines next to brighter edges at the left and right inner rims were retained in the representative search area and excluded in the conservative reading. Only pixels at or below grey value 114 were counted within each search mask.\",\n  \"review_locations\": [\n    \"Oblique lower band from approximately (255, 1200) through (550, 1330) to (975, 1355): check the diffuse transition between the brighter mottled band and the darker interior.\",\n    \"Left inner rim near x=180–205, y=765–1040, and right inner rim near x=1270–1320, y=740–1030: check dark linear segments adjacent to brighter edges.\",\n    \"Weak lower-right inner arc: verify that the fitted boundary follows the button footprint rather than the outer rim.\"\n  ]\n}",
+  "analysis_dir": "results/zero-shot/012_03/gpt-6.2-sol",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 744.0,
+          "cy": 934.0,
+          "rx": 565.0,
+          "ry": 556.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                1536.0,
+                0.0
+              ],
+              [
+                1536.0,
+                1536.0
+              ],
+              [
+                0.0,
+                1536.0
+              ],
+              [
+                0.0,
+                1266.0
+              ],
+              [
+                255.0,
+                1251.0
+              ],
+              [
+                337.0,
+                1319.0
+              ],
+              [
+                435.0,
+                1367.0
+              ],
+              [
+                541.0,
+                1398.0
+              ],
+              [
+                642.0,
+                1410.0
+              ],
+              [
+                744.0,
+                1406.0
+              ],
+              [
+                841.0,
+                1392.0
+              ],
+              [
+                975.0,
+                1354.0
+              ],
+              [
+                874.0,
+                1333.0
+              ],
+              [
+                779.0,
+                1305.0
+              ],
+              [
+                672.0,
+                1286.0
+              ],
+              [
+                570.0,
+                1268.0
+              ],
+              [
+                467.0,
+                1240.0
+              ],
+              [
+                366.0,
+                1213.0
+              ],
+              [
+                272.0,
+                1198.0
+              ],
+              [
+                0.0,
+                1183.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                0.0,
+                1183.0
+              ],
+              [
+                272.0,
+                1198.0
+              ],
+              [
+                366.0,
+                1213.0
+              ],
+              [
+                467.0,
+                1240.0
+              ],
+              [
+                570.0,
+                1268.0
+              ],
+              [
+                672.0,
+                1286.0
+              ],
+              [
+                779.0,
+                1305.0
+              ],
+              [
+                874.0,
+                1333.0
+              ],
+              [
+                975.0,
+                1354.0
+              ],
+              [
+                841.0,
+                1392.0
+              ],
+              [
+                744.0,
+                1406.0
+              ],
+              [
+                642.0,
+                1410.0
+              ],
+              [
+                541.0,
+                1398.0
+              ],
+              [
+                435.0,
+                1367.0
+              ],
+              [
+                337.0,
+                1319.0
+              ],
+              [
+                255.0,
+                1251.0
+              ],
+              [
+                0.0,
+                1266.0
+              ]
+            ]
+          },
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                1267.0,
+                741.0
+              ],
+              [
+                1281.0,
+                759.0
+              ],
+              [
+                1296.0,
+                803.0
+              ],
+              [
+                1315.0,
+                852.0
+              ],
+              [
+                1324.0,
+                931.0
+              ],
+              [
+                1318.0,
+                1008.0
+              ],
+              [
+                1287.0,
+                1031.0
+              ],
+              [
+                1291.0,
+                974.0
+              ],
+              [
+                1295.0,
+                922.0
+              ],
+              [
+                1289.0,
+                859.0
+              ],
+              [
+                1281.0,
+                805.0
+              ]
+            ]
+          },
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                181.0,
+                815.0
+              ],
+              [
+                206.0,
+                764.0
+              ],
+              [
+                200.0,
+                833.0
+              ],
+              [
+                193.0,
+                900.0
+              ],
+              [
+                196.0,
+                967.0
+              ],
+              [
+                204.0,
+                1038.0
+              ],
+              [
+                171.0,
+                1040.0
+              ],
+              [
+                159.0,
+                935.0
+              ],
+              [
+                168.0,
+                869.0
+              ]
+            ]
+          }
+        ],
+        "boundary_note": "Fitted to the inner upper arc around y=375–405, left arc around x=180–205, right arc around x=1280–1310, and lower arc around y=1440–1490; excluded the wider surrounding rim. The weak lower-right segment was interpolated; the fitted footprint is fully in frame."
+      },
+      "result": {
+        "analysis_image": "012_03/gpt-6.2-sol/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 986855,
+        "visible_pixels": 986855,
+        "missing_pixels": 0,
+        "search_pixels": 916065,
+        "conflict_pixels": 78801,
+        "dark_pixels": 819434,
+        "dark_percent": 83.034894,
+        "cohesive_area_ratio_percent": 83.034894,
+        "label": 4,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 82.296994,
+          "expanded_percent": 87.732139
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

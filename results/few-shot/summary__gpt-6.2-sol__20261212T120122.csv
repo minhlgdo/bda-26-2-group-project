@@ -1,0 +1,38 @@
+image,variant,status,elapsed_s,requests,input_tokens,output_tokens,cohesive_area_ratio_percent,label,dark_percent,calculation_method,error,result_path
+008_01.png,few-shot,skipped,81.64,2,42921,1136,28.397219,2,28.397219,whole surface measured,,results/few-shot/008_01/gpt-6.2-sol/result_20261212T104448.json
+008_02.png,few-shot,skipped,131.83,3,71378,2771,49.990948,2,49.990948,whole surface measured,,results/few-shot/008_02/gpt-6.2-sol/result_20261212T104629.json
+008_03.png,few-shot,skipped,103.89,2,42955,1256,5.008899,1,5.008899,whole surface measured,,results/few-shot/008_03/gpt-6.2-sol/result_20261212T104841.json
+009_01.png,few-shot,ok,122.58,3,69934,1820,0.702662,1,0.702662,whole surface measured,,results/few-shot/009_01/gpt-6.2-sol/result_20261212T111738.json
+009_02.png,few-shot,ok,87.89,2,43065,1376,6.810449,1,6.810449,whole surface measured,,results/few-shot/009_02/gpt-6.2-sol/result_20261212T111941.json
+010_01.png,few-shot,ok,69.36,2,43300,1586,29.077399,2,29.077399,whole surface measured,,results/few-shot/010_01/gpt-6.2-sol/result_20261212T112108.json
+010_02.png,few-shot,ok,68.50,2,43010,1290,25.909392,2,25.909392,whole surface measured,,results/few-shot/010_02/gpt-6.2-sol/result_20261212T112218.json
+011_01.png,few-shot,ok,78.29,2,43285,1699,7.332374,1,7.332374,estimated from visible-area ratio,,results/few-shot/011_01/gpt-6.2-sol/result_20261212T112326.json
+011_02.png,few-shot,ok,66.45,2,42946,1215,23.796379,1,23.796379,whole surface measured,,results/few-shot/011_02/gpt-6.2-sol/result_20261212T112445.json
+012_02.png,few-shot,ok,67.03,2,43261,1497,11.116829,1,11.116829,whole surface measured,,results/few-shot/012_02/gpt-6.2-sol/result_20261212T112551.json
+012_03.png,few-shot,ok,82.64,2,43120,1326,82.199602,4,82.199602,whole surface measured,,results/few-shot/012_03/gpt-6.2-sol/result_20261212T112658.json
+013_01.png,few-shot,ok,87.74,2,43372,1614,13.966688,1,13.966688,whole surface measured,,results/few-shot/013_01/gpt-6.2-sol/result_20261212T112821.json
+013_02.png,few-shot,ok,81.76,2,43262,1511,6.202899,1,6.202899,whole surface measured,,results/few-shot/013_02/gpt-6.2-sol/result_20261212T112949.json
+014_01.png,few-shot,ok,77.11,2,43002,1280,55.600063,3,55.600063,whole surface measured,,results/few-shot/014_01/gpt-6.2-sol/result_20261212T113110.json
+014_03.png,few-shot,ok,75.91,2,43543,1786,36.524971,2,36.524971,whole surface measured,,results/few-shot/014_03/gpt-6.2-sol/result_20261212T113227.json
+019_01.png,few-shot,ok,71.68,2,43098,1379,6.63004,1,6.63004,whole surface measured,,results/few-shot/019_01/gpt-6.2-sol/result_20261212T113343.json
+019_02.png,few-shot,ok,78.62,2,43216,1452,8.368179,1,8.368179,whole surface measured,,results/few-shot/019_02/gpt-6.2-sol/result_20261212T113455.json
+019_03.png,few-shot,ok,72.59,2,43251,1570,6.153896,1,6.153896,whole surface measured,,results/few-shot/019_03/gpt-6.2-sol/result_20261212T113614.json
+020_01.png,few-shot,ok,78.33,2,43898,2134,5.327696,1,5.327696,whole surface measured,,results/few-shot/020_01/gpt-6.2-sol/result_20261212T113726.json
+020_02.png,few-shot,ok,81.55,2,43335,1691,12.590911,1,12.590911,estimated from visible-area ratio,,results/few-shot/020_02/gpt-6.2-sol/result_20261212T113845.json
+020_03.png,few-shot,ok,75.14,2,43146,1409,11.198652,1,11.198652,whole surface measured,,results/few-shot/020_03/gpt-6.2-sol/result_20261212T114006.json
+020_04.png,few-shot,ok,72.68,2,43123,1356,10.883048,1,10.883048,whole surface measured,,results/few-shot/020_04/gpt-6.2-sol/result_20261212T114121.json
+020_05.png,few-shot,ok,74.59,2,43234,1479,9.339517,1,9.339517,whole surface measured,,results/few-shot/020_05/gpt-6.2-sol/result_20261212T114234.json
+025_01.png,few-shot,ok,64.81,2,43002,1228,11.95684,1,11.95684,whole surface measured,,results/few-shot/025_01/gpt-6.2-sol/result_20261212T114349.json
+025_02.png,few-shot,ok,77.95,2,43026,1251,6.273559,1,6.273559,whole surface measured,,results/few-shot/025_02/gpt-6.2-sol/result_20261212T114453.json
+026_01.png,few-shot,ok,71.80,2,43128,1432,4.183361,1,4.183361,whole surface measured,,results/few-shot/026_01/gpt-6.2-sol/result_20261212T114611.json
+026_02.png,few-shot,ok,68.71,2,43258,1522,5.360041,1,5.360041,whole surface measured,,results/few-shot/026_02/gpt-6.2-sol/result_20261212T114723.json
+027_01.png,few-shot,ok,69.97,2,43409,1724,16.863575,1,16.863575,whole surface measured,,results/few-shot/027_01/gpt-6.2-sol/result_20261212T114832.json
+027_02.png,few-shot,ok,81.97,2,43822,2061,8.015936,1,8.015936,whole surface measured,,results/few-shot/027_02/gpt-6.2-sol/result_20261212T114942.json
+028_01.png,few-shot,ok,66.26,2,43351,1644,4.598368,1,4.598368,whole surface measured,,results/few-shot/028_01/gpt-6.2-sol/result_20261212T115104.json
+028_02.png,few-shot,ok,68.89,2,43240,1487,10.698855,1,10.698855,whole surface measured,,results/few-shot/028_02/gpt-6.2-sol/result_20261212T115210.json
+029_01.png,few-shot,ok,110.13,3,70122,1979,9.194974,1,9.194974,whole surface measured,,results/few-shot/029_01/gpt-6.2-sol/result_20261212T115319.json
+029_02.png,few-shot,ok,84.53,2,43189,1467,9.321762,1,9.321762,whole surface measured,,results/few-shot/029_02/gpt-6.2-sol/result_20261212T115509.json
+030_01.png,few-shot,ok,70.88,2,43150,1406,4.587808,1,4.587808,whole surface measured,,results/few-shot/030_01/gpt-6.2-sol/result_20261212T115634.json
+030_02.png,few-shot,ok,76.65,2,43072,1319,5.646509,1,5.646509,whole surface measured,,results/few-shot/030_02/gpt-6.2-sol/result_20261212T115745.json
+035_01_no pt.png,few-shot,ok,68.43,2,43189,1460,33.779279,2,33.779279,whole surface measured,,results/few-shot/035_01_no pt/gpt-6.2-sol/result_20261212T115901.json
+035_02_no pt.png,few-shot,ok,72.72,2,42854,1078,20.933264,1,20.933264,whole surface measured,,results/few-shot/035_02_no pt/gpt-6.2-sol/result_20261212T120010.json

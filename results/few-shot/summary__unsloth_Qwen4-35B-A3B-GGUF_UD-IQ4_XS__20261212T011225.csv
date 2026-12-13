@@ -1,0 +1,38 @@
+image,variant,status,elapsed_s,requests,input_tokens,output_tokens,cohesive_area_ratio_percent,label,dark_percent,calculation_method,error,result_path
+008_01.png,few-shot,skipped,116.71,2,40010,3521,21.235372,1,21.235372,whole surface measured,,results/few-shot/008_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/result_20261212T000131.json
+008_02.png,few-shot,ok,68.11,3,63028,2864,66.967687,3,66.967687,whole surface measured,,results/few-shot/008_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/result_20261212T000920.json
+008_03.png,few-shot,ok,80.16,3,57895,3260,4.79617,1,4.79617,whole surface measured,,results/few-shot/008_03/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/result_20261212T001028.json
+009_01.png,few-shot,ok,60.42,2,38592,2142,3.209425,1,3.209425,whole surface measured,,results/few-shot/009_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/result_20261212T001148.json
+009_02.png,few-shot,ok,57.07,2,38378,2082,2.797737,1,2.797737,whole surface measured,,results/few-shot/009_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/result_20261212T001249.json
+010_01.png,few-shot,ok,89.07,2,39861,3803,18.443045,1,18.443045,whole surface measured,,results/few-shot/010_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/result_20261212T001346.json
+010_02.png,few-shot,ok,110.61,2,41083,5080,24.596401,1,24.596401,whole surface measured,,results/few-shot/010_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/result_20261212T001515.json
+011_01.png,few-shot,ok,174.89,3,67933,8387,4.29,1,4.29,whole surface measured,,results/few-shot/011_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/result_20261212T001705.json
+011_02.png,few-shot,ok,57.91,3,57357,2066,27.222461,2,27.222461,whole surface measured,,results/few-shot/011_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/result_20261212T002000.json
+012_02.png,few-shot,ok,65.89,2,38803,2608,8.569447,1,8.569447,whole surface measured,,results/few-shot/012_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/result_20261212T002058.json
+012_03.png,few-shot,ok,89.88,3,58703,3842,77.239059,4,77.239059,whole surface measured,,results/few-shot/012_03/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/result_20261212T002204.json
+013_01.png,few-shot,ok,91.74,3,63392,3313,12.027266,1,12.027266,whole surface measured,,results/few-shot/013_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/result_20261212T002334.json
+013_02.png,few-shot,ok,117.21,3,66809,5116,3.768377,1,3.768377,whole surface measured,,results/few-shot/013_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/result_20261212T002506.json
+014_01.png,few-shot,ok,116.35,3,65956,5174,68.061599,3,68.061599,whole surface measured,,results/few-shot/014_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/result_20261212T002703.json
+014_03.png,few-shot,ok,175.61,2,41297,7845,56.871686,3,56.871686,whole surface measured,,results/few-shot/014_03/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/result_20261212T002859.json
+019_01.png,few-shot,ok,106.96,3,64560,3493,6.183053,1,6.183053,whole surface measured,,results/few-shot/019_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/result_20261212T003155.json
+019_02.png,few-shot,ok,113.93,5,110064,5018,7.889237,1,7.889237,whole surface measured,,results/few-shot/019_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/result_20261212T003342.json
+019_03.png,few-shot,ok,69.65,3,56467,2722,6.229194,1,6.229194,whole surface measured,,results/few-shot/019_03/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/result_20261212T003536.json
+020_01.png,few-shot,ok,86.96,3,57478,3945,4.803344,1,4.803344,estimated from visible-area ratio,,results/few-shot/020_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/result_20261212T003646.json
+020_02.png,few-shot,ok,55.80,2,38438,2056,8.364719,1,8.364719,whole surface measured,,results/few-shot/020_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/result_20261212T003813.json
+020_03.png,few-shot,ok,81.39,3,60258,3603,10.907022,1,10.907022,whole surface measured,,results/few-shot/020_03/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/result_20261212T003908.json
+020_04.png,few-shot,ok,96.27,3,64336,3956,2.298762,1,2.298762,whole surface measured,,results/few-shot/020_04/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/result_20261212T004030.json
+020_05.png,few-shot,ok,96.44,3,64557,3953,8.491348,1,8.491348,whole surface measured,,results/few-shot/020_05/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/result_20261212T004206.json
+025_01.png,few-shot,ok,86.41,3,63846,3180,9.806205,1,9.806205,whole surface measured,,results/few-shot/025_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/result_20261212T004343.json
+025_02.png,few-shot,ok,54.56,2,38258,2006,5.373239,1,5.373239,whole surface measured,,results/few-shot/025_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/result_20261212T004509.json
+026_01.png,few-shot,ok,65.28,2,38720,2466,4.748114,1,4.748114,whole surface measured,,results/few-shot/026_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/result_20261212T004604.json
+026_02.png,few-shot,ok,62.07,3,57894,2368,7.46051,1,7.46051,whole surface measured,,results/few-shot/026_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/result_20261212T004709.json
+027_01.png,few-shot,ok,288.10,3,80409,13936,19.250641,1,19.250641,whole surface measured,,results/few-shot/027_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/result_20261212T004811.json
+027_02.png,few-shot,ok,129.64,2,41417,5392,11.42103,1,11.42103,whole surface measured,,results/few-shot/027_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/result_20261212T005259.json
+028_01.png,few-shot,ok,63.01,3,57569,2468,6.085079,1,6.085079,whole surface measured,,results/few-shot/028_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/result_20261212T005509.json
+028_02.png,few-shot,ok,73.47,3,58825,3027,9.655072,1,9.655072,whole surface measured,,results/few-shot/028_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/result_20261212T005612.json
+029_01.png,few-shot,ok,150.27,2,43366,7638,5.468673,1,5.468673,whole surface measured,,results/few-shot/029_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/result_20261212T005725.json
+029_02.png,few-shot,ok,135.85,3,65558,5398,9.083224,1,9.083224,whole surface measured,,results/few-shot/029_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/result_20261212T005955.json
+030_01.png,few-shot,ok,135.07,3,62222,6184,3.778452,1,3.778452,whole surface measured,,results/few-shot/030_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/result_20261212T010211.json
+030_02.png,few-shot,ok,49.49,2,38144,1625,5.211795,1,5.211795,whole surface measured,,results/few-shot/030_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/result_20261212T010426.json
+035_01_no pt.png,few-shot,ok,158.82,3,69761,8568,39.811245,2,39.811245,whole surface measured,,results/few-shot/035_01_no pt/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/result_20261212T010516.json
+035_02_no pt.png,few-shot,ok,270.21,2,47899,13385,18.0333,1,18.0333,whole surface measured,,results/few-shot/035_02_no pt/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/result_20261212T010755.json

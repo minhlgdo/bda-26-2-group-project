@@ -1,0 +1,194 @@
+{
+  "image": "020_01.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "started_at": "2026-12-10T10:44:52",
+  "elapsed_s": 111.15045366699997,
+  "requests": 5,
+  "input_tokens": 55566,
+  "output_tokens": 3958,
+  "result": {
+    "sample": "020",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "020_01.png",
+    "analysis_image": "020_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1153057,
+    "visible_pixels": 1153057,
+    "dark_pixels": 51965,
+    "dark_percent": 4.506716,
+    "cohesive_area_ratio_percent": 4.506716,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "The inner resin button is the darker, finely textured disc surrounded by a rough dark rim; its boundary was fitted as an ellipse (cx 880, cy 900; rx 620, ry 592) using the visible arcs at the top (y≈310), right (x≈1500), bottom (y≈1490) and left including the left lobe (x≈250-560, y≈700-1100). The large surrounding grey field is the specimen/mount surface and was excluded. Reference patches: smooth mid-grey interior at (700, 700) and (900, 1000) gives the residual-resin candidate level, while the bright rough rim patches at (1400, 500) and (500, 1350) give the exposed/bright candidate level. Dark linear and band-shaped features (grey ≤114) occur throughout the disc interior, so the search area S is the whole disc inset by ~30-40 px (ellipse rx 580, ry 555) to avoid the rough rim artefact; threshold T = 114 was applied uncorrected to the 8-bit PNG grey values.",
+    "review_locations": [
+      "Dense dark band at bottom-centre, approx. x 750-1100, y 1150-1450 (highest concentration of ≤114 pixels)",
+      "Right-central streak/patch cluster, approx. x 1050-1380, y 700-1100",
+      "Dark blob near (540, 410) at the upper-left margin of the button",
+      "Left lobe boundary around x 250-560, y 700-1100, where the fitted ellipse may slightly under- or over-estimate the bonded area"
+    ],
+    "label": 1
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"020\", \"cylinder\": \"01\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"020_01.png\", \"analysis_image\": \"020_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 1153057, \"visible_pixels\": 1153057, \"dark_pixels\": 51965, \"dark_percent\": 4.506716, \"cohesive_area_ratio_percent\": 4.506716, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": null, \"expanded_percent\": null}, \"roi_rationale\": \"The inner resin button is the darker, finely textured disc surrounded by a rough dark rim; its boundary was fitted as an ellipse (cx 880, cy 900; rx 620, ry 592) using the visible arcs at the top (y≈310), right (x≈1500), bottom (y≈1490) and left including the left lobe (x≈250-560, y≈700-1100). The large surrounding grey field is the specimen/mount surface and was excluded. Reference patches: smooth mid-grey interior at (700, 700) and (900, 1000) gives the residual-resin candidate level, while the bright rough rim patches at (1400, 500) and (500, 1350) give the exposed/bright candidate level. Dark linear and band-shaped features (grey ≤114) occur throughout the disc interior, so the search area S is the whole disc inset by ~30-40 px (ellipse rx 580, ry 555) to avoid the rough rim artefact; threshold T = 114 was applied uncorrected to the 8-bit PNG grey values.\", \"review_locations\": [\"Dense dark band at bottom-centre, approx. x 750-1100, y 1150-1450 (highest concentration of ≤114 pixels)\", \"Right-central streak/patch cluster, approx. x 1050-1380, y 700-1100\", \"Dark blob near (540, 410) at the upper-left margin of the button\", \"Left lobe boundary around x 250-560, y 700-1100, where the fitted ellipse may slightly under- or over-estimate the bonded area\"]}",
+  "analysis_dir": "results/zero-shot/020_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 830.0,
+          "cy": 860.0,
+          "r": 700.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 830.0,
+            "cy": 860.0,
+            "r": 640.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "020_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1539297,
+        "visible_pixels": 1533296,
+        "missing_pixels": 6001,
+        "search_pixels": 1286729,
+        "conflict_pixels": 0,
+        "dark_pixels": 66919,
+        "dark_percent": 4.364389,
+        "cohesive_area_ratio_percent": 4.364389,
+        "calculation_method": "estimated from visible-area ratio",
+        "occlusion_ratio_percent": 0.389853,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 860.0,
+          "cy": 900.0,
+          "r": 590.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 860.0,
+            "cy": 900.0,
+            "r": 560.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "020_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1093557,
+        "visible_pixels": 1093557,
+        "missing_pixels": 0,
+        "search_pixels": 985093,
+        "conflict_pixels": 0,
+        "dark_pixels": 50096,
+        "dark_percent": 4.581014,
+        "cohesive_area_ratio_percent": 4.581014,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 3,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 880.0,
+          "cy": 900.0,
+          "rx": 620.0,
+          "ry": 592.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 880.0,
+            "cy": 900.0,
+            "rx": 580.0,
+            "ry": 555.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Fitted to the visible dark rim arcs on the top, left (including the left lobe near x=260-560, y=700-1100), right and bottom of the button."
+      },
+      "result": {
+        "analysis_image": "020_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1153057,
+        "visible_pixels": 1153057,
+        "missing_pixels": 0,
+        "search_pixels": 1011219,
+        "conflict_pixels": 0,
+        "dark_pixels": 51965,
+        "dark_percent": 4.506716,
+        "cohesive_area_ratio_percent": 4.506716,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ],
+  "variant": "zero-shot",
+  "prompt_version": "old (copied from results_old_prompt, run 2026-12-10)",
+  "label_note": "label derived afterwards from cohesive_area_ratio_percent (old schema had none)"
+}

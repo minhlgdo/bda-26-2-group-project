@@ -1,0 +1,202 @@
+{
+  "image": "013_02.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "few-shot",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-12T00:25:06",
+  "elapsed_s": 117.2094924999983,
+  "requests": 3,
+  "input_tokens": 66809,
+  "output_tokens": 5116,
+  "result": {
+    "sample": "013",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "013_02.png",
+    "analysis_image": "013_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1365601,
+    "visible_pixels": 1365601,
+    "dark_pixels": 51461,
+    "dark_percent": 3.768377,
+    "cohesive_area_ratio_percent": 3.768377,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "B was fitted as an ellipse (cx=775, cy=805, rx=630, ry=690) using the dark upper edge arc (y~110-160), the left edge arc (x~150-230), the visible right edge (x~1400) and the faint lower arc (y~1450-1510); the whole boundary lies inside the frame, so nothing is missing. Reference brightness: the smooth upper-left region of the button is uniformly bright (resin surface with grey well above 114, no exposed-zirconia speckle) and was left out of S; the speckled lower-right/bottom region contains mixed bright exposed-zirconia patches and dark residual-resin candidates (dark spots and a dark band at y~1250-1300, x~600-950 adjacent to bright lines), so S was drawn as a polygon covering that speckled region only. Within S, T=114 was applied unchanged; no region gave conflicting readings.",
+    "review_locations": [
+      "Lower boundary region (y~1230-1320, x~600-950) where the dark band and dark debris meet bright striations",
+      "Faint lower boundary arc near y~1450-1510, x~450-1100, which was weakly visible and used for the ellipse fit"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"013\", \"cylinder\": \"02\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"013_02.png\", \"analysis_image\": \"013_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 1365601, \"visible_pixels\": 1365601, \"dark_pixels\": 51461, \"dark_percent\": 3.768377, \"cohesive_area_ratio_percent\": 3.768377, \"label\": 1, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": null, \"expanded_percent\": null}, \"roi_rationale\": \"B was fitted as an ellipse (cx=775, cy=805, rx=630, ry=690) using the dark upper edge arc (y~110-160), the left edge arc (x~150-230), the visible right edge (x~1400) and the faint lower arc (y~1450-1510); the whole boundary lies inside the frame, so nothing is missing. Reference brightness: the smooth upper-left region of the button is uniformly bright (resin surface with grey well above 114, no exposed-zirconia speckle) and was left out of S; the speckled lower-right/bottom region contains mixed bright exposed-zirconia patches and dark residual-resin candidates (dark spots and a dark band at y~1250-1300, x~600-950 adjacent to bright lines), so S was drawn as a polygon covering that speckled region only. Within S, T=114 was applied unchanged; no region gave conflicting readings.\", \"review_locations\": [\"Lower boundary region (y~1230-1320, x~600-950) where the dark band and dark debris meet bright striations\", \"Faint lower boundary arc near y~1450-1510, x~450-1100, which was weakly visible and used for the ellipse fit\"]}",
+  "analysis_dir": "results/few-shot/013_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 785.0,
+          "cy": 790.0,
+          "r": 645.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                950.0,
+                650.0
+              ],
+              [
+                1300.0,
+                800.0
+              ],
+              [
+                1320.0,
+                1130.0
+              ],
+              [
+                1050.0,
+                1360.0
+              ],
+              [
+                600.0,
+                1400.0
+              ],
+              [
+                550.0,
+                1150.0
+              ],
+              [
+                800.0,
+                900.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Boundary fitted to the dark upper edge arc (y~105-160), the left edge arc (x~170-230, y~400-1100), and the faint lower arc (y~1400-1490); right edge inferred symmetric."
+      },
+      "result": {
+        "analysis_image": "013_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1306933,
+        "visible_pixels": 1306933,
+        "missing_pixels": 0,
+        "search_pixels": 376096,
+        "conflict_pixels": 0,
+        "dark_pixels": 51461,
+        "dark_percent": 3.937539,
+        "cohesive_area_ratio_percent": 3.937539,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 775.0,
+          "cy": 805.0,
+          "rx": 630.0,
+          "ry": 690.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                950.0,
+                650.0
+              ],
+              [
+                1300.0,
+                800.0
+              ],
+              [
+                1320.0,
+                1130.0
+              ],
+              [
+                1050.0,
+                1360.0
+              ],
+              [
+                600.0,
+                1400.0
+              ],
+              [
+                550.0,
+                1150.0
+              ],
+              [
+                800.0,
+                900.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Boundary fitted to the dark upper edge arc (y~110-160), the left edge arc (x~150-230, y~400-1100), and the faint lower arc (y~1450-1510); right edge taken from the visible edge at x~1400. Ellipse used because the vertical extent (110-1500) slightly exceeds the horizontal extent (150-1400)."
+      },
+      "result": {
+        "analysis_image": "013_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1365601,
+        "visible_pixels": 1365601,
+        "missing_pixels": 0,
+        "search_pixels": 376096,
+        "conflict_pixels": 0,
+        "dark_pixels": 51461,
+        "dark_percent": 3.768377,
+        "cohesive_area_ratio_percent": 3.768377,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

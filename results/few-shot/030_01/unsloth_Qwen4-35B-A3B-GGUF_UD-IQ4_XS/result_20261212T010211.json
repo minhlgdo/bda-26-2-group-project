@@ -1,0 +1,147 @@
+{
+  "image": "030_01.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "few-shot",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-12T01:02:11",
+  "elapsed_s": 135.0705264999997,
+  "requests": 3,
+  "input_tokens": 62222,
+  "output_tokens": 6184,
+  "result": {
+    "sample": "030",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "030_01.png",
+    "analysis_image": "030_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 950257,
+    "visible_pixels": 950257,
+    "dark_pixels": 35905,
+    "dark_percent": 3.778452,
+    "cohesive_area_ratio_percent": 3.778452,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "The inner bonding boundary of the button was fitted as a circle (centre 860,900; r 550 px) from the visible arcs: the ragged dark debris band along the top (y~350-480), the left edge (x~300-330 between y~800-1200) and the right edge (x~1400-1430 between y~700-1000); the lower boundary closes inside the frame near y~1450, so no part of B is cropped away (M = 0). Reference patches: a residual-resin candidate patch in the dark, densely speckled band just inside the top boundary (x 700-1300, y 380-470, mean grey well below T with many pixels <=114) and an exposed-zirconia/smooth-surface candidate patch in the lower middle of the button (x 700-1100, y 1150-1350, uniformly bright, essentially no pixels <=114). The search area S was therefore set to the upper/middle zone that carries the dense dark speckle-and-streak texture (the diagonal dark lineations and the dark top debris band, roughly x 330-1370, y 370-1040), while the smooth, uniformly bright lower zone (y > ~1050) was left out of S because it matches the bright, low-contrast exposed-zirconia reference rather than the dark resin-candidate reference. Threshold T = 114 was applied unchanged within S.",
+    "review_locations": [
+      "Top debris/dark ragged band just inside the bonding boundary (x 650-1350, y 350-500): counted as cohesive-failure candidate because most of its pixels are <=114; check whether this band is residual resin or adhered debris on the boundary.",
+      "Lower edge of the search area (near y 1000-1100, x 600-1250): the faint diagonal dark lineations continue below the polygon border into the smooth bright zone that was excluded from S.",
+      "Smooth lower zone of the button (x 500-1200, y 1100-1450): excluded from S as uniformly bright; verify it is exposed zirconia rather than residual resin if EDS shows Zr-poor signal there.",
+      "Dark crack/fissure lines crossing the middle of the button (e.g. x 500-620, y 560-700 and the long streak from x 800 to 1200 at y 420-460): counted as <=114 pixels although they may be cracks rather than cohesive-failure area."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"030\", \"cylinder\": \"01\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"030_01.png\", \"analysis_image\": \"030_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 950257, \"visible_pixels\": 950257, \"dark_pixels\": 35905, \"dark_percent\": 3.778452, \"cohesive_area_ratio_percent\": 3.778452, \"label\": 1, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": null, \"expanded_percent\": null}, \"roi_rationale\": \"The inner bonding boundary of the button was fitted as a circle (centre 860,900; r 550 px) from the visible arcs: the ragged dark debris band along the top (y~350-480), the left edge (x~300-330 between y~800-1200) and the right edge (x~1400-1430 between y~700-1000); the lower boundary closes inside the frame near y~1450, so no part of B is cropped away (M = 0). Reference patches: a residual-resin candidate patch in the dark, densely speckled band just inside the top boundary (x 700-1300, y 380-470, mean grey well below T with many pixels <=114) and an exposed-zirconia/smooth-surface candidate patch in the lower middle of the button (x 700-1100, y 1150-1350, uniformly bright, essentially no pixels <=114). The search area S was therefore set to the upper/middle zone that carries the dense dark speckle-and-streak texture (the diagonal dark lineations and the dark top debris band, roughly x 330-1370, y 370-1040), while the smooth, uniformly bright lower zone (y > ~1050) was left out of S because it matches the bright, low-contrast exposed-zirconia reference rather than the dark resin-candidate reference. Threshold T = 114 was applied unchanged within S.\", \"review_locations\": [\"Top debris/dark ragged band just inside the bonding boundary (x 650-1350, y 350-500): counted as cohesive-failure candidate because most of its pixels are <=114; check whether this band is residual resin or adhered debris on the boundary.\", \"Lower edge of the search area (near y 1000-1100, x 600-1250): the faint diagonal dark lineations continue below the polygon border into the smooth bright zone that was excluded from S.\", \"Smooth lower zone of the button (x 500-1200, y 1100-1450): excluded from S as uniformly bright; verify it is exposed zirconia rather than residual resin if EDS shows Zr-poor signal there.\", \"Dark crack/fissure lines crossing the middle of the button (e.g. x 500-620, y 560-700 and the long streak from x 800 to 1200 at y 420-460): counted as <=114 pixels although they may be cracks rather than cohesive-failure area.\"]}",
+  "analysis_dir": "results/few-shot/030_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 860.0,
+          "cy": 900.0,
+          "r": 550.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                330.0,
+                850.0
+              ],
+              [
+                390.0,
+                640.0
+              ],
+              [
+                560.0,
+                470.0
+              ],
+              [
+                800.0,
+                370.0
+              ],
+              [
+                1050.0,
+                400.0
+              ],
+              [
+                1250.0,
+                540.0
+              ],
+              [
+                1370.0,
+                720.0
+              ],
+              [
+                1330.0,
+                900.0
+              ],
+              [
+                1150.0,
+                1010.0
+              ],
+              [
+                880.0,
+                1040.0
+              ],
+              [
+                600.0,
+                1000.0
+              ],
+              [
+                420.0,
+                950.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Boundary fitted to the visible inner arcs: top ragged debris band (y~350-480), left edge (x~300-330, y~800-1200), right edge (x~1400, y~700-950); lower boundary closes near y~1450 inside the frame."
+      },
+      "result": {
+        "analysis_image": "030_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 950257,
+        "visible_pixels": 950257,
+        "missing_pixels": 0,
+        "search_pixels": 518116,
+        "conflict_pixels": 0,
+        "dark_pixels": 35905,
+        "dark_percent": 3.778452,
+        "cohesive_area_ratio_percent": 3.778452,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "image": "009_01.png",
+  "model": "mlx-community/Inkling-2-Mini-4bit",
+  "variant": "zero-shot",
+  "example_images": [],
+  "started_at": "2026-12-12T01:58:02",
+  "elapsed_s": 539.6152567919999,
+  "requests": 4,
+  "input_tokens": 65252,
+  "output_tokens": 15801,
+  "result": {
+    "sample": "009",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "009_01.png",
+    "analysis_image": "009_01/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+    "circle_pixels": 658357,
+    "visible_pixels": 658357,
+    "dark_pixels": 19119,
+    "dark_percent": 2.904048,
+    "cohesive_area_ratio_percent": 2.904048,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "B is the small inner resin-button boundary, not the large outer specimen circle; visible arcs are used to fit that inner ellipse. Reference patching on the central flat disk gives a diffuse speckled grey residual-resin-like surface, while the narrow rim/crack/ridged edge along the top, right and lower-left interior contains the dark pixels below 114; no separate bright exposed-zirconia panel inside that same inner disk is clear enough to justify splitting S. Thus S is taken as the whole inner disk.",
+    "review_locations": [
+      "top rim where the red edge line runs close to the yellow boundary",
+      "right-upper ridged sector where dark ridge/shadow pixels run along the boundary",
+      "bottom rim/arc where yellow line nearly meets the dark rim line",
+      "left rim/glare area outside the yellow boundary (artifact not counted)"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\n  \"sample\": \"009\",\n  \"cylinder\": \"01\",\n  \"diameter_mm\": null,\n  \"maximum_load_N\": null,\n  \"bonded_area_mm2\": null,\n  \"SBS_MPa\": null,\n  \"cohesive_area_mm2\": null,\n  \"SEM_image\": \"009_01.png\",\n  \"analysis_image\": \"009_01/mlx-community_Inkling-2-Mini-4bit/overlay.png\",\n  \"circle_pixels\": 658357,\n  \"visible_pixels\": 658357,\n  \"dark_pixels\": 19119,\n  \"dark_percent\": 2.904048,\n  \"cohesive_area_ratio_percent\": 2.904048,\n  \"label\": 1,\n  \"calculation_method\": \"whole surface measured\",\n  \"threshold_T\": 114,\n  \"occlusion_ratio_percent\": null,\n  \"occlusion_location\": null,\n  \"reading_variation\": {\n    \"conservative_percent\": null,\n    \"expanded_percent\": null\n  },\n  \"roi_rationale\": \"B is the small inner resin-button boundary, not the large outer specimen circle; visible arcs are used to fit that inner ellipse. Reference patching on the central flat disk gives a diffuse speckled grey residual-resin-like surface, while the narrow rim/crack/ridged edge along the top, right and lower-left interior contains the dark pixels below 114; no separate bright exposed-zirconia panel inside that same inner disk is clear enough to justify splitting S. Thus S is taken as the whole inner disk.\",\n  \"review_locations\": [\n    \"top rim where the red edge line runs close to the yellow boundary\",\n    \"right-upper ridged sector where dark ridge/shadow pixels run along the boundary\",\n    \"bottom rim/arc where yellow line nearly meets the dark rim line\",\n    \"left rim/glare area outside the yellow boundary (artifact not counted)\"\n  ]\n}",
+  "analysis_dir": "results/zero-shot/009_01/mlx-community_Inkling-2-Mini-4bit",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 770.0,
+          "cy": 900.0,
+          "rx": 440.0,
+          "ry": 510.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 770.0,
+            "cy": 900.0,
+            "rx": 440.0,
+            "ry": 510.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "inner disk boundary estimated from visible arcs"
+      },
+      "result": {
+        "analysis_image": "009_01/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 704925,
+        "visible_pixels": 704925,
+        "missing_pixels": 0,
+        "search_pixels": 704925,
+        "conflict_pixels": 0,
+        "dark_pixels": 18807,
+        "dark_percent": 2.667943,
+        "cohesive_area_ratio_percent": 2.667943,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 785.0,
+          "cy": 885.0,
+          "rx": 405.0,
+          "ry": 500.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 785.0,
+            "cy": 885.0,
+            "rx": 405.0,
+            "ry": 500.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "inner resin-button boundary estimated from visible arcs (top, right, bottom, left)"
+      },
+      "result": {
+        "analysis_image": "009_01/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 636115,
+        "visible_pixels": 636115,
+        "missing_pixels": 0,
+        "search_pixels": 636115,
+        "conflict_pixels": 0,
+        "dark_pixels": 14423,
+        "dark_percent": 2.267357,
+        "cohesive_area_ratio_percent": 2.267357,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 3,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 790.0,
+          "cy": 885.0,
+          "rx": 415.0,
+          "ry": 505.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 790.0,
+            "cy": 885.0,
+            "rx": 415.0,
+            "ry": 505.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "inner resin-button boundary estimated from visible arcs"
+      },
+      "result": {
+        "analysis_image": "009_01/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 658357,
+        "visible_pixels": 658357,
+        "missing_pixels": 0,
+        "search_pixels": 658357,
+        "conflict_pixels": 0,
+        "dark_pixels": 19119,
+        "dark_percent": 2.904048,
+        "cohesive_area_ratio_percent": 2.904048,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

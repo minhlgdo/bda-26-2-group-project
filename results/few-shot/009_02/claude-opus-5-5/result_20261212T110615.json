@@ -1,0 +1,199 @@
+{
+  "image": "009_02.png",
+  "model": "claude-opus-5-5",
+  "variant": "few-shot",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-12T11:06:15",
+  "elapsed_s": 61.25187658300274,
+  "requests": 2,
+  "input_tokens": 52126,
+  "output_tokens": 1893,
+  "result": {
+    "sample": "009",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "009_02.png",
+    "analysis_image": "009_02/claude-opus-5-5/overlay.png",
+    "circle_pixels": 708689,
+    "visible_pixels": 708689,
+    "dark_pixels": 30986,
+    "dark_percent": 4.372299,
+    "cohesive_area_ratio_percent": 4.372299,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": 4.372158,
+      "expanded_percent": 5.873098
+    },
+    "roi_rationale": "B is an ellipse (centre 745,820; rx 470, ry 480) fitted to the inner bonding boundary: left arc at x≈275, right arc at x≈1215, top arc at y≈340 and bottom arc at y≈1300. The outer resin ring and the large outer circle are left out. The inner circle is fully inside the image, and the bright rectangle on the left (x 0–230) is outside B, so nothing is hidden. Reference patches were chosen by eye, not measured. Residual-resin candidate: the darker, speckled band with streaks on the right and lower right (around x 900–1150, y 600–1150). Exposed-zirconia candidate: the smooth, uniformly brighter centre-left area (around x 400–650, y 500–1100). S is the crescent-shaped speckled area from about (880,400) along the right edge of B down to about (920,1235). This includes the curved dark streaks near (930–1120, 960–1110) and the linear dark areas at the rim of the circular feature near (1160,690). The smooth centre-left surface is left out of S. The dark smeared band at the bottom edge (x 600–920, y 1230–1300) is treated as a conflict region: its morphology suggests an edge shadow or deformed resin flap rather than a clear residual-resin texture. The representative value leaves it out. The expanded value adds only its pixels at or below 114.",
+    "review_locations": [
+      "Bottom-edge dark band (x 600–920, y 1230–1300): edge shadow/deformed flap or residual resin? This is the conflict region; including it raises the ratio from 4.37% to 5.87%.",
+      "Dark rim around the circular feature near (1165,690): this ring-shaped dark area was counted in C.",
+      "Left boundary of S (x≈730–800, y 600–1200): the speckled area fades gradually into the smooth centre, so where S ends is a judgement call.",
+      "Curved linear dark streaks near (930–1120, 960–1110), counted in C."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"009\",\"cylinder\":\"02\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"009_02.png\",\"analysis_image\":\"009_02/claude-opus-5-5/overlay.png\",\"circle_pixels\":708689,\"visible_pixels\":708689,\"dark_pixels\":30986,\"dark_percent\":4.372299,\"cohesive_area_ratio_percent\":4.372299,\"label\":1,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":4.372158,\"expanded_percent\":5.873098},\"roi_rationale\":\"B is an ellipse (centre 745,820; rx 470, ry 480) fitted to the inner bonding boundary: left arc at x≈275, right arc at x≈1215, top arc at y≈340 and bottom arc at y≈1300. The outer resin ring and the large outer circle are left out. The inner circle is fully inside the image, and the bright rectangle on the left (x 0–230) is outside B, so nothing is hidden. Reference patches were chosen by eye, not measured. Residual-resin candidate: the darker, speckled band with streaks on the right and lower right (around x 900–1150, y 600–1150). Exposed-zirconia candidate: the smooth, uniformly brighter centre-left area (around x 400–650, y 500–1100). S is the crescent-shaped speckled area from about (880,400) along the right edge of B down to about (920,1235). This includes the curved dark streaks near (930–1120, 960–1110) and the linear dark areas at the rim of the circular feature near (1160,690). The smooth centre-left surface is left out of S. The dark smeared band at the bottom edge (x 600–920, y 1230–1300) is treated as a conflict region: its morphology suggests an edge shadow or deformed resin flap rather than a clear residual-resin texture. The representative value leaves it out. The expanded value adds only its pixels at or below 114.\",\"review_locations\":[\"Bottom-edge dark band (x 600–920, y 1230–1300): edge shadow/deformed flap or residual resin? This is the conflict region; including it raises the ratio from 4.37% to 5.87%.\",\"Dark rim around the circular feature near (1165,690): this ring-shaped dark area was counted in C.\",\"Left boundary of S (x≈730–800, y 600–1200): the speckled area fades gradually into the smooth centre, so where S ends is a judgement call.\",\"Curved linear dark streaks near (930–1120, 960–1110), counted in C.\"]}",
+  "analysis_dir": "results/few-shot/009_02/claude-opus-5-5",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 745.0,
+          "cy": 820.0,
+          "rx": 470.0,
+          "ry": 480.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                880.0,
+                400.0
+              ],
+              [
+                1000.0,
+                450.0
+              ],
+              [
+                1100.0,
+                540.0
+              ],
+              [
+                1170.0,
+                640.0
+              ],
+              [
+                1205.0,
+                760.0
+              ],
+              [
+                1210.0,
+                900.0
+              ],
+              [
+                1190.0,
+                1030.0
+              ],
+              [
+                1130.0,
+                1150.0
+              ],
+              [
+                1030.0,
+                1230.0
+              ],
+              [
+                920.0,
+                1235.0
+              ],
+              [
+                850.0,
+                1215.0
+              ],
+              [
+                800.0,
+                1150.0
+              ],
+              [
+                760.0,
+                1000.0
+              ],
+              [
+                730.0,
+                850.0
+              ],
+              [
+                760.0,
+                680.0
+              ],
+              [
+                810.0,
+                530.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                600.0,
+                1270.0
+              ],
+              [
+                700.0,
+                1255.0
+              ],
+              [
+                800.0,
+                1230.0
+              ],
+              [
+                920.0,
+                1235.0
+              ],
+              [
+                900.0,
+                1285.0
+              ],
+              [
+                800.0,
+                1300.0
+              ],
+              [
+                650.0,
+                1300.0
+              ]
+            ]
+          }
+        ],
+        "boundary_note": "Inner circle fully visible; fitted to left (x≈275), right (x≈1215), top (y≈340) and bottom (y≈1300) arcs."
+      },
+      "result": {
+        "analysis_image": "009_02/claude-opus-5-5/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 708689,
+        "visible_pixels": 708689,
+        "missing_pixels": 0,
+        "search_pixels": 291730,
+        "conflict_pixels": 14234,
+        "dark_pixels": 30986,
+        "dark_percent": 4.372299,
+        "cohesive_area_ratio_percent": 4.372299,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 4.372158,
+          "expanded_percent": 5.873098
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

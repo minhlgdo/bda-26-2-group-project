@@ -1,0 +1,256 @@
+{
+  "image": "028_02.png",
+  "model": "claude-opus-5-5",
+  "variant": "few-shot",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-12T11:49:13",
+  "elapsed_s": 113.0959011669911,
+  "requests": 2,
+  "input_tokens": 52577,
+  "output_tokens": 2359,
+  "result": {
+    "sample": "028",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "028_02.png",
+    "analysis_image": "028_02/claude-opus-5-5/overlay.png",
+    "circle_pixels": 1014475,
+    "visible_pixels": 1014475,
+    "dark_pixels": 103101,
+    "dark_percent": 10.162991,
+    "cohesive_area_ratio_percent": 10.162991,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": 10.162202,
+      "expanded_percent": 10.178467
+    },
+    "roi_rationale": "I fitted bonded area B as an ellipse (centre 888,885; semi-axes 552 × 585 px) to the left (x≈335), right (x≈1440), top (y≈300) and bottom (y≈1470) arcs of the fracture-surface outline. Flaky debris at the edge and outside the button was left out, and no part of B was cropped off. Reference patches: the residual-resin candidate is the darker area with dense pits in the lower left (around x 600–800, y 1100–1300). The exposed-zirconia candidates are the bright, smooth upper-left region (around x 500–800, y 500–800) and the bright band-shaped patch with striations in the lower middle (x 880–1090, y 1110–1390). Search area S covers the darker lower and right part of the surface. Its upper edge follows the change from darker to bright surface, running from (340,960) up to about (1350,600), and S leaves out the bright patch in the lower middle. The darker arc-shaped band in the upper part of the bright region was treated as a conflict region. Including it in S changes the ratio only from 10.16% to 10.18%, so the representative value excludes it. T = 114 was applied unchanged, which means the overlay marks C mainly at dark pits and dark lines inside S.",
+    "review_locations": [
+      "Darker arc-shaped band in the upper part of the bright region (from about 700,390 to 1100,650): unclear whether it is residual resin or a variation in contrast on the zirconia (conflict region)",
+      "Upper edge of S between the bright upper-left region and the darker lower-right region (from about 340,960 through 700,900 to 1350,600): the transition is gradual",
+      "Darker strip below the bright patch in the lower middle (x 900–1080, y 1390–1460), currently outside S",
+      "Edges of the bright patch in the lower middle (x 880–1090, y 1100–1390)",
+      "Flaky, dark-edged rim along the lower-left boundary of B (x 340–450, y 1050–1300): check whether it is inside the bonded area"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"028\",\"cylinder\":\"02\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"028_02.png\",\"analysis_image\":\"028_02/claude-opus-5-5/overlay.png\",\"circle_pixels\":1014475,\"visible_pixels\":1014475,\"dark_pixels\":103101,\"dark_percent\":10.162991,\"cohesive_area_ratio_percent\":10.162991,\"label\":1,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":10.162202,\"expanded_percent\":10.178467},\"roi_rationale\":\"I fitted bonded area B as an ellipse (centre 888,885; semi-axes 552 × 585 px) to the left (x≈335), right (x≈1440), top (y≈300) and bottom (y≈1470) arcs of the fracture-surface outline. Flaky debris at the edge and outside the button was left out, and no part of B was cropped off. Reference patches: the residual-resin candidate is the darker area with dense pits in the lower left (around x 600–800, y 1100–1300). The exposed-zirconia candidates are the bright, smooth upper-left region (around x 500–800, y 500–800) and the bright band-shaped patch with striations in the lower middle (x 880–1090, y 1110–1390). Search area S covers the darker lower and right part of the surface. Its upper edge follows the change from darker to bright surface, running from (340,960) up to about (1350,600), and S leaves out the bright patch in the lower middle. The darker arc-shaped band in the upper part of the bright region was treated as a conflict region. Including it in S changes the ratio only from 10.16% to 10.18%, so the representative value excludes it. T = 114 was applied unchanged, which means the overlay marks C mainly at dark pits and dark lines inside S.\",\"review_locations\":[\"Darker arc-shaped band in the upper part of the bright region (from about 700,390 to 1100,650): unclear whether it is residual resin or a variation in contrast on the zirconia (conflict region)\",\"Upper edge of S between the bright upper-left region and the darker lower-right region (from about 340,960 through 700,900 to 1350,600): the transition is gradual\",\"Darker strip below the bright patch in the lower middle (x 900–1080, y 1390–1460), currently outside S\",\"Edges of the bright patch in the lower middle (x 880–1090, y 1100–1390)\",\"Flaky, dark-edged rim along the lower-left boundary of B (x 340–450, y 1050–1300): check whether it is inside the bonded area\"]}",
+  "analysis_dir": "results/few-shot/028_02/claude-opus-5-5",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 888.0,
+          "cy": 885.0,
+          "rx": 552.0,
+          "ry": 585.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                340.0,
+                960.0
+              ],
+              [
+                470.0,
+                975.0
+              ],
+              [
+                600.0,
+                960.0
+              ],
+              [
+                700.0,
+                900.0
+              ],
+              [
+                800.0,
+                800.0
+              ],
+              [
+                900.0,
+                720.0
+              ],
+              [
+                1000.0,
+                680.0
+              ],
+              [
+                1100.0,
+                640.0
+              ],
+              [
+                1250.0,
+                600.0
+              ],
+              [
+                1350.0,
+                600.0
+              ],
+              [
+                1435.0,
+                700.0
+              ],
+              [
+                1440.0,
+                1000.0
+              ],
+              [
+                1400.0,
+                1200.0
+              ],
+              [
+                1300.0,
+                1350.0
+              ],
+              [
+                1150.0,
+                1450.0
+              ],
+              [
+                1080.0,
+                1380.0
+              ],
+              [
+                1090.0,
+                1150.0
+              ],
+              [
+                1000.0,
+                1100.0
+              ],
+              [
+                880.0,
+                1130.0
+              ],
+              [
+                880.0,
+                1250.0
+              ],
+              [
+                920.0,
+                1390.0
+              ],
+              [
+                900.0,
+                1465.0
+              ],
+              [
+                800.0,
+                1450.0
+              ],
+              [
+                650.0,
+                1440.0
+              ],
+              [
+                500.0,
+                1390.0
+              ],
+              [
+                380.0,
+                1250.0
+              ],
+              [
+                340.0,
+                1100.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                700.0,
+                380.0
+              ],
+              [
+                820.0,
+                360.0
+              ],
+              [
+                950.0,
+                450.0
+              ],
+              [
+                1050.0,
+                560.0
+              ],
+              [
+                1120.0,
+                640.0
+              ],
+              [
+                1080.0,
+                680.0
+              ],
+              [
+                990.0,
+                600.0
+              ],
+              [
+                900.0,
+                500.0
+              ],
+              [
+                800.0,
+                420.0
+              ],
+              [
+                700.0,
+                410.0
+              ]
+            ]
+          }
+        ],
+        "boundary_note": "Ellipse fitted to left (x~335), right (x~1440), top (y~300) and bottom (y~1470) arcs of the fracture-surface outline; flaky edge debris excluded."
+      },
+      "result": {
+        "analysis_image": "028_02/claude-opus-5-5/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1014475,
+        "visible_pixels": 1014475,
+        "missing_pixels": 0,
+        "search_pixels": 558821,
+        "conflict_pixels": 31746,
+        "dark_pixels": 103101,
+        "dark_percent": 10.162991,
+        "cohesive_area_ratio_percent": 10.162991,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 10.162202,
+          "expanded_percent": 10.178467
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

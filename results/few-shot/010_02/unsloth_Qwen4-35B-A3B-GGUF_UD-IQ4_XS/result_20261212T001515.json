@@ -1,0 +1,101 @@
+{
+  "image": "010_02.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "few-shot",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-12T00:15:15",
+  "elapsed_s": 110.60703033300524,
+  "requests": 2,
+  "input_tokens": 41083,
+  "output_tokens": 5080,
+  "result": {
+    "sample": "010",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "010_02.png",
+    "analysis_image": "010_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1266665,
+    "visible_pixels": 1266665,
+    "dark_pixels": 311554,
+    "dark_percent": 24.596401,
+    "cohesive_area_ratio_percent": 24.596401,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "B was fitted as a circle (centre ≈870,890 px, r ≈635 px) to the dark inner bonding boundary: the strongly visible dark arc from the upper-left (≈480,400) over the top of the button (≈870,280) to the right side (≈1350,590), supported by the left dark edge (≈280,850) and the lower boundary arc (≈750,1470). The whole button lies inside the 1536×1536 frame, so no area is missing (N(V)=N(B)). Search area S is an ellipse (centre ≈840,770 px) covering the resin-side fracture surface: the fine diagonal striae field and the dense dark speckled band at the upper-left (≈500–750, 400–570), which show the mottled, pit-rich morphology of residual resin. The smooth, uniform grey band around the lower and left rim inside B was excluded from S because it lacks the striae/pit texture of the resin fracture surface. Within S, pixels with grey value ≤114 (the elongated dark pits, dark linear striae and the dark speckle band) were counted as cohesive failure C.",
+    "review_locations": [
+      "Lower part of B between S and the bonding boundary (≈300–1200, 1250–1500 px): smooth grey area excluded from S; verify it is not resin with sparse dark marks",
+      "Dense dark speckle band at upper-left (≈450–800, 380–580 px): confirm dark speckles are residual resin/pits and not contamination",
+      "Right-side step and depression near (≈1300–1400, 650–950 px): boundary fit there is less certain"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"010\", \"cylinder\": \"02\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"010_02.png\", \"analysis_image\": \"010_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 1266665, \"visible_pixels\": 1266665, \"dark_pixels\": 311554, \"dark_percent\": 24.596401, \"cohesive_area_ratio_percent\": 24.596401, \"label\": 1, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": null, \"expanded_percent\": null}, \"roi_rationale\": \"B was fitted as a circle (centre ≈870,890 px, r ≈635 px) to the dark inner bonding boundary: the strongly visible dark arc from the upper-left (≈480,400) over the top of the button (≈870,280) to the right side (≈1350,590), supported by the left dark edge (≈280,850) and the lower boundary arc (≈750,1470). The whole button lies inside the 1536×1536 frame, so no area is missing (N(V)=N(B)). Search area S is an ellipse (centre ≈840,770 px) covering the resin-side fracture surface: the fine diagonal striae field and the dense dark speckled band at the upper-left (≈500–750, 400–570), which show the mottled, pit-rich morphology of residual resin. The smooth, uniform grey band around the lower and left rim inside B was excluded from S because it lacks the striae/pit texture of the resin fracture surface. Within S, pixels with grey value ≤114 (the elongated dark pits, dark linear striae and the dark speckle band) were counted as cohesive failure C.\", \"review_locations\": [\"Lower part of B between S and the bonding boundary (≈300–1200, 1250–1500 px): smooth grey area excluded from S; verify it is not resin with sparse dark marks\", \"Dense dark speckle band at upper-left (≈450–800, 380–580 px): confirm dark speckles are residual resin/pits and not contamination\", \"Right-side step and depression near (≈1300–1400, 650–950 px): boundary fit there is less certain\"]}",
+  "analysis_dir": "results/few-shot/010_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 870.0,
+          "cy": 890.0,
+          "r": 635.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 840.0,
+            "cy": 770.0,
+            "rx": 575.0,
+            "ry": 480.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Boundary fitted to the dark inner bonding arc visible from upper-left (≈480,400) over the top (≈870,280) to the right side (≈1350,590), with the lower-left dark edge (≈280,850) and the lower boundary arc (≈750,1470) used as supporting arcs. The whole button appears within the 1536×1536 frame; no missing area."
+      },
+      "result": {
+        "analysis_image": "010_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1266665,
+        "visible_pixels": 1266665,
+        "missing_pixels": 0,
+        "search_pixels": 866382,
+        "conflict_pixels": 0,
+        "dark_pixels": 311554,
+        "dark_percent": 24.596401,
+        "cohesive_area_ratio_percent": 24.596401,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

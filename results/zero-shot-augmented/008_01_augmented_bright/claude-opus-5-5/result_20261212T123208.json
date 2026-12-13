@@ -1,0 +1,234 @@
+{
+  "image": "008_01_augmented_bright.png",
+  "model": "claude-opus-5-5",
+  "variant": "zero-shot-augmented",
+  "example_images": [],
+  "started_at": "2026-12-12T12:32:08",
+  "elapsed_s": 29.296316667008796,
+  "requests": 2,
+  "input_tokens": 24406,
+  "output_tokens": 1911,
+  "result": {
+    "sample": "008",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "008_01_augmented_bright.png",
+    "analysis_image": "008_01_augmented_bright/claude-opus-5-5/overlay.png",
+    "circle_pixels": 885211,
+    "visible_pixels": 885211,
+    "dark_pixels": 96922,
+    "dark_percent": 10.949028,
+    "cohesive_area_ratio_percent": 10.949028,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "B is an ellipse (centre 860,830; rx 505, ry 558). It was fitted to four arcs of the inner rim: the dark rim arc at the upper right (x 1100–1365), the top edge (y≈268), the bottom edge (y≈1390) and the faint arc on the left (x≈355). The large outer circle was excluded. The whole button is inside the image, so no area is missing and V = B. S is a polygon that follows the textured fracture surface inside B. It leaves out the smooth band between the jagged fracture edge and the rim on the left, lower-left and lower-right sides. No numeric reference-patch coordinates or grey values were recorded. By eye, the darker residual-resin candidates are the dense dark speckle near the top edge (about x 600–1000, y 300–400) and the upper-right quadrant (about x 1000–1300, y 450–700). The brighter, more uniform surface of the lower half (about x 600–1100, y 1000–1300) is the exposed-zirconia candidate. Within S, the fixed threshold of 114 was applied; T was not adjusted for this brightness-augmented image. No conflicting regions were defined, so the conservative and expanded ratios were not calculated.",
+    "review_locations": [
+      "Dark rim lines and the debris fragment counted at the left edge (x≈410–500, y≈850–900) may be shadow from edge relief rather than residual resin",
+      "Dark linear rim along the lower-left boundary (x≈470–900, y≈1250–1390)",
+      "Dense dark speckle in the upper-right quadrant (x≈1000–1300, y≈450–700) and along the top edge (y≈290–400)",
+      "Brightness-augmented image: the 114 threshold was applied without correction, so the dark fraction may be underestimated compared with the original TIFF",
+      "Position of the fitted ellipse on the left side, where the rim is faint (x≈355–420)"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"008\",\"cylinder\":\"01\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"008_01_augmented_bright.png\",\"analysis_image\":\"008_01_augmented_bright/claude-opus-5-5/overlay.png\",\"circle_pixels\":885211,\"visible_pixels\":885211,\"dark_pixels\":96922,\"dark_percent\":10.949028,\"cohesive_area_ratio_percent\":10.949028,\"label\":1,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":null,\"expanded_percent\":null},\"roi_rationale\":\"B is an ellipse (centre 860,830; rx 505, ry 558). It was fitted to four arcs of the inner rim: the dark rim arc at the upper right (x 1100–1365), the top edge (y≈268), the bottom edge (y≈1390) and the faint arc on the left (x≈355). The large outer circle was excluded. The whole button is inside the image, so no area is missing and V = B. S is a polygon that follows the textured fracture surface inside B. It leaves out the smooth band between the jagged fracture edge and the rim on the left, lower-left and lower-right sides. No numeric reference-patch coordinates or grey values were recorded. By eye, the darker residual-resin candidates are the dense dark speckle near the top edge (about x 600–1000, y 300–400) and the upper-right quadrant (about x 1000–1300, y 450–700). The brighter, more uniform surface of the lower half (about x 600–1100, y 1000–1300) is the exposed-zirconia candidate. Within S, the fixed threshold of 114 was applied; T was not adjusted for this brightness-augmented image. No conflicting regions were defined, so the conservative and expanded ratios were not calculated.\",\"review_locations\":[\"Dark rim lines and the debris fragment counted at the left edge (x≈410–500, y≈850–900) may be shadow from edge relief rather than residual resin\",\"Dark linear rim along the lower-left boundary (x≈470–900, y≈1250–1390)\",\"Dense dark speckle in the upper-right quadrant (x≈1000–1300, y≈450–700) and along the top edge (y≈290–400)\",\"Brightness-augmented image: the 114 threshold was applied without correction, so the dark fraction may be underestimated compared with the original TIFF\",\"Position of the fitted ellipse on the left side, where the rim is faint (x≈355–420)\"]}",
+  "analysis_dir": "results/zero-shot-augmented/008_01_augmented_bright/claude-opus-5-5",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 860.0,
+          "cy": 830.0,
+          "rx": 505.0,
+          "ry": 558.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                600.0,
+                345.0
+              ],
+              [
+                700.0,
+                310.0
+              ],
+              [
+                910.0,
+                268.0
+              ],
+              [
+                1040.0,
+                295.0
+              ],
+              [
+                1100.0,
+                318.0
+              ],
+              [
+                1220.0,
+                410.0
+              ],
+              [
+                1290.0,
+                520.0
+              ],
+              [
+                1340.0,
+                620.0
+              ],
+              [
+                1360.0,
+                780.0
+              ],
+              [
+                1340.0,
+                880.0
+              ],
+              [
+                1310.0,
+                1000.0
+              ],
+              [
+                1270.0,
+                1060.0
+              ],
+              [
+                1240.0,
+                1120.0
+              ],
+              [
+                1235.0,
+                1225.0
+              ],
+              [
+                1195.0,
+                1220.0
+              ],
+              [
+                1170.0,
+                1290.0
+              ],
+              [
+                1100.0,
+                1330.0
+              ],
+              [
+                1010.0,
+                1370.0
+              ],
+              [
+                920.0,
+                1385.0
+              ],
+              [
+                830.0,
+                1370.0
+              ],
+              [
+                700.0,
+                1335.0
+              ],
+              [
+                600.0,
+                1300.0
+              ],
+              [
+                520.0,
+                1230.0
+              ],
+              [
+                470.0,
+                1140.0
+              ],
+              [
+                430.0,
+                1050.0
+              ],
+              [
+                410.0,
+                980.0
+              ],
+              [
+                430.0,
+                920.0
+              ],
+              [
+                415.0,
+                860.0
+              ],
+              [
+                370.0,
+                800.0
+              ],
+              [
+                360.0,
+                740.0
+              ],
+              [
+                390.0,
+                640.0
+              ],
+              [
+                420.0,
+                560.0
+              ],
+              [
+                470.0,
+                470.0
+              ],
+              [
+                540.0,
+                400.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Ellipse fitted to the dark rim arcs at the upper right (x 1100-1365), top (y~268) and bottom (y~1390), plus the left faint arc near x~355."
+      },
+      "result": {
+        "analysis_image": "008_01_augmented_bright/claude-opus-5-5/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 885211,
+        "visible_pixels": 885211,
+        "missing_pixels": 0,
+        "search_pixels": 844722,
+        "conflict_pixels": 0,
+        "dark_pixels": 96922,
+        "dark_percent": 10.949028,
+        "cohesive_area_ratio_percent": 10.949028,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

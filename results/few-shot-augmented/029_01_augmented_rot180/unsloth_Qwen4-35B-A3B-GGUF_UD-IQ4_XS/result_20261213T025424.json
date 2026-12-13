@@ -1,0 +1,207 @@
+{
+  "image": "029_01_augmented_rot180.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "few-shot-augmented",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-13T02:54:24",
+  "elapsed_s": 135.27623800000038,
+  "requests": 5,
+  "input_tokens": 113865,
+  "output_tokens": 5754,
+  "result": {
+    "sample": "029",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "029_01_augmented_rot180.png",
+    "analysis_image": "029_01_augmented_rot180/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1020677,
+    "visible_pixels": 1020677,
+    "dark_pixels": 72963,
+    "dark_percent": 7.148491,
+    "cohesive_area_ratio_percent": 7.148491,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "The total bonded area B was fitted as an ellipse to the four observable arcs of the small inner resin button (top edge ~y15 at x600, right edge ~x1390 at y380, bottom textured edge ~y1130 at x800, left edge ~x270 at y450); the large smooth outer circle reaching ~y1250 was excluded. Within B, the central region shows the speckled residual-resin texture: numerous small dark elongated pits/voids on a mid-grey matrix, with brighter smooth margins at the button periphery and a smooth bright ring outside the button edge. The search area S (ellipse centred ~[770,705], rx 470, ry 415) was chosen to cover this speckled resin-candidate region, including the dense dark wedge at the lower centre (x650-1050, y880-1120) and the dark speckled band on the left (x300-500, y550-850). Reference patches: residual-resin candidate matrix brightness ~140-160 with embedded pits ~40-100; exposed/smooth surface candidates ~150-175 uniform. Within S, pixels with grey value <=114 were counted as cohesive failure. No region gave conflicting evidence about resin presence, so no conflict masks were set. The whole bonded surface is visible within the frame, so the whole-surface formula was used.",
+    "review_locations": [
+      "Lower-centre dark wedge at x650-1050, y880-1120 (dense dark speckles, highest cohesive contribution)",
+      "Left dark speckled band x300-500, y550-850 near the boundary (partially outside S; verify no resin remains there)",
+      "Smooth bright ring at the button bottom between y~1130 and the outer circle at y~1250 (assumed outside the inner bonded boundary; confirm it is not residual resin flange)"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"029\", \"cylinder\": \"01\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"029_01_augmented_rot180.png\", \"analysis_image\": \"029_01_augmented_rot180/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 1020677, \"visible_pixels\": 1020677, \"dark_pixels\": 72963, \"dark_percent\": 7.148491, \"cohesive_area_ratio_percent\": 7.148491, \"label\": 1, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": null, \"expanded_percent\": null}, \"roi_rationale\": \"The total bonded area B was fitted as an ellipse to the four observable arcs of the small inner resin button (top edge ~y15 at x600, right edge ~x1390 at y380, bottom textured edge ~y1130 at x800, left edge ~x270 at y450); the large smooth outer circle reaching ~y1250 was excluded. Within B, the central region shows the speckled residual-resin texture: numerous small dark elongated pits/voids on a mid-grey matrix, with brighter smooth margins at the button periphery and a smooth bright ring outside the button edge. The search area S (ellipse centred ~[770,705], rx 470, ry 415) was chosen to cover this speckled resin-candidate region, including the dense dark wedge at the lower centre (x650-1050, y880-1120) and the dark speckled band on the left (x300-500, y550-850). Reference patches: residual-resin candidate matrix brightness ~140-160 with embedded pits ~40-100; exposed/smooth surface candidates ~150-175 uniform. Within S, pixels with grey value <=114 were counted as cohesive failure. No region gave conflicting evidence about resin presence, so no conflict masks were set. The whole bonded surface is visible within the frame, so the whole-surface formula was used.\", \"review_locations\": [\"Lower-centre dark wedge at x650-1050, y880-1120 (dense dark speckles, highest cohesive contribution)\", \"Left dark speckled band x300-500, y550-850 near the boundary (partially outside S; verify no resin remains there)\", \"Smooth bright ring at the button bottom between y~1130 and the outer circle at y~1250 (assumed outside the inner bonded boundary; confirm it is not residual resin flange)\"]}",
+  "analysis_dir": "results/few-shot-augmented/029_01_augmented_rot180/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 840.0,
+          "cy": 590.0,
+          "rx": 580.0,
+          "ry": 560.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 780.0,
+            "cy": 700.0,
+            "rx": 450.0,
+            "ry": 420.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Fitted to visible inner-button arcs: upper arc near y=20 at x=600, left arc near x=270 at y=450, lower arc near y=1130 at x=750, right arc near x=1390 at y=380. Large outer circle excluded."
+      },
+      "result": {
+        "analysis_image": "029_01_augmented_rot180/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1020353,
+        "visible_pixels": 1020353,
+        "missing_pixels": 0,
+        "search_pixels": 593693,
+        "conflict_pixels": 0,
+        "dark_pixels": 67672,
+        "dark_percent": 6.632215,
+        "cohesive_area_ratio_percent": 6.632215,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 830.0,
+          "cy": 580.0,
+          "rx": 570.0,
+          "ry": 570.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 770.0,
+            "cy": 705.0,
+            "rx": 470.0,
+            "ry": 415.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Refined fit to inner-button arcs: top edge y~15 at x~600, right edge x~1390 at y~380, bottom textured edge y~1130 at x~800 (dark speckled band), left edge x~270 at y~450. The smooth large outer circle (arc reaching y~1250 at bottom) is excluded."
+      },
+      "result": {
+        "analysis_image": "029_01_augmented_rot180/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1020677,
+        "visible_pixels": 1020677,
+        "missing_pixels": 0,
+        "search_pixels": 611975,
+        "conflict_pixels": 0,
+        "dark_pixels": 72963,
+        "dark_percent": 7.148491,
+        "cohesive_area_ratio_percent": 7.148491,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 3,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 830.0,
+          "cy": 580.0,
+          "rx": 570.0,
+          "ry": 570.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 770.0,
+            "cy": 705.0,
+            "rx": 470.0,
+            "ry": 415.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Final fit to inner-button arcs: top edge y~15 at x~600, right edge x~1390 at y~380, bottom textured edge y~1130 at x~800, left edge x~270 at y~450. Large smooth outer circle excluded. Whole bonded surface visible inside the frame; no missing area."
+      },
+      "result": {
+        "analysis_image": "029_01_augmented_rot180/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1020677,
+        "visible_pixels": 1020677,
+        "missing_pixels": 0,
+        "search_pixels": 611975,
+        "conflict_pixels": 0,
+        "dark_pixels": 72963,
+        "dark_percent": 7.148491,
+        "cohesive_area_ratio_percent": 7.148491,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

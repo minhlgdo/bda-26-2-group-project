@@ -1,0 +1,100 @@
+{
+  "image": "026_02.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "few-shot",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-12T00:47:09",
+  "elapsed_s": 62.074127416999545,
+  "requests": 3,
+  "input_tokens": 57894,
+  "output_tokens": 2368,
+  "result": {
+    "sample": "026",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "026_02.png",
+    "analysis_image": "026_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1149841,
+    "visible_pixels": 1149841,
+    "dark_pixels": 85784,
+    "dark_percent": 7.46051,
+    "cohesive_area_ratio_percent": 7.46051,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "The entire inner bonded surface is visible, so the whole of B was used as the search area S. The boundary of B was fitted to four visible arcs of the inner bonding rim (top ~y=160-200, left ~x=255-300, right ~x=1430-1470, bottom ~y=1340-1400), excluding the outer raised flange ring. Reference patches: the smooth, uniformly bright floor in the upper-left/central zone (grey clearly above 114) was taken as the exposed-zirconia/bright reference; the dark speckles, linear dark marks and band-shaped dark zones in the lower-central (~x=550-1050, y=950-1350) and right (~x=1250-1450, y=450-1100) parts were taken as the dark residual-resin candidates. Because these candidates are dispersed across the whole bonded surface, no sub-region of S was excluded, and the fixed threshold T=114 was applied to every pixel of B: C consists of the scattered dark speckles, the linear dark marks along the left rim, the dark band along the bottom rim, and the dark pitted zones on the right and lower-central surface.",
+    "review_locations": [
+      "Lower-central speckled dark zone around (x≈550-1050, y≈950-1350): dense dark pits adjacent to bright streaks, counted as cohesive failure.",
+      "Right-side dark pitted band around (x≈1250-1450, y≈450-1100): darker texture near the rim, counted as cohesive failure.",
+      "Left rim linear dark marks around (x≈290-360, y≈630-700 and x≈300-340, y≈750-1050): thin dark lines at the bonding boundary, included via the threshold.",
+      "Bottom rim dark band around (x≈650-1050, y≈1330-1390): dark line where residual resin meets the bond edge."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"026\", \"cylinder\": \"02\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"026_02.png\", \"analysis_image\": \"026_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 1149841, \"visible_pixels\": 1149841, \"dark_pixels\": 85784, \"dark_percent\": 7.46051, \"cohesive_area_ratio_percent\": 7.46051, \"label\": 1, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": null, \"expanded_percent\": null}, \"roi_rationale\": \"The entire inner bonded surface is visible, so the whole of B was used as the search area S. The boundary of B was fitted to four visible arcs of the inner bonding rim (top ~y=160-200, left ~x=255-300, right ~x=1430-1470, bottom ~y=1340-1400), excluding the outer raised flange ring. Reference patches: the smooth, uniformly bright floor in the upper-left/central zone (grey clearly above 114) was taken as the exposed-zirconia/bright reference; the dark speckles, linear dark marks and band-shaped dark zones in the lower-central (~x=550-1050, y=950-1350) and right (~x=1250-1450, y=450-1100) parts were taken as the dark residual-resin candidates. Because these candidates are dispersed across the whole bonded surface, no sub-region of S was excluded, and the fixed threshold T=114 was applied to every pixel of B: C consists of the scattered dark speckles, the linear dark marks along the left rim, the dark band along the bottom rim, and the dark pitted zones on the right and lower-central surface.\", \"review_locations\": [\"Lower-central speckled dark zone around (x≈550-1050, y≈950-1350): dense dark pits adjacent to bright streaks, counted as cohesive failure.\", \"Right-side dark pitted band around (x≈1250-1450, y≈450-1100): darker texture near the rim, counted as cohesive failure.\", \"Left rim linear dark marks around (x≈290-360, y≈630-700 and x≈300-340, y≈750-1050): thin dark lines at the bonding boundary, included via the threshold.\", \"Bottom rim dark band around (x≈650-1050, y≈1330-1390): dark line where residual resin meets the bond edge.\"]}",
+  "analysis_dir": "results/few-shot/026_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 870.0,
+          "cy": 785.0,
+          "r": 605.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 870.0,
+            "cy": 785.0,
+            "r": 605.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Boundary fitted to visible inner bonding rim arcs: top arc (~y=160-200), left arc (~x=255-300), right arc (~x=1430-1470) and bottom arc (~y=1340-1400). Outer raised flange ring excluded."
+      },
+      "result": {
+        "analysis_image": "026_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1149841,
+        "visible_pixels": 1149841,
+        "missing_pixels": 0,
+        "search_pixels": 1149841,
+        "conflict_pixels": 0,
+        "dark_pixels": 85784,
+        "dark_percent": 7.46051,
+        "cohesive_area_ratio_percent": 7.46051,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

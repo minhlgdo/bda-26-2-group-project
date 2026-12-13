@@ -1,0 +1,206 @@
+{
+  "image": "020_04.png",
+  "model": "claude-opus-5-5",
+  "variant": "few-shot",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-12T11:31:48",
+  "elapsed_s": 85.32891529200424,
+  "requests": 2,
+  "input_tokens": 52137,
+  "output_tokens": 1791,
+  "result": {
+    "sample": "020",
+    "cylinder": "04",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "020_04.png",
+    "analysis_image": "020_04/claude-opus-5-5/overlay.png",
+    "circle_pixels": 1082727,
+    "visible_pixels": 1082727,
+    "dark_pixels": 103505,
+    "dark_percent": 9.559658,
+    "cohesive_area_ratio_percent": 9.559658,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "I fitted B as an ellipse with centre (800, 915) and semi-axes 565 × 610 px. The fit used four arcs of the inner fracture edge: the left arc at x≈235 (y 700–1100), the bottom arc at y≈1525, the serrated right edge at x≈1365 and the top arc at y≈305. It excludes the outer fringe of resin flash. The whole of B lies inside the image, so V = B. For the residual-resin reference patch I used the dark, rough area at the top centre (around x 700–1000, y 380–600), which has fragmented flakes and many dark pits. For the exposed-zirconia reference patch I used the smooth, brighter, finely striated surface in the lower half (around x 600–1100, y 1000–1400). I did not measure the patch grey values numerically, so this choice rests on visual brightness and texture only. S is the upper region with the darker, rougher texture: the left-upper quadrant, the top-centre debris zone and the right band of debris at y≈620–800. I left out the smoother, brighter tongue at about x 1020–1200, y 480–640. Within S, only pixels with a grey value of 114 or less were counted as C.",
+    "review_locations": [
+      "Boundary between S and the smooth surface along x≈830–880, y 640–880 (edge of the dark, pitted area next to the striated bright area)",
+      "Smooth tongue at x≈1020–1200, y≈480–640, excluded from S",
+      "Large flake or particle at x≈1190–1280, y≈560–640 and the particle at x≈1290–1340, y≈690–730 on the right edge (shadowing and dark edges)",
+      "Left inner edge, x≈240–300, y 600–900 (dark lines along the boundary)",
+      "Ellipse fit along the irregular serrated right edge, x≈1340–1370"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"020\",\"cylinder\":\"04\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"020_04.png\",\"analysis_image\":\"020_04/claude-opus-5-5/overlay.png\",\"circle_pixels\":1082727,\"visible_pixels\":1082727,\"dark_pixels\":103505,\"dark_percent\":9.559658,\"cohesive_area_ratio_percent\":9.559658,\"label\":1,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":null,\"expanded_percent\":null},\"roi_rationale\":\"I fitted B as an ellipse with centre (800, 915) and semi-axes 565 × 610 px. The fit used four arcs of the inner fracture edge: the left arc at x≈235 (y 700–1100), the bottom arc at y≈1525, the serrated right edge at x≈1365 and the top arc at y≈305. It excludes the outer fringe of resin flash. The whole of B lies inside the image, so V = B. For the residual-resin reference patch I used the dark, rough area at the top centre (around x 700–1000, y 380–600), which has fragmented flakes and many dark pits. For the exposed-zirconia reference patch I used the smooth, brighter, finely striated surface in the lower half (around x 600–1100, y 1000–1400). I did not measure the patch grey values numerically, so this choice rests on visual brightness and texture only. S is the upper region with the darker, rougher texture: the left-upper quadrant, the top-centre debris zone and the right band of debris at y≈620–800. I left out the smoother, brighter tongue at about x 1020–1200, y 480–640. Within S, only pixels with a grey value of 114 or less were counted as C.\",\"review_locations\":[\"Boundary between S and the smooth surface along x≈830–880, y 640–880 (edge of the dark, pitted area next to the striated bright area)\",\"Smooth tongue at x≈1020–1200, y≈480–640, excluded from S\",\"Large flake or particle at x≈1190–1280, y≈560–640 and the particle at x≈1290–1340, y≈690–730 on the right edge (shadowing and dark edges)\",\"Left inner edge, x≈240–300, y 600–900 (dark lines along the boundary)\",\"Ellipse fit along the irregular serrated right edge, x≈1340–1370\"]}",
+  "analysis_dir": "results/few-shot/020_04/claude-opus-5-5",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 800.0,
+          "cy": 915.0,
+          "rx": 565.0,
+          "ry": 610.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                260.0,
+                600.0
+              ],
+              [
+                330.0,
+                480.0
+              ],
+              [
+                440.0,
+                390.0
+              ],
+              [
+                600.0,
+                320.0
+              ],
+              [
+                800.0,
+                300.0
+              ],
+              [
+                1000.0,
+                330.0
+              ],
+              [
+                1150.0,
+                420.0
+              ],
+              [
+                1200.0,
+                470.0
+              ],
+              [
+                1050.0,
+                480.0
+              ],
+              [
+                1000.0,
+                560.0
+              ],
+              [
+                1050.0,
+                640.0
+              ],
+              [
+                1150.0,
+                620.0
+              ],
+              [
+                1260.0,
+                560.0
+              ],
+              [
+                1330.0,
+                680.0
+              ],
+              [
+                1355.0,
+                800.0
+              ],
+              [
+                1250.0,
+                800.0
+              ],
+              [
+                1100.0,
+                750.0
+              ],
+              [
+                950.0,
+                650.0
+              ],
+              [
+                880.0,
+                640.0
+              ],
+              [
+                840.0,
+                720.0
+              ],
+              [
+                820.0,
+                820.0
+              ],
+              [
+                700.0,
+                880.0
+              ],
+              [
+                500.0,
+                900.0
+              ],
+              [
+                300.0,
+                900.0
+              ],
+              [
+                245.0,
+                850.0
+              ],
+              [
+                240.0,
+                700.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Ellipse fitted to the inner fracture edge arcs: left edge (x~235, y 700-1100), bottom arc (y~1525), right serrated edge (x~1365), top arc (y~305)."
+      },
+      "result": {
+        "analysis_image": "020_04/claude-opus-5-5/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1082727,
+        "visible_pixels": 1082727,
+        "missing_pixels": 0,
+        "search_pixels": 396455,
+        "conflict_pixels": 0,
+        "dark_pixels": 103505,
+        "dark_percent": 9.559658,
+        "cohesive_area_ratio_percent": 9.559658,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

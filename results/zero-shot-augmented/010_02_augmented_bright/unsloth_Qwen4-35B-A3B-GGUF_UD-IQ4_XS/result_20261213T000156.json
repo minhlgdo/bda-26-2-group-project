@@ -1,0 +1,122 @@
+{
+  "image": "010_02_augmented_bright.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "zero-shot-augmented",
+  "example_images": [],
+  "started_at": "2026-12-13T00:01:56",
+  "elapsed_s": 88.05017799999996,
+  "requests": 3,
+  "input_tokens": 27743,
+  "output_tokens": 3814,
+  "result": {
+    "sample": "010",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "010_02_augmented_bright.png",
+    "analysis_image": "010_02_augmented_bright/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1276227,
+    "visible_pixels": 1273698,
+    "dark_pixels": 111495,
+    "dark_percent": 8.753645,
+    "cohesive_area_ratio_percent": 8.753645,
+    "label": 1,
+    "calculation_method": "estimated from visible-area ratio",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": 0.198162,
+    "occlusion_location": "Bottom edge of the PNG only: the fitted bonding boundary continues a short distance below the image (magenta band, ~0.2% of B). A saturated/charging-bright region in the upper-left corner partially overlaps B but the specimen surface there is at least partly visible.",
+    "reading_variation": {
+      "conservative_percent": 8.478462,
+      "expanded_percent": 9.137802
+    },
+    "roi_rationale": "The fracture surface inside the inner bonding boundary shows a uniform mid-grey residual-resin matrix (reference patch at ~(850, 800), grey ~150-180 in this brightness-augmented image) with darker fine speckles, dark elongated voids/cracks and dark band-like areas along the rim. Since both residual-resin candidates and dark failure features are dark relative to the zirconia/bright matrix contrast, the search area S was set as an ellipse just inside the bonded boundary (ex ~40 px margin) so that all dark linear, band-shaped and speckled areas within the bonded surface were thresholded at T=114. The orange conflict region marks the upper-left sector where the saturated/charging-bright band crosses the boundary; it is excluded in the conservative reading and included in the expanded reading.",
+    "review_locations": [
+      "Upper-left sector (x~330-650, y~290-500) where the white saturated/charging region meets the bonding boundary - confirm whether residual resin is visible there (conservative vs expanded reading)",
+      "Dark rim band along the top (x~500-1150, y~270-360) - verify whether the dark cracked rim belongs to the bonded interface or is outside B",
+      "Notch/chip on the right boundary (x~1300-1450, y~950-1100) - confirm classification of the dark crack cluster there",
+      "Bottom edge of the image (magenta band) - small cropped continuation of B"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"010\", \"cylinder\": \"02\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"010_02_augmented_bright.png\", \"analysis_image\": \"010_02_augmented_bright/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 1276227, \"visible_pixels\": 1273698, \"dark_pixels\": 111495, \"dark_percent\": 8.753645, \"cohesive_area_ratio_percent\": 8.753645, \"label\": 1, \"calculation_method\": \"estimated from visible-area ratio\", \"threshold_T\": 114, \"occlusion_ratio_percent\": 0.198162, \"occlusion_location\": \"Bottom edge of the PNG only: the fitted bonding boundary continues a short distance below the image (magenta band, ~0.2% of B). A saturated/charging-bright region in the upper-left corner partially overlaps B but the specimen surface there is at least partly visible.\", \"reading_variation\": {\"conservative_percent\": 8.478462, \"expanded_percent\": 9.137802}, \"roi_rationale\": \"The fracture surface inside the inner bonding boundary shows a uniform mid-grey residual-resin matrix (reference patch at ~(850, 800), grey ~150-180 in this brightness-augmented image) with darker fine speckles, dark elongated voids/cracks and dark band-like areas along the rim. Since both residual-resin candidates and dark failure features are dark relative to the zirconia/bright matrix contrast, the search area S was set as an ellipse just inside the bonded boundary (ex ~40 px margin) so that all dark linear, band-shaped and speckled areas within the bonded surface were thresholded at T=114. The orange conflict region marks the upper-left sector where the saturated/charging-bright band crosses the boundary; it is excluded in the conservative reading and included in the expanded reading.\", \"review_locations\": [\"Upper-left sector (x~330-650, y~290-500) where the white saturated/charging region meets the bonding boundary - confirm whether residual resin is visible there (conservative vs expanded reading)\", \"Dark rim band along the top (x~500-1150, y~270-360) - verify whether the dark cracked rim belongs to the bonded interface or is outside B\", \"Notch/chip on the right boundary (x~1300-1450, y~950-1100) - confirm classification of the dark crack cluster there\", \"Bottom edge of the image (magenta band) - small cropped continuation of B\"]\n}",
+  "analysis_dir": "results/zero-shot-augmented/010_02_augmented_bright/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 830.0,
+          "cy": 900.0,
+          "rx": 625.0,
+          "ry": 650.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 830.0,
+            "cy": 910.0,
+            "rx": 585.0,
+            "ry": 610.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                330.0,
+                350.0
+              ],
+              [
+                620.0,
+                290.0
+              ],
+              [
+                645.0,
+                480.0
+              ],
+              [
+                350.0,
+                505.0
+              ]
+            ]
+          }
+        ],
+        "boundary_note": "Ellipse fitted to the visible inner bonding arcs: dark rim arc along the top (x~480-1150, y~270-400), the right-side arc (x~1400-1460, y~500-950) and the lower-left arc (x~230-330, y~950-1250); the bottom of the button continues beyond the image edge (missing area M)."
+      },
+      "result": {
+        "analysis_image": "010_02_augmented_bright/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1276227,
+        "visible_pixels": 1273698,
+        "missing_pixels": 2529,
+        "search_pixels": 1121015,
+        "conflict_pixels": 36697,
+        "dark_pixels": 111495,
+        "dark_percent": 8.753645,
+        "cohesive_area_ratio_percent": 8.753645,
+        "label": 1,
+        "calculation_method": "estimated from visible-area ratio",
+        "occlusion_ratio_percent": 0.198162,
+        "reading_variation": {
+          "conservative_percent": 8.478462,
+          "expanded_percent": 9.137802
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

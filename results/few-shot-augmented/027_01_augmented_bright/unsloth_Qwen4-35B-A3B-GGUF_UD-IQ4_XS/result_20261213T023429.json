@@ -1,0 +1,101 @@
+{
+  "image": "027_01_augmented_bright.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "few-shot-augmented",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-13T02:34:29",
+  "elapsed_s": 76.77944216700052,
+  "requests": 3,
+  "input_tokens": 56882,
+  "output_tokens": 3119,
+  "result": {
+    "sample": "027",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "027_01_augmented_bright.png",
+    "analysis_image": "027_01_augmented_bright/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1130189,
+    "visible_pixels": 1130189,
+    "dark_pixels": 48520,
+    "dark_percent": 4.293087,
+    "cohesive_area_ratio_percent": 4.293087,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "B was fitted as an ellipse to the full visible outline of the resin button (top rim arc near y≈240-330, left edge near x≈175, right edge near x≈1345, bottom lobe near y≈1460); the smooth peripheral rim band belongs to the button and its inner specimen surface is fully visible, so no missing area M. Reference patches: the bright striped terrace area at upper left of the button interior (grey ≳150, exposed-zirconia candidate) and the dense dark-pitted band at the upper-right interior (grey well below 114, residual-resin candidate). The search area S was therefore taken as a circle centred on the mottled mid-surface (cx=810, cy=820, r=430) that contains the intermediate-brightness residual-resin candidates and the dark speckles/band-shaped dark areas adjacent to the bright terraces, while excluding the smooth bright terrace field and the flat lower-left lobe.",
+    "review_locations": [
+      "Upper-right pitted zone near (950-1200, 400-900) where the dark band meets the bright terrace edge",
+      "Boundary between the bright striped terrace field and the mottled central band near (500-900, 550-750)",
+      "Lower-right crack line near (1100-1250, 950-1250) adjacent to dark linear features"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"027\", \"cylinder\": \"01\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"027_01_augmented_bright.png\", \"analysis_image\": \"027_01_augmented_bright/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 1130189, \"visible_pixels\": 1130189, \"dark_pixels\": 48520, \"dark_percent\": 4.293087, \"cohesive_area_ratio_percent\": 4.293087, \"label\": 1, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": null, \"expanded_percent\": null}, \"roi_rationale\": \"B was fitted as an ellipse to the full visible outline of the resin button (top rim arc near y≈240-330, left edge near x≈175, right edge near x≈1345, bottom lobe near y≈1460); the smooth peripheral rim band belongs to the button and its inner specimen surface is fully visible, so no missing area M. Reference patches: the bright striped terrace area at upper left of the button interior (grey ≳150, exposed-zirconia candidate) and the dense dark-pitted band at the upper-right interior (grey well below 114, residual-resin candidate). The search area S was therefore taken as a circle centred on the mottled mid-surface (cx=810, cy=820, r=430) that contains the intermediate-brightness residual-resin candidates and the dark speckles/band-shaped dark areas adjacent to the bright terraces, while excluding the smooth bright terrace field and the flat lower-left lobe.\", \"review_locations\": [\"Upper-right pitted zone near (950-1200, 400-900) where the dark band meets the bright terrace edge\", \"Boundary between the bright striped terrace field and the mottled central band near (500-900, 550-750)\", \"Lower-right crack line near (1100-1250, 950-1250) adjacent to dark linear features\"]}",
+  "analysis_dir": "results/few-shot-augmented/027_01_augmented_bright/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 760.0,
+          "cy": 850.0,
+          "rx": 585.0,
+          "ry": 615.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 810.0,
+            "cy": 820.0,
+            "r": 430.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "027_01_augmented_bright/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1130189,
+        "visible_pixels": 1130189,
+        "missing_pixels": 0,
+        "search_pixels": 580833,
+        "conflict_pixels": 0,
+        "dark_pixels": 48520,
+        "dark_percent": 4.293087,
+        "cohesive_area_ratio_percent": 4.293087,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

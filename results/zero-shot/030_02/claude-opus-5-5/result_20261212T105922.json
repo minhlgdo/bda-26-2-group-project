@@ -1,0 +1,101 @@
+{
+  "image": "030_02.png",
+  "model": "claude-opus-5-5",
+  "variant": "zero-shot",
+  "example_images": [],
+  "started_at": "2026-12-12T10:59:22",
+  "elapsed_s": 28.50851133299875,
+  "requests": 2,
+  "input_tokens": 23870,
+  "output_tokens": 1428,
+  "result": {
+    "sample": "030",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "030_02.png",
+    "analysis_image": "030_02/claude-opus-5-5/overlay.png",
+    "circle_pixels": 731259,
+    "visible_pixels": 731259,
+    "dark_pixels": 43345,
+    "dark_percent": 5.927448,
+    "cohesive_area_ratio_percent": 5.927448,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "B is an ellipse (centre 852,910; rx 478, ry 487) fitted to the inner bonding ring. The ring is fully visible: left edge about x 375, right about x 1330, top about y 425, bottom about y 1395. The large outer circle and the flash band between the two circles are left out. Nothing was cropped off, so V equals B. No reference patches were measured and no brightness values were recorded for them. From visual inspection only, the upper half of the disc has a darker, streaky texture and the lower half is lighter and more uniform. Neither area showed a clear dark-versus-bright split between resin and zirconia, so S was set to almost the whole inner disc (an ellipse inset by about 8 px, to keep the dark boundary line out). Within S, C is all pixels with grey value 114 or less. C is mostly thin linear dark marks and small dark spots in the upper streaky half, plus a band-shaped dark area along the inner edge of the curved strip at the upper left. No region was marked as a conflict, so there is no conservative or expanded value. The whole surface is visible, so the whole-surface formula was used. No bonded area was given, so cohesive_area_mm2 is null.",
+    "review_locations": [
+      "Band-shaped dark area along the curved strip near the upper-left edge (x 390-560, y 540-830): check whether it is residual resin or a dark line at the edge of the strip",
+      "Dark linear area along the bottom boundary (x 760-950, y 1370-1395), next to the boundary line",
+      "Upper streaky half of the disc (y 450-1000): check whether its slightly darker grey is residual resin that falls just above T = 114",
+      "Light lower half of the disc (y 1050-1380): check whether it is exposed zirconia or a thin resin film",
+      "Search area set close to the whole disc without measured reference patches: a person should confirm this choice"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"030\",\"cylinder\":\"02\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"030_02.png\",\"analysis_image\":\"030_02/claude-opus-5-5/overlay.png\",\"circle_pixels\":731259,\"visible_pixels\":731259,\"dark_pixels\":43345,\"dark_percent\":5.927448,\"cohesive_area_ratio_percent\":5.927448,\"label\":1,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":null,\"expanded_percent\":null},\"roi_rationale\":\"B is an ellipse (centre 852,910; rx 478, ry 487) fitted to the inner bonding ring. The ring is fully visible: left edge about x 375, right about x 1330, top about y 425, bottom about y 1395. The large outer circle and the flash band between the two circles are left out. Nothing was cropped off, so V equals B. No reference patches were measured and no brightness values were recorded for them. From visual inspection only, the upper half of the disc has a darker, streaky texture and the lower half is lighter and more uniform. Neither area showed a clear dark-versus-bright split between resin and zirconia, so S was set to almost the whole inner disc (an ellipse inset by about 8 px, to keep the dark boundary line out). Within S, C is all pixels with grey value 114 or less. C is mostly thin linear dark marks and small dark spots in the upper streaky half, plus a band-shaped dark area along the inner edge of the curved strip at the upper left. No region was marked as a conflict, so there is no conservative or expanded value. The whole surface is visible, so the whole-surface formula was used. No bonded area was given, so cohesive_area_mm2 is null.\",\"review_locations\":[\"Band-shaped dark area along the curved strip near the upper-left edge (x 390-560, y 540-830): check whether it is residual resin or a dark line at the edge of the strip\",\"Dark linear area along the bottom boundary (x 760-950, y 1370-1395), next to the boundary line\",\"Upper streaky half of the disc (y 450-1000): check whether its slightly darker grey is residual resin that falls just above T = 114\",\"Light lower half of the disc (y 1050-1380): check whether it is exposed zirconia or a thin resin film\",\"Search area set close to the whole disc without measured reference patches: a person should confirm this choice\"]}",
+  "analysis_dir": "results/zero-shot/030_02/claude-opus-5-5",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 852.0,
+          "cy": 910.0,
+          "rx": 478.0,
+          "ry": 487.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 852.0,
+            "cy": 910.0,
+            "rx": 470.0,
+            "ry": 479.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Inner boundary fully visible; ellipse fitted to the inner ring arcs (left ~375, right ~1330, top ~425, bottom ~1395)."
+      },
+      "result": {
+        "analysis_image": "030_02/claude-opus-5-5/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 731259,
+        "visible_pixels": 731259,
+        "missing_pixels": 0,
+        "search_pixels": 707223,
+        "conflict_pixels": 0,
+        "dark_pixels": 43345,
+        "dark_percent": 5.927448,
+        "cohesive_area_ratio_percent": 5.927448,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

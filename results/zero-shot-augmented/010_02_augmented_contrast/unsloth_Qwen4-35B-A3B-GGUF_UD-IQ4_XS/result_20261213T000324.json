@@ -1,0 +1,204 @@
+{
+  "image": "010_02_augmented_contrast.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "zero-shot-augmented",
+  "example_images": [],
+  "started_at": "2026-12-13T00:03:24",
+  "elapsed_s": 169.22108916600018,
+  "requests": 3,
+  "input_tokens": 38340,
+  "output_tokens": 8046,
+  "result": {
+    "sample": "010",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "010_02_augmented_contrast.png",
+    "analysis_image": "010_02_augmented_contrast/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1376737,
+    "visible_pixels": 1371937,
+    "dark_pixels": 543874,
+    "dark_percent": 39.642782,
+    "cohesive_area_ratio_percent": 39.642782,
+    "label": 2,
+    "calculation_method": "estimated from visible-area ratio",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": 0.34865,
+    "occlusion_location": "Narrow band along the bottom image edge (fitted bonding circle closes just below y=1536 near x≈847); all other parts of B are visible inside the frame.",
+    "reading_variation": {
+      "conservative_percent": 38.536901,
+      "expanded_percent": 39.642782
+    },
+    "roi_rationale": "The inner bonding boundary was fitted to the specimen perimeter arcs (top near (750,240), left edge near (185,900), right side near (1450,620)); a three-point circle (centre (847,895), r=662) is self-consistent with all three arcs. Reference patches: the dark elongated-speck cluster in the upper-left interior (~350-700, 470-730) reads as a residual-resin candidate (clearly darker than the surrounding field), while the uniform mid-grey central field (~800,800) and the brighter band at the right (~1200,700) read as brighter candidate surfaces. Because residual resin occurs both as the dense upper-left cluster and as scattered dark elongated specks/band-shaped dark areas distributed over the whole button face, the search area S was set to the entire bonded area B, with threshold T=114 applied to every pixel; this avoids excluding any legitimately dark cohesive-failure region.",
+    "review_locations": [
+      "Dark irregular patches on the left perimeter (~200-320, 810-1100): flagged as conflicting - they may be edge voids/pull-out rather than cohesive failure; excluded in the conservative reading (38.54%) and included in the expanded reading (39.64%).",
+      "Upper-left overexposed bright rectangle overlapping the peripheral sector of B (~200-390, 250-510): grey values there are inflated by the imaging artifact, so dark resin may be under-counted in that sector.",
+      "Dark band running along the top inner boundary arc (~500-1100, 250-370): verify whether this linear dark zone is residual resin or a boundary gap/debond line.",
+      "Dense dark speck cluster in the upper-left interior (~350-700, 470-730): confirm as residual resin/cohesive failure by EDS if available."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"010\", \"cylinder\": \"02\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"010_02_augmented_contrast.png\", \"analysis_image\": \"010_02_augmented_contrast/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 1376737, \"visible_pixels\": 1371937, \"dark_pixels\": 543874, \"dark_percent\": 39.642782, \"cohesive_area_ratio_percent\": 39.642782, \"label\": 2, \"calculation_method\": \"estimated from visible-area ratio\", \"threshold_T\": 114, \"occlusion_ratio_percent\": 0.34865, \"occlusion_location\": \"Narrow band along the bottom image edge (fitted bonding circle closes just below y=1536 near x≈847); all other parts of B are visible inside the frame.\", \"reading_variation\": {\"conservative_percent\": 38.536901, \"expanded_percent\": 39.642782}, \"roi_rationale\": \"The inner bonding boundary was fitted to the specimen perimeter arcs (top near (750,240), left edge near (185,900), right side near (1450,620)); a three-point circle (centre (847,895), r=662) is self-consistent with all three arcs. Reference patches: the dark elongated-speck cluster in the upper-left interior (~350-700, 470-730) reads as a residual-resin candidate (clearly darker than the surrounding field), while the uniform mid-grey central field (~800,800) and the brighter band at the right (~1200,700) read as brighter candidate surfaces. Because residual resin occurs both as the dense upper-left cluster and as scattered dark elongated specks/band-shaped dark areas distributed over the whole button face, the search area S was set to the entire bonded area B, with threshold T=114 applied to every pixel; this avoids excluding any legitimately dark cohesive-failure region.\", \"review_locations\": [\"Dark irregular patches on the left perimeter (~200-320, 810-1100): flagged as conflicting - they may be edge voids/pull-out rather than cohesive failure; excluded in the conservative reading (38.54%) and included in the expanded reading (39.64%).\", \"Upper-left overexposed bright rectangle overlapping the peripheral sector of B (~200-390, 250-510): grey values there are inflated by the imaging artifact, so dark resin may be under-counted in that sector.\", \"Dark band running along the top inner boundary arc (~500-1100, 250-370): verify whether this linear dark zone is residual resin or a boundary gap/debond line.\", \"Dense dark speck cluster in the upper-left interior (~350-700, 470-730): confirm as residual resin/cohesive failure by EDS if available.\"]}",
+  "analysis_dir": "results/zero-shot-augmented/010_02_augmented_contrast/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 755.0,
+          "cy": 988.0,
+          "r": 716.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 755.0,
+            "cy": 988.0,
+            "r": 716.0
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                205.0,
+                815.0
+              ],
+              [
+                315.0,
+                815.0
+              ],
+              [
+                320.0,
+                950.0
+              ],
+              [
+                300.0,
+                1100.0
+              ],
+              [
+                215.0,
+                1090.0
+              ],
+              [
+                200.0,
+                950.0
+              ]
+            ]
+          }
+        ],
+        "boundary_note": "Boundary fitted to the visible dark inner arc across the top (approx. (440,345), (760,272), (1100,300)) and the arc descending on the right side (approx. (1350,590)); the circle is closed by symmetry and continues below the bottom image edge (missing area M)."
+      },
+      "result": {
+        "analysis_image": "010_02_augmented_contrast/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1610497,
+        "visible_pixels": 1504138,
+        "missing_pixels": 106359,
+        "search_pixels": 1504138,
+        "conflict_pixels": 30736,
+        "dark_pixels": 531059,
+        "dark_percent": 35.306534,
+        "cohesive_area_ratio_percent": 35.306534,
+        "label": 2,
+        "calculation_method": "estimated from visible-area ratio",
+        "occlusion_ratio_percent": 6.60411,
+        "reading_variation": {
+          "conservative_percent": 34.35835,
+          "expanded_percent": 35.306534
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 847.0,
+          "cy": 895.0,
+          "r": 662.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 847.0,
+            "cy": 895.0,
+            "r": 662.0
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                200.0,
+                810.0
+              ],
+              [
+                320.0,
+                810.0
+              ],
+              [
+                325.0,
+                950.0
+              ],
+              [
+                305.0,
+                1100.0
+              ],
+              [
+                210.0,
+                1090.0
+              ],
+              [
+                195.0,
+                950.0
+              ]
+            ]
+          }
+        ],
+        "boundary_note": "Boundary fitted to specimen perimeter arcs: top arc near (750,240), left edge near (185,900), right side near (1450,620); three-point circle fit is self-consistent (r=662, centre (847,895)). The circle closes just below the bottom image edge, leaving only a small missing segment M."
+      },
+      "result": {
+        "analysis_image": "010_02_augmented_contrast/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1376737,
+        "visible_pixels": 1371937,
+        "missing_pixels": 4800,
+        "search_pixels": 1371937,
+        "conflict_pixels": 34100,
+        "dark_pixels": 543874,
+        "dark_percent": 39.642782,
+        "cohesive_area_ratio_percent": 39.642782,
+        "label": 2,
+        "calculation_method": "estimated from visible-area ratio",
+        "occlusion_ratio_percent": 0.34865,
+        "reading_variation": {
+          "conservative_percent": 38.536901,
+          "expanded_percent": 39.642782
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

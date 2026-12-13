@@ -1,0 +1,208 @@
+{
+  "image": "008_01.png",
+  "model": "mlx-community/Inkling-2-Mini-4bit",
+  "variant": "few-shot",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-12T09:06:03",
+  "elapsed_s": 453.6663476669928,
+  "requests": 4,
+  "input_tokens": 86975,
+  "output_tokens": 12919,
+  "result": {
+    "sample": "008",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "008_01.png",
+    "analysis_image": "008_01/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+    "circle_pixels": 730327,
+    "visible_pixels": 730327,
+    "dark_pixels": 167403,
+    "dark_percent": 22.92165,
+    "cohesive_area_ratio_percent": 22.92,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "Inner disk (yellow boundary) is the cracked-ring edge of the resin button, traced over its visible cracked arcs (full ellipse fitted; no arc is cropped). S is the fine-grained/striated residual-resin candidate zone: the densely speckled upper arc (y≈300–560), the fine-striation mid-left band (x≈470–800, y≈480–1010) and the textured lower-right field, excluded to a clean upper ellipse (cx≈890, cy≈665, rx≈405, ry≈350) so it stays within the dark cracked rim and above the smooth lower crescent. The smooth, sparsely-dotted grey lower area (y≳1015, both lower-left and lower-right) reads as exposed zirconia and is left out. Dark speckles are counted with the uncorrected 8-bit grey value ≤ 114.",
+    "review_locations": [
+      "Upper-right dense red field near the cracked rim (x≈1000–1300, y≈320–560) - check the dark crack/ring line is not inside S.",
+      "Left striated band (x≈470–850, y≈500–900) - sparse red dashes on fine striations interleaved with light-blue, verify the threshold is applied uniformly.",
+      "Bottom boundary of S (~y=1000–1015) where fine speckling fades into the plain smooth grey field.",
+      "Right edge of S/B (x≈1300–1355) - yellow line vs the cracked rim thickness."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"008\",\"cylinder\":\"01\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"008_01.png\",\"analysis_image\":\"008_01/mlx-community_Inkling-2-Mini-4bit/overlay.png\",\"circle_pixels\":730327,\"visible_pixels\":730327,\"dark_pixels\":167403,\"dark_percent\":22.92165,\"cohesive_area_ratio_percent\":22.92,\"label\":1,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":null,\"expanded_percent\":null},\"roi_rationale\":\"Inner disk (yellow boundary) is the cracked-ring edge of the resin button, traced over its visible cracked arcs (full ellipse fitted; no arc is cropped). S is the fine-grained/striated residual-resin candidate zone: the densely speckled upper arc (y≈300–560), the fine-striation mid-left band (x≈470–800, y≈480–1010) and the textured lower-right field, excluded to a clean upper ellipse (cx≈890, cy≈665, rx≈405, ry≈350) so it stays within the dark cracked rim and above the smooth lower crescent. The smooth, sparsely-dotted grey lower area (y≳1015, both lower-left and lower-right) reads as exposed zirconia and is left out. Dark speckles are counted with the uncorrected 8-bit grey value ≤ 114.\",\"review_locations\":[\"Upper-right dense red field near the cracked rim (x≈1000–1300, y≈320–560) - check the dark crack/ring line is not inside S.\",\"Left striated band (x≈470–850, y≈500–900) - sparse red dashes on fine striations interleaved with light-blue, verify the threshold is applied uniformly.\",\"Bottom boundary of S (~y=1000–1015) where fine speckling fades into the plain smooth grey field.\",\"Right edge of S/B (x≈1300–1355) - yellow line vs the cracked rim thickness.\"]}",
+  "analysis_dir": "results/few-shot/008_01/mlx-community_Inkling-2-Mini-4bit",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 880.0,
+          "cy": 800.0,
+          "rx": 500.0,
+          "ry": 515.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 900.0,
+            "cy": 680.0,
+            "rx": 430.0,
+            "ry": 440.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "008_01/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 808879,
+        "visible_pixels": 808879,
+        "missing_pixels": 0,
+        "search_pixels": 567887,
+        "conflict_pixels": 0,
+        "dark_pixels": 210359,
+        "dark_percent": 26.006238,
+        "cohesive_area_ratio_percent": 26.006238,
+        "label": 2,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 890.0,
+          "cy": 798.0,
+          "rx": 465.0,
+          "ry": 500.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 890.0,
+            "cy": 655.0,
+            "rx": 405.0,
+            "ry": 365.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "008_01/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 730327,
+        "visible_pixels": 730327,
+        "missing_pixels": 0,
+        "search_pixels": 459051,
+        "conflict_pixels": 0,
+        "dark_pixels": 176602,
+        "dark_percent": 24.181223,
+        "cohesive_area_ratio_percent": 24.181223,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 3,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 890.0,
+          "cy": 798.0,
+          "rx": 465.0,
+          "ry": 500.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 890.0,
+            "cy": 665.0,
+            "rx": 405.0,
+            "ry": 350.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "008_01/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 730327,
+        "visible_pixels": 730327,
+        "missing_pixels": 0,
+        "search_pixels": 445323,
+        "conflict_pixels": 0,
+        "dark_pixels": 167403,
+        "dark_percent": 22.92165,
+        "cohesive_area_ratio_percent": 22.92165,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

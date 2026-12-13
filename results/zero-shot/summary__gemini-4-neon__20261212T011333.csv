@@ -1,0 +1,4 @@
+image,variant,status,elapsed_s,requests,input_tokens,output_tokens,cohesive_area_ratio_percent,label,dark_percent,calculation_method,error,result_path
+008_01.png,zero-shot,skipped,365.07,5,143299,38890,25.982015,2,25.982015,whole surface measured,,results/zero-shot/008_01/gemini-4-neon/result_20261212T005723.json
+008_02.png,zero-shot,ok,227.00,3,48364,26885,82.508129,4,82.508129,whole surface measured,,results/zero-shot/008_02/gemini-4-neon/result_20261212T010510.json
+008_03.png,zero-shot,ok,275.79,5,113601,25539,4.147788,1,4.147788,whole surface measured,,results/zero-shot/008_03/gemini-4-neon/result_20261212T010857.json

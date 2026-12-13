@@ -4,7 +4,7 @@ Reads the newest result_*.json in results/<variant>/<image>/<model>/ and writes
   summary/results_summary.xlsx   (one table per sheet, see the Notes sheet)
   summary/results_summary.csv    (the Per-image sheet)
 
-Run with the system python3 (pandas + openpyxl), not .venv:
+Run with:
   python3 summarize_results.py [--variants zero-shot few-shot] [--exclude gemini]
 """
 

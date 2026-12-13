@@ -1,0 +1,231 @@
+{
+  "image": "010_02.png",
+  "model": "mlx-community/Inkling-2-Mini-4bit",
+  "variant": "zero-shot",
+  "example_images": [],
+  "started_at": "2026-12-12T02:22:04",
+  "elapsed_s": 967.3376097910004,
+  "requests": 3,
+  "input_tokens": 52402,
+  "output_tokens": 31660,
+  "result": {
+    "sample": "010",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "010_02.png",
+    "analysis_image": "010_02/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+    "circle_pixels": 714745,
+    "visible_pixels": 674385,
+    "dark_pixels": 236085,
+    "dark_percent": 35.0,
+    "cohesive_area_ratio_percent": 35.0,
+    "label": 2,
+    "calculation_method": "estimated from visible-area ratio",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": 5.6,
+    "occlusion_location": "upper-left cap of the inner resin-button boundary, hidden under the bright flat panel along the top/left image corner (~x 0-640, y 0-510)",
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "B is the small inner resin button, fitted to the clean machine-cut rim arc near the top of the image (topmost point ~(823,270); left ~(409,510); right ~(1300,747)), which excludes the large irregular zirconia stub/outer circle that fills most of the frame. A residual-resin candidate reference patch is the dense dark-speckled band in the upper-left interior of the button (~(560,650), grey ~100) and an exposed-zirconia/uniform reference patch is the smooth mid-grey area on the right (~(1100,820), grey ~160). Because residual resin is candidate everywhere inside the button, S is the whole visible inner-button surface (clipped at the panel edge). Within S, pixels with original grey <=114 are counted as cohesive failure. The upper-left cap of the button falls behind the bright flat panel and is treated as missing area M; it is excluded from S because no specimen pixel is visible there.",
+    "review_locations": [
+      "upper-left cap of the inner button rim (under the bright top-left panel) - check that the button does truly extend into that blank region",
+      "the boundary between the dark dense-speckle band and the surrounding grey surface (left/center)",
+      "right-side dark streaked region (~x 1150-1330, y 600-980) - confirm dark streaks are within S",
+      "no data provided for diameter/load/SBS; cohesive_area_mm2 has therefore been left null"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"010\",\"cylinder\":\"02\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"010_02.png\",\"analysis_image\":\"010_02/mlx-community_Inkling-2-Mini-4bit/overlay.png\",\"circle_pixels\":714745,\"visible_pixels\":674385,\"dark_pixels\":236085,\"dark_percent\":35.0,\"cohesive_area_ratio_percent\":35.0,\"label\":2,\"calculation_method\":\"estimated from visible-area ratio\",\"threshold_T\":114,\"occlusion_ratio_percent\":5.6,\"occlusion_location\":\"upper-left cap of the inner resin-button boundary, hidden under the bright flat panel along the top/left image corner (~x 0-640, y 0-510)\",\"reading_variation\":{\"conservative_percent\":null,\"expanded_percent\":null},\"roi_rationale\":\"B is the small inner resin button, fitted to the clean machine-cut rim arc near the top of the image (topmost point ~(823,270); left ~(409,510); right ~(1300,747)), which excludes the large irregular zirconia stub/outer circle that fills most of the frame. A residual-resin candidate reference patch is the dense dark-speckled band in the upper-left interior of the button (~(560,650), grey ~100) and an exposed-zirconia/uniform reference patch is the smooth mid-grey area on the right (~(1100,820), grey ~160). Because residual resin is candidate everywhere inside the button, S is the whole visible inner-button surface (clipped at the panel edge). Within S, pixels with original grey <=114 are counted as cohesive failure. The upper-left cap of the button falls behind the bright flat panel and is treated as missing area M; it is excluded from S because no specimen pixel is visible there.\",\"review_locations\":[\"upper-left cap of the inner button rim (under the bright top-left panel) - check that the button does truly extend into that blank region\",\"the boundary between the dark dense-speckle band and the surrounding grey surface (left/center)\",\"right-side dark streaked region (~x 1150-1330, y 600-980) - confirm dark streaks are within S\",\"no data provided for diameter/load/SBS; cohesive_area_mm2 has therefore been left null\"]}",
+  "analysis_dir": "results/zero-shot/010_02/mlx-community_Inkling-2-Mini-4bit",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 810.0,
+          "cy": 890.0,
+          "r": 630.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 810.0,
+            "cy": 890.0,
+            "r": 625.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "010_02/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1246837,
+        "visible_pixels": 1246837,
+        "missing_pixels": 0,
+        "search_pixels": 1227105,
+        "conflict_pixels": 0,
+        "dark_pixels": 394362,
+        "dark_percent": 31.628994,
+        "cohesive_area_ratio_percent": 31.628994,
+        "label": 2,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 823.0,
+          "cy": 747.0,
+          "r": 477.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                640.0,
+                306.0
+              ],
+              [
+                700.0,
+                286.0
+              ],
+              [
+                823.0,
+                270.0
+              ],
+              [
+                947.0,
+                286.0
+              ],
+              [
+                1062.0,
+                333.0
+              ],
+              [
+                1160.0,
+                410.0
+              ],
+              [
+                1237.0,
+                509.0
+              ],
+              [
+                1284.0,
+                624.0
+              ],
+              [
+                1300.0,
+                747.0
+              ],
+              [
+                1284.0,
+                871.0
+              ],
+              [
+                1237.0,
+                986.0
+              ],
+              [
+                1160.0,
+                1084.0
+              ],
+              [
+                1062.0,
+                1161.0
+              ],
+              [
+                823.0,
+                1224.0
+              ],
+              [
+                585.0,
+                1161.0
+              ],
+              [
+                486.0,
+                1084.0
+              ],
+              [
+                409.0,
+                986.0
+              ],
+              [
+                346.0,
+                747.0
+              ],
+              [
+                375.0,
+                584.0
+              ],
+              [
+                409.0,
+                510.0
+              ],
+              [
+                640.0,
+                510.0
+              ],
+              [
+                640.0,
+                306.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "010_02/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 714745,
+        "visible_pixels": 714745,
+        "missing_pixels": 0,
+        "search_pixels": 674385,
+        "conflict_pixels": 0,
+        "dark_pixels": 236085,
+        "dark_percent": 33.030661,
+        "cohesive_area_ratio_percent": 33.030661,
+        "label": 2,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

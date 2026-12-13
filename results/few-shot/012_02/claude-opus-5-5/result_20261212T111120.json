@@ -1,0 +1,242 @@
+{
+  "image": "012_02.png",
+  "model": "claude-opus-5-5",
+  "variant": "few-shot",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-12T11:11:20",
+  "elapsed_s": 73.42457975000434,
+  "requests": 2,
+  "input_tokens": 52495,
+  "output_tokens": 2220,
+  "result": {
+    "sample": "012",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "012_02.png",
+    "analysis_image": "012_02/claude-opus-5-5/overlay.png",
+    "circle_pixels": 899133,
+    "visible_pixels": 899133,
+    "dark_pixels": 57467,
+    "dark_percent": 6.391379,
+    "cohesive_area_ratio_percent": 6.391379,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": 6.38326,
+      "expanded_percent": 9.017131
+    },
+    "roi_rationale": "I fitted a circle for B (centre 725,880; r 535) to four parts of the inner bonding boundary: the inner arc at lower right, the left edge of the textured surface near x≈200, the bottom edge near y≈1420 and the top edge near y≈345. B lies entirely inside the image, so no area is missing. I picked two reference patches by eye; their grey values are estimates, not measurements. The residual-resin patch is the dark, rough, spotty area at about (1000–1150, 850–1000), with dark spots at or below T. The exposed-zirconia patch is the bright, fluffy area at about (1050–1200, 1050–1250), clearly brighter than T. S is the region around and including the bright patch on the lower right, plus the rough band along the bottom edge (about x 560–940, y 1150–1420), which has linear and band-shaped dark areas. The large, smoother striated surface in the centre and left has an intermediate grey level and a morphology that does not clearly show either residual resin or bare zirconia. I treated it as a conflict region: leaving it out gives 6.38%, adding it gives 9.02%. The representative value uses the S best supported by the evidence and keeps T = 114. The label stays 1 under either reading.",
+    "review_locations": [
+      "Central and left striated surface (conflict polygon about x 250–960, y 600–1250): decide whether it is residual resin or exposed zirconia",
+      "Lower-left rough area with dark streaks near (650–800, 1180–1350): linear dark areas next to bright edges",
+      "Edge of the bright zirconia patch next to the dark rough band at lower right (1150–1250, 1000–1300)",
+      "Fit of the B circle at upper left (x 200–450, y 380–700): the circle may run slightly outside the actual inner boundary there",
+      "Top-right ledge (800–950, 380–430): check whether the boundary there belongs to the inner button or the outer resin flash"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"012\",\"cylinder\":\"02\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"012_02.png\",\"analysis_image\":\"012_02/claude-opus-5-5/overlay.png\",\"circle_pixels\":899133,\"visible_pixels\":899133,\"dark_pixels\":57467,\"dark_percent\":6.391379,\"cohesive_area_ratio_percent\":6.391379,\"label\":1,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":6.38326,\"expanded_percent\":9.017131},\"roi_rationale\":\"I fitted a circle for B (centre 725,880; r 535) to four parts of the inner bonding boundary: the inner arc at lower right, the left edge of the textured surface near x≈200, the bottom edge near y≈1420 and the top edge near y≈345. B lies entirely inside the image, so no area is missing. I picked two reference patches by eye; their grey values are estimates, not measurements. The residual-resin patch is the dark, rough, spotty area at about (1000–1150, 850–1000), with dark spots at or below T. The exposed-zirconia patch is the bright, fluffy area at about (1050–1200, 1050–1250), clearly brighter than T. S is the region around and including the bright patch on the lower right, plus the rough band along the bottom edge (about x 560–940, y 1150–1420), which has linear and band-shaped dark areas. The large, smoother striated surface in the centre and left has an intermediate grey level and a morphology that does not clearly show either residual resin or bare zirconia. I treated it as a conflict region: leaving it out gives 6.38%, adding it gives 9.02%. The representative value uses the S best supported by the evidence and keeps T = 114. The label stays 1 under either reading.\",\"review_locations\":[\"Central and left striated surface (conflict polygon about x 250–960, y 600–1250): decide whether it is residual resin or exposed zirconia\",\"Lower-left rough area with dark streaks near (650–800, 1180–1350): linear dark areas next to bright edges\",\"Edge of the bright zirconia patch next to the dark rough band at lower right (1150–1250, 1000–1300)\",\"Fit of the B circle at upper left (x 200–450, y 380–700): the circle may run slightly outside the actual inner boundary there\",\"Top-right ledge (800–950, 380–430): check whether the boundary there belongs to the inner button or the outer resin flash\"]}",
+  "analysis_dir": "results/few-shot/012_02/claude-opus-5-5",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 725.0,
+          "cy": 880.0,
+          "r": 535.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                930.0,
+                790.0
+              ],
+              [
+                1060.0,
+                760.0
+              ],
+              [
+                1180.0,
+                780.0
+              ],
+              [
+                1250.0,
+                880.0
+              ],
+              [
+                1255.0,
+                1050.0
+              ],
+              [
+                1220.0,
+                1200.0
+              ],
+              [
+                1140.0,
+                1320.0
+              ],
+              [
+                1000.0,
+                1400.0
+              ],
+              [
+                860.0,
+                1420.0
+              ],
+              [
+                700.0,
+                1420.0
+              ],
+              [
+                580.0,
+                1380.0
+              ],
+              [
+                560.0,
+                1250.0
+              ],
+              [
+                620.0,
+                1160.0
+              ],
+              [
+                740.0,
+                1150.0
+              ],
+              [
+                820.0,
+                1200.0
+              ],
+              [
+                900.0,
+                1250.0
+              ],
+              [
+                960.0,
+                1150.0
+              ],
+              [
+                940.0,
+                1000.0
+              ],
+              [
+                920.0,
+                880.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                300.0,
+                700.0
+              ],
+              [
+                600.0,
+                600.0
+              ],
+              [
+                900.0,
+                650.0
+              ],
+              [
+                930.0,
+                790.0
+              ],
+              [
+                920.0,
+                880.0
+              ],
+              [
+                940.0,
+                1000.0
+              ],
+              [
+                960.0,
+                1150.0
+              ],
+              [
+                900.0,
+                1250.0
+              ],
+              [
+                820.0,
+                1200.0
+              ],
+              [
+                740.0,
+                1150.0
+              ],
+              [
+                620.0,
+                1160.0
+              ],
+              [
+                560.0,
+                1250.0
+              ],
+              [
+                450.0,
+                1250.0
+              ],
+              [
+                320.0,
+                1150.0
+              ],
+              [
+                250.0,
+                950.0
+              ]
+            ]
+          }
+        ],
+        "boundary_note": "Circle fitted to the inner arc at lower right (x≈1245, y≈950 to x≈930, y≈1395), the left edge of the textured surface (x≈200, y≈990), the bottom edge (y≈1420) and the top edge (y≈345)."
+      },
+      "result": {
+        "analysis_image": "012_02/claude-opus-5-5/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 899133,
+        "visible_pixels": 899133,
+        "missing_pixels": 0,
+        "search_pixels": 222155,
+        "conflict_pixels": 365381,
+        "dark_pixels": 57467,
+        "dark_percent": 6.391379,
+        "cohesive_area_ratio_percent": 6.391379,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 6.38326,
+          "expanded_percent": 9.017131
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

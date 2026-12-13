@@ -1,0 +1,99 @@
+{
+  "image": "012_03.png",
+  "model": "claude-opus-5-5",
+  "variant": "zero-shot",
+  "example_images": [],
+  "started_at": "2026-12-12T10:44:35",
+  "elapsed_s": 25.104008750000503,
+  "requests": 2,
+  "input_tokens": 23812,
+  "output_tokens": 1299,
+  "result": {
+    "sample": "012",
+    "cylinder": "03",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "012_03.png",
+    "analysis_image": "012_03/claude-opus-5-5/overlay.png",
+    "circle_pixels": 967549,
+    "visible_pixels": 967549,
+    "dark_pixels": 837995,
+    "dark_percent": 86.610084,
+    "cohesive_area_ratio_percent": 86.610084,
+    "label": 4,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "The inner bonding boundary B can be seen all the way around: the top arc is at y≈378, the bottom arc at y≈1478, the left arc at x≈190 and the right arc at x≈1310. B was modelled as an ellipse centred at (750, 928) with semi-axes 560 × 550. The large outer circle and the lighter rings between the outer and inner circles were left out. No reference patches were sampled or recorded. Their roles were judged by eye only: the darker, textured surface inside B (for example near (750, 800)) was read as a residual-resin candidate, and the lighter, smoother band just outside B was read as the exposed-zirconia candidate. Because almost the whole surface inside B looks like resin, the search area S was set to the full interior of B, shrunk inward by 4 px so the boundary line itself is not counted. The fixed threshold T = 114 was then applied inside S. No conflicting regions were defined, so no conservative or expanded ratios were calculated. The image file name does not contain 'no pt'.",
+    "review_locations": [
+      "Lighter band in the lower left inside B (about x 300–900, y 1200–1420). Here many pixels are brighter than 114, so the area may be a thin resin layer or partly exposed zirconia.",
+      "Left and lower-left parts of the boundary (x≈190–210, y 800–1300). Check whether the fitted ellipse follows the true inner edge.",
+      "Debris and step features along the top edge (x 330–900, y 380–560) and the upper right (x 1150–1260, y 600–720). These are dark linear or band-shaped areas next to bright edges and fall partly inside S."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"012\",\"cylinder\":\"03\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"012_03.png\",\"analysis_image\":\"012_03/claude-opus-5-5/overlay.png\",\"circle_pixels\":967549,\"visible_pixels\":967549,\"dark_pixels\":837995,\"dark_percent\":86.610084,\"cohesive_area_ratio_percent\":86.610084,\"label\":4,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":null,\"expanded_percent\":null},\"roi_rationale\":\"The inner bonding boundary B can be seen all the way around: the top arc is at y≈378, the bottom arc at y≈1478, the left arc at x≈190 and the right arc at x≈1310. B was modelled as an ellipse centred at (750, 928) with semi-axes 560 × 550. The large outer circle and the lighter rings between the outer and inner circles were left out. No reference patches were sampled or recorded. Their roles were judged by eye only: the darker, textured surface inside B (for example near (750, 800)) was read as a residual-resin candidate, and the lighter, smoother band just outside B was read as the exposed-zirconia candidate. Because almost the whole surface inside B looks like resin, the search area S was set to the full interior of B, shrunk inward by 4 px so the boundary line itself is not counted. The fixed threshold T = 114 was then applied inside S. No conflicting regions were defined, so no conservative or expanded ratios were calculated. The image file name does not contain 'no pt'.\",\"review_locations\":[\"Lighter band in the lower left inside B (about x 300–900, y 1200–1420). Here many pixels are brighter than 114, so the area may be a thin resin layer or partly exposed zirconia.\",\"Left and lower-left parts of the boundary (x≈190–210, y 800–1300). Check whether the fitted ellipse follows the true inner edge.\",\"Debris and step features along the top edge (x 330–900, y 380–560) and the upper right (x 1150–1260, y 600–720). These are dark linear or band-shaped areas next to bright edges and fall partly inside S.\"]}",
+  "analysis_dir": "results/zero-shot/012_03/claude-opus-5-5",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 750.0,
+          "cy": 928.0,
+          "rx": 560.0,
+          "ry": 550.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 750.0,
+            "cy": 928.0,
+            "rx": 556.0,
+            "ry": 546.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Inner boundary fully visible: top arc y≈378, bottom arc y≈1478, left arc x≈190, right arc x≈1310."
+      },
+      "result": {
+        "analysis_image": "012_03/claude-opus-5-5/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 967549,
+        "visible_pixels": 967549,
+        "missing_pixels": 0,
+        "search_pixels": 953677,
+        "conflict_pixels": 0,
+        "dark_pixels": 837995,
+        "dark_percent": 86.610084,
+        "cohesive_area_ratio_percent": 86.610084,
+        "label": 4,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "image": "027_01.png",
+  "model": "claude-opus-5-5",
+  "variant": "few-shot",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-12T11:43:12",
+  "elapsed_s": 138.48902679199819,
+  "requests": 2,
+  "input_tokens": 53049,
+  "output_tokens": 2733,
+  "result": {
+    "sample": "027",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "027_01.png",
+    "analysis_image": "027_01/claude-opus-5-5/overlay.png",
+    "circle_pixels": 738917,
+    "visible_pixels": 738917,
+    "dark_pixels": 133061,
+    "dark_percent": 18.007571,
+    "cohesive_area_ratio_percent": 18.007571,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "I fitted B as a circle (centre 745,790; r 485 px) to four arcs of the inner bonding boundary: the top arc (y≈315), the right side (x≈1230), the lower-right arc running from about (870,1240) to (1180,1000), and the left side (x≈255). I left out the large outer circle and the resin flash beyond it. The whole of B is inside the image, so the whole-surface formula applies. Reference patches: I chose a residual-resin candidate in the darker, finely pitted grey surface at the upper right (around 1000,500) and an exposed-zirconia candidate in the bright, granular, striated surface at the upper left (around 650,520) and lower left (around 600,1050). These locations come from visual inspection only; I did not measure their pixel grey values. I drew S around the darker grey surfaces: the band just inside the top and upper-left boundary, the upper-right sector, and the middle band at y≈720–870 that runs to the lower right. S leaves out the bright upper-left patch and the large bright lower region. Within S, only pixels with a grey value of 114 or less were counted as C.",
+    "review_locations": [
+      "Small bright plateau around (1140,630) inside the upper-right dark sector: it is inside S, but it may be bright material, not resin.",
+      "Thin dark linear bands between bright stripes inside the bright upper-left patch (x 400–880, y 450–700): these were left out of S.",
+      "The S edge along the dark/bright transition in the middle band (y≈720–870), which is a gradual boundary.",
+      "The fitted bottom arc of B near (870,1245), where the circle may sit slightly outside the visible boundary."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"027\",\"cylinder\":\"01\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"027_01.png\",\"analysis_image\":\"027_01/claude-opus-5-5/overlay.png\",\"circle_pixels\":738917,\"visible_pixels\":738917,\"dark_pixels\":133061,\"dark_percent\":18.007571,\"cohesive_area_ratio_percent\":18.007571,\"label\":1,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":null,\"expanded_percent\":null},\"roi_rationale\":\"I fitted B as a circle (centre 745,790; r 485 px) to four arcs of the inner bonding boundary: the top arc (y≈315), the right side (x≈1230), the lower-right arc running from about (870,1240) to (1180,1000), and the left side (x≈255). I left out the large outer circle and the resin flash beyond it. The whole of B is inside the image, so the whole-surface formula applies. Reference patches: I chose a residual-resin candidate in the darker, finely pitted grey surface at the upper right (around 1000,500) and an exposed-zirconia candidate in the bright, granular, striated surface at the upper left (around 650,520) and lower left (around 600,1050). These locations come from visual inspection only; I did not measure their pixel grey values. I drew S around the darker grey surfaces: the band just inside the top and upper-left boundary, the upper-right sector, and the middle band at y≈720–870 that runs to the lower right. S leaves out the bright upper-left patch and the large bright lower region. Within S, only pixels with a grey value of 114 or less were counted as C.\",\"review_locations\":[\"Small bright plateau around (1140,630) inside the upper-right dark sector: it is inside S, but it may be bright material, not resin.\",\"Thin dark linear bands between bright stripes inside the bright upper-left patch (x 400–880, y 450–700): these were left out of S.\",\"The S edge along the dark/bright transition in the middle band (y≈720–870), which is a gradual boundary.\",\"The fitted bottom arc of B near (870,1245), where the circle may sit slightly outside the visible boundary.\"]}",
+  "analysis_dir": "results/few-shot/027_01/claude-opus-5-5",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 745.0,
+          "cy": 790.0,
+          "r": 485.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                300.0,
+                620.0
+              ],
+              [
+                330.0,
+                520.0
+              ],
+              [
+                420.0,
+                440.0
+              ],
+              [
+                520.0,
+                380.0
+              ],
+              [
+                600.0,
+                345.0
+              ],
+              [
+                760.0,
+                318.0
+              ],
+              [
+                900.0,
+                325.0
+              ],
+              [
+                1030.0,
+                385.0
+              ],
+              [
+                1130.0,
+                470.0
+              ],
+              [
+                1200.0,
+                590.0
+              ],
+              [
+                1228.0,
+                720.0
+              ],
+              [
+                1222.0,
+                860.0
+              ],
+              [
+                1200.0,
+                960.0
+              ],
+              [
+                1100.0,
+                900.0
+              ],
+              [
+                1000.0,
+                860.0
+              ],
+              [
+                880.0,
+                830.0
+              ],
+              [
+                760.0,
+                860.0
+              ],
+              [
+                600.0,
+                870.0
+              ],
+              [
+                450.0,
+                860.0
+              ],
+              [
+                320.0,
+                850.0
+              ],
+              [
+                275.0,
+                800.0
+              ],
+              [
+                310.0,
+                745.0
+              ],
+              [
+                400.0,
+                735.0
+              ],
+              [
+                560.0,
+                720.0
+              ],
+              [
+                700.0,
+                712.0
+              ],
+              [
+                820.0,
+                742.0
+              ],
+              [
+                900.0,
+                732.0
+              ],
+              [
+                960.0,
+                700.0
+              ],
+              [
+                920.0,
+                660.0
+              ],
+              [
+                880.0,
+                620.0
+              ],
+              [
+                890.0,
+                560.0
+              ],
+              [
+                870.0,
+                500.0
+              ],
+              [
+                840.0,
+                420.0
+              ],
+              [
+                760.0,
+                372.0
+              ],
+              [
+                600.0,
+                388.0
+              ],
+              [
+                560.0,
+                420.0
+              ],
+              [
+                470.0,
+                470.0
+              ],
+              [
+                390.0,
+                560.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Circle fitted to inner bonding arcs: top (~y315), right (~x1230), lower-right arc (870,1240)-(1180,1000), left (~x255)."
+      },
+      "result": {
+        "analysis_image": "027_01/claude-opus-5-5/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 738917,
+        "visible_pixels": 738917,
+        "missing_pixels": 0,
+        "search_pixels": 263385,
+        "conflict_pixels": 0,
+        "dark_pixels": 133061,
+        "dark_percent": 18.007571,
+        "cohesive_area_ratio_percent": 18.007571,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

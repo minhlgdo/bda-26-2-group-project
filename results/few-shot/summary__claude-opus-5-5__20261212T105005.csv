@@ -1,0 +1,2 @@
+image,variant,status,elapsed_s,requests,input_tokens,output_tokens,cohesive_area_ratio_percent,label,dark_percent,calculation_method,error,result_path
+008_01.png,few-shot,ok,88.09,2,51914,1658,25.478482,2,25.478482,whole surface measured,,results/few-shot/008_01/claude-opus-5-5/result_20261212T104837.json

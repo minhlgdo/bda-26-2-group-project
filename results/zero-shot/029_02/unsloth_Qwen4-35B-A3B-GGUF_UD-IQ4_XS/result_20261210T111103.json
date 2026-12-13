@@ -1,0 +1,98 @@
+{
+  "image": "029_02.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "started_at": "2026-12-10T11:11:03",
+  "elapsed_s": 111.28241537499889,
+  "requests": 2,
+  "input_tokens": 18698,
+  "output_tokens": 5100,
+  "result": {
+    "sample": "029",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "029_02.png",
+    "analysis_image": "029_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1168869,
+    "visible_pixels": 1168869,
+    "dark_pixels": 169520,
+    "dark_percent": 14.502908,
+    "cohesive_area_ratio_percent": 14.502908,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "The inner bonding boundary of the resin button was fitted as a circle through the observable arcs of the dark boundary/crack lines: the upper arc near (560,265)-(1050,330), the right crack arc near (1330,800), the lower crack line near (800,1490), and the left boundary arc near (200,750); the large outer circle and the bright peripheral crescent band below were excluded. Reference patches: the smooth mid-grey zone outside the fitted boundary (e.g. around (1420,300) and (250,1300)) represents the exposed-zirconia candidate (uniform mid grey, no fine speckle), while the dark linear/crack debris (e.g. near (990,250), (250,650), (800,1480)) represents the dark residual-resin/crack candidate. Because the failure appears cohesive within the adhesive layer, residual resin can occur anywhere on the bonded surface, so the search area S was taken as the full interior of the fitted boundary (circle, centre (765,870), r=600); the fixed threshold T=114 was applied to all original PNG grey values within S, counting linear dark areas, band-shaped dark areas and dark areas adjacent to bright areas as cohesive failure. No conflicting regions were identified, so no conservative/expanded variants were computed.",
+    "review_locations": [
+      "Upper crack/debris cluster near (990,250)-(1080,330): dark lines just inside/outside the fitted boundary - confirm whether these belong to the bonded surface",
+      "Left debris cluster near (230,450)-(450,950): bright and dark fragments straddling the fitted left boundary; partly outside B by the circle fit",
+      "Lower dark crack line near (450,1150)-(1150,1500): counted as cohesive-failure dark band; check it is not a boundary edge artifact",
+      "Right boundary arc near (1300,650)-(1330,900): dark crack line close to the fitted circle; small fit error possible",
+      "Bright crescent band near (230,1300)-(1300,1520): treated as outside the bonded area (excluded); verify it is not residual resin",
+      "Dark radial-textured zone near (250,550)-(500,850): counted where grey <= 114; spot-check its boundary transition"
+    ],
+    "label": 1
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"029\", \"cylinder\": \"02\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"029_02.png\", \"analysis_image\": \"029_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 1168869, \"visible_pixels\": 1168869, \"dark_pixels\": 169520, \"dark_percent\": 14.502908, \"cohesive_area_ratio_percent\": 14.502908, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": null, \"expanded_percent\": null}, \"roi_rationale\": \"The inner bonding boundary of the resin button was fitted as a circle through the observable arcs of the dark boundary/crack lines: the upper arc near (560,265)-(1050,330), the right crack arc near (1330,800), the lower crack line near (800,1490), and the left boundary arc near (200,750); the large outer circle and the bright peripheral crescent band below were excluded. Reference patches: the smooth mid-grey zone outside the fitted boundary (e.g. around (1420,300) and (250,1300)) represents the exposed-zirconia candidate (uniform mid grey, no fine speckle), while the dark linear/crack debris (e.g. near (990,250), (250,650), (800,1480)) represents the dark residual-resin/crack candidate. Because the failure appears cohesive within the adhesive layer, residual resin can occur anywhere on the bonded surface, so the search area S was taken as the full interior of the fitted boundary (circle, centre (765,870), r=600); the fixed threshold T=114 was applied to all original PNG grey values within S, counting linear dark areas, band-shaped dark areas and dark areas adjacent to bright areas as cohesive failure. No conflicting regions were identified, so no conservative/expanded variants were computed.\", \"review_locations\": [\"Upper crack/debris cluster near (990,250)-(1080,330): dark lines just inside/outside the fitted boundary - confirm whether these belong to the bonded surface\", \"Left debris cluster near (230,450)-(450,950): bright and dark fragments straddling the fitted left boundary; partly outside B by the circle fit\", \"Lower dark crack line near (450,1150)-(1150,1500): counted as cohesive-failure dark band; check it is not a boundary edge artifact\", \"Right boundary arc near (1300,650)-(1330,900): dark crack line close to the fitted circle; small fit error possible\", \"Bright crescent band near (230,1300)-(1300,1520): treated as outside the bonded area (excluded); verify it is not residual resin\", \"Dark radial-textured zone near (250,550)-(500,850): counted where grey <= 114; spot-check its boundary transition\"]}",
+  "analysis_dir": "results/zero-shot/029_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 765.0,
+          "cy": 870.0,
+          "r": 610.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 765.0,
+            "cy": 870.0,
+            "r": 600.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Boundary fitted as a circle through the observable arcs of the inner bonding boundary: upper dark boundary arc near (560,265)-(1050,330), right dark crack line arc near (1330,800), lower dark crack line near (800,1490), and left boundary arc near (200,750). The large outer circle/bright peripheral band was excluded. The lower bright crescent band lies outside this fitted boundary and was not included."
+      },
+      "result": {
+        "analysis_image": "029_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1168869,
+        "visible_pixels": 1168869,
+        "missing_pixels": 0,
+        "search_pixels": 1130913,
+        "conflict_pixels": 0,
+        "dark_pixels": 169520,
+        "dark_percent": 14.502908,
+        "cohesive_area_ratio_percent": 14.502908,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ],
+  "variant": "zero-shot",
+  "prompt_version": "old (copied from results_old_prompt, run 2026-12-10)",
+  "label_note": "label derived afterwards from cohesive_area_ratio_percent (old schema had none)"
+}

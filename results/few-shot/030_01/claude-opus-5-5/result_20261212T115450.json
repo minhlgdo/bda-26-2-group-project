@@ -1,0 +1,220 @@
+{
+  "image": "030_01.png",
+  "model": "claude-opus-5-5",
+  "variant": "few-shot",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-12T11:54:50",
+  "elapsed_s": 112.01711716700811,
+  "requests": 2,
+  "input_tokens": 52053,
+  "output_tokens": 1781,
+  "result": {
+    "sample": "030",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "030_01.png",
+    "analysis_image": "030_01/claude-opus-5-5/overlay.png",
+    "circle_pixels": 1086109,
+    "visible_pixels": 1086109,
+    "dark_pixels": 23810,
+    "dark_percent": 2.192229,
+    "cohesive_area_ratio_percent": 2.192229,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "B is a circle (centre 885,940; r 588 px). It was fitted to four visible arcs of the inner button boundary: the upper arc (x 560–1300, y about 345–420), the left edge (x about 300, y 800–1200), the right edge (x about 1470, y 800–1000) and the lower-left/bottom arc reaching y about 1528. The large outer circle was left out, and the whole of B lies inside the image. The search area S is the rough, darker crescent-shaped band along the upper rim (x about 560–1470, y about 385–860) plus the textured patch on the upper left (x about 320–590, y about 500–830). These areas are darker and coarser in texture, so they were read as residual-resin candidates. The brighter, smoother central and lower surface, with fine parallel striations, was read as exposed zirconia and kept out of S. No patch grey values were measured; the patches were chosen by eye from relative brightness and texture. Only pixels at grey value 114 or below inside S were counted as C. Most of C is thin dark lines and specks inside the band, plus the long dark crack-like line at about x 820–1110, y 435–470.",
+    "review_locations": [
+      "Inner edge of the dark upper band (x 600–1250, y 440–520): the band may reach a little further inward than S does",
+      "Long linear dark area next to a bright line at x 820–1110, y 435–470: counted as C but may be a crack or edge shadow rather than resin",
+      "Dark branching feature and spot at about x 500–610, y 540–640, at the edge of the upper-left patch",
+      "Upper-right rim (x 1330–1470, y 600–860): chipped edge features inside the band",
+      "Slightly darker diffuse striations at the lower centre (x 600–1300, y 900–1450): kept out of S"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"030\",\"cylinder\":\"01\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"030_01.png\",\"analysis_image\":\"030_01/claude-opus-5-5/overlay.png\",\"circle_pixels\":1086109,\"visible_pixels\":1086109,\"dark_pixels\":23810,\"dark_percent\":2.192229,\"cohesive_area_ratio_percent\":2.192229,\"label\":1,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":null,\"expanded_percent\":null},\"roi_rationale\":\"B is a circle (centre 885,940; r 588 px). It was fitted to four visible arcs of the inner button boundary: the upper arc (x 560–1300, y about 345–420), the left edge (x about 300, y 800–1200), the right edge (x about 1470, y 800–1000) and the lower-left/bottom arc reaching y about 1528. The large outer circle was left out, and the whole of B lies inside the image. The search area S is the rough, darker crescent-shaped band along the upper rim (x about 560–1470, y about 385–860) plus the textured patch on the upper left (x about 320–590, y about 500–830). These areas are darker and coarser in texture, so they were read as residual-resin candidates. The brighter, smoother central and lower surface, with fine parallel striations, was read as exposed zirconia and kept out of S. No patch grey values were measured; the patches were chosen by eye from relative brightness and texture. Only pixels at grey value 114 or below inside S were counted as C. Most of C is thin dark lines and specks inside the band, plus the long dark crack-like line at about x 820–1110, y 435–470.\",\"review_locations\":[\"Inner edge of the dark upper band (x 600–1250, y 440–520): the band may reach a little further inward than S does\",\"Long linear dark area next to a bright line at x 820–1110, y 435–470: counted as C but may be a crack or edge shadow rather than resin\",\"Dark branching feature and spot at about x 500–610, y 540–640, at the edge of the upper-left patch\",\"Upper-right rim (x 1330–1470, y 600–860): chipped edge features inside the band\",\"Slightly darker diffuse striations at the lower centre (x 600–1300, y 900–1450): kept out of S\"]}",
+  "analysis_dir": "results/few-shot/030_01/claude-opus-5-5",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 885.0,
+          "cy": 940.0,
+          "r": 588.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                330.0,
+                830.0
+              ],
+              [
+                440.0,
+                830.0
+              ],
+              [
+                510.0,
+                770.0
+              ],
+              [
+                545.0,
+                690.0
+              ],
+              [
+                590.0,
+                610.0
+              ],
+              [
+                540.0,
+                540.0
+              ],
+              [
+                560.0,
+                500.0
+              ],
+              [
+                650.0,
+                450.0
+              ],
+              [
+                780.0,
+                440.0
+              ],
+              [
+                900.0,
+                445.0
+              ],
+              [
+                1050.0,
+                470.0
+              ],
+              [
+                1180.0,
+                520.0
+              ],
+              [
+                1290.0,
+                610.0
+              ],
+              [
+                1370.0,
+                710.0
+              ],
+              [
+                1430.0,
+                800.0
+              ],
+              [
+                1460.0,
+                860.0
+              ],
+              [
+                1470.0,
+                830.0
+              ],
+              [
+                1440.0,
+                740.0
+              ],
+              [
+                1380.0,
+                640.0
+              ],
+              [
+                1300.0,
+                550.0
+              ],
+              [
+                1200.0,
+                470.0
+              ],
+              [
+                1080.0,
+                410.0
+              ],
+              [
+                950.0,
+                385.0
+              ],
+              [
+                820.0,
+                385.0
+              ],
+              [
+                690.0,
+                395.0
+              ],
+              [
+                580.0,
+                430.0
+              ],
+              [
+                470.0,
+                500.0
+              ],
+              [
+                390.0,
+                580.0
+              ],
+              [
+                340.0,
+                680.0
+              ],
+              [
+                320.0,
+                760.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Circle fitted to the upper inner arc (x 560-1300, y 345-420), left edge (x~300, y 800-1200), right edge (x~1470, y 800-1000) and lower-left/bottom arc (x 340-1000, y 1300-1528)."
+      },
+      "result": {
+        "analysis_image": "030_01/claude-opus-5-5/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1086109,
+        "visible_pixels": 1086109,
+        "missing_pixels": 0,
+        "search_pixels": 111773,
+        "conflict_pixels": 0,
+        "dark_pixels": 23810,
+        "dark_percent": 2.192229,
+        "cohesive_area_ratio_percent": 2.192229,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,447 @@
+{
+  "image": "011_02_augmented_rot180.png",
+  "model": "gpt-6.2-sol",
+  "variant": "few-shot-augmented",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-13T00:56:24",
+  "elapsed_s": 74.526304084,
+  "requests": 2,
+  "input_tokens": 43181,
+  "output_tokens": 1394,
+  "result": {
+    "sample": "011",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "011_02_augmented_rot180.png",
+    "analysis_image": "011_02_augmented_rot180/gpt-6.2-sol/overlay.png",
+    "circle_pixels": 1002833,
+    "visible_pixels": 1002833,
+    "dark_pixels": 304429,
+    "dark_percent": 30.356899,
+    "cohesive_area_ratio_percent": 30.356899,
+    "label": 2,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": 30.345232,
+      "expanded_percent": 31.58153
+    },
+    "roi_rationale": "The inner top, upper-left, and right arcs support a circle centered at (650, 650) with a radius of 565 px. The larger outer rim and irregular material below the fitted circle were excluded. The entire fitted disk is visible. A patch near (500, 138) was used as a relatively dark, coarsely mottled residual-resin reference, and a patch near (490, 1040) as a relatively brighter, more uniformly textured exposed-zirconia reference. Patch brightness was assessed comparatively; no numerical patch averages were measured. The representative search area follows the textured upper field and its oblique continuation toward the lower right. Only pixels with uncorrected grey values of 114 or less were counted. The adjacent transition band has sparser short dark streaks and weaker textural continuity, so it was tested in the expanded reading rather than included in the representative search area.",
+    "review_locations": [
+      "Check the oblique transition from about (180, 750) through (540, 900) to (990, 1080), where short dark streaks become sparse against the brighter field.",
+      "Check the dark feature next to a bright rim near (1205, 745), where the inner bonding boundary separates the bonded field from the outer rim."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\n  \"sample\": \"011\",\n  \"cylinder\": \"02\",\n  \"diameter_mm\": null,\n  \"maximum_load_N\": null,\n  \"bonded_area_mm2\": null,\n  \"SBS_MPa\": null,\n  \"cohesive_area_mm2\": null,\n  \"SEM_image\": \"011_02_augmented_rot180.png\",\n  \"analysis_image\": \"011_02_augmented_rot180/gpt-6.2-sol/overlay.png\",\n  \"circle_pixels\": 1002833,\n  \"visible_pixels\": 1002833,\n  \"dark_pixels\": 304429,\n  \"dark_percent\": 30.356899,\n  \"cohesive_area_ratio_percent\": 30.356899,\n  \"label\": 2,\n  \"calculation_method\": \"whole surface measured\",\n  \"threshold_T\": 114,\n  \"occlusion_ratio_percent\": null,\n  \"occlusion_location\": null,\n  \"reading_variation\": {\n    \"conservative_percent\": 30.345232,\n    \"expanded_percent\": 31.58153\n  },\n  \"roi_rationale\": \"The inner top, upper-left, and right arcs support a circle centered at (650, 650) with a radius of 565 px. The larger outer rim and irregular material below the fitted circle were excluded. The entire fitted disk is visible. A patch near (500, 138) was used as a relatively dark, coarsely mottled residual-resin reference, and a patch near (490, 1040) as a relatively brighter, more uniformly textured exposed-zirconia reference. Patch brightness was assessed comparatively; no numerical patch averages were measured. The representative search area follows the textured upper field and its oblique continuation toward the lower right. Only pixels with uncorrected grey values of 114 or less were counted. The adjacent transition band has sparser short dark streaks and weaker textural continuity, so it was tested in the expanded reading rather than included in the representative search area.\",\n  \"review_locations\": [\n    \"Check the oblique transition from about (180, 750) through (540, 900) to (990, 1080), where short dark streaks become sparse against the brighter field.\",\n    \"Check the dark feature next to a bright rim near (1205, 745), where the inner bonding boundary separates the bonded field from the outer rim.\"\n  ]\n}",
+  "analysis_dir": "results/few-shot-augmented/011_02_augmented_rot180/gpt-6.2-sol",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 650.0,
+          "cy": 650.0,
+          "r": 565.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                68.0,
+                716.0
+              ],
+              [
+                55.0,
+                479.0
+              ],
+              [
+                138.0,
+                300.0
+              ],
+              [
+                240.0,
+                186.0
+              ],
+              [
+                365.0,
+                111.0
+              ],
+              [
+                530.0,
+                64.0
+              ],
+              [
+                698.0,
+                67.0
+              ],
+              [
+                867.0,
+                96.0
+              ],
+              [
+                1025.0,
+                175.0
+              ],
+              [
+                1144.0,
+                274.0
+              ],
+              [
+                1232.0,
+                425.0
+              ],
+              [
+                1260.0,
+                600.0
+              ],
+              [
+                1250.0,
+                758.0
+              ],
+              [
+                1207.0,
+                866.0
+              ],
+              [
+                1170.0,
+                927.0
+              ],
+              [
+                1136.0,
+                987.0
+              ],
+              [
+                1110.0,
+                1042.0
+              ],
+              [
+                1074.0,
+                1087.0
+              ],
+              [
+                1030.0,
+                1097.0
+              ],
+              [
+                998.0,
+                1059.0
+              ],
+              [
+                944.0,
+                1025.0
+              ],
+              [
+                907.0,
+                1001.0
+              ],
+              [
+                861.0,
+                973.0
+              ],
+              [
+                816.0,
+                945.0
+              ],
+              [
+                767.0,
+                939.0
+              ],
+              [
+                722.0,
+                925.0
+              ],
+              [
+                674.0,
+                908.0
+              ],
+              [
+                626.0,
+                881.0
+              ],
+              [
+                578.0,
+                876.0
+              ],
+              [
+                528.0,
+                862.0
+              ],
+              [
+                486.0,
+                834.0
+              ],
+              [
+                447.0,
+                824.0
+              ],
+              [
+                402.0,
+                799.0
+              ],
+              [
+                357.0,
+                790.0
+              ],
+              [
+                315.0,
+                772.0
+              ],
+              [
+                274.0,
+                744.0
+              ],
+              [
+                232.0,
+                729.0
+              ],
+              [
+                187.0,
+                713.0
+              ],
+              [
+                147.0,
+                725.0
+              ],
+              [
+                111.0,
+                745.0
+              ],
+              [
+                81.0,
+                751.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                92.0,
+                746.0
+              ],
+              [
+                147.0,
+                725.0
+              ],
+              [
+                187.0,
+                713.0
+              ],
+              [
+                232.0,
+                729.0
+              ],
+              [
+                274.0,
+                744.0
+              ],
+              [
+                315.0,
+                772.0
+              ],
+              [
+                357.0,
+                790.0
+              ],
+              [
+                402.0,
+                799.0
+              ],
+              [
+                447.0,
+                824.0
+              ],
+              [
+                486.0,
+                834.0
+              ],
+              [
+                528.0,
+                862.0
+              ],
+              [
+                578.0,
+                876.0
+              ],
+              [
+                626.0,
+                881.0
+              ],
+              [
+                674.0,
+                908.0
+              ],
+              [
+                722.0,
+                925.0
+              ],
+              [
+                767.0,
+                939.0
+              ],
+              [
+                816.0,
+                945.0
+              ],
+              [
+                861.0,
+                973.0
+              ],
+              [
+                907.0,
+                1001.0
+              ],
+              [
+                944.0,
+                1025.0
+              ],
+              [
+                998.0,
+                1059.0
+              ],
+              [
+                1030.0,
+                1097.0
+              ],
+              [
+                1074.0,
+                1087.0
+              ],
+              [
+                1108.0,
+                1060.0
+              ],
+              [
+                1071.0,
+                1160.0
+              ],
+              [
+                1031.0,
+                1174.0
+              ],
+              [
+                991.0,
+                1126.0
+              ],
+              [
+                942.0,
+                1090.0
+              ],
+              [
+                888.0,
+                1061.0
+              ],
+              [
+                838.0,
+                1028.0
+              ],
+              [
+                795.0,
+                1012.0
+              ],
+              [
+                747.0,
+                1001.0
+              ],
+              [
+                697.0,
+                980.0
+              ],
+              [
+                647.0,
+                956.0
+              ],
+              [
+                592.0,
+                942.0
+              ],
+              [
+                534.0,
+                929.0
+              ],
+              [
+                485.0,
+                903.0
+              ],
+              [
+                433.0,
+                878.0
+              ],
+              [
+                384.0,
+                862.0
+              ],
+              [
+                333.0,
+                844.0
+              ],
+              [
+                283.0,
+                819.0
+              ],
+              [
+                231.0,
+                800.0
+              ],
+              [
+                181.0,
+                781.0
+              ],
+              [
+                140.0,
+                790.0
+              ],
+              [
+                103.0,
+                804.0
+              ]
+            ]
+          }
+        ],
+        "boundary_note": "Fit the circle to the inner arcs at the top, upper left and right (including the lower-right arc near x=1167, y=879). Do not follow the outer rim or the irregular skirt below. The complete fitted disk lies within the PNG."
+      },
+      "result": {
+        "analysis_image": "011_02_augmented_rot180/gpt-6.2-sol/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1002833,
+        "visible_pixels": 1002833,
+        "missing_pixels": 0,
+        "search_pixels": 759966,
+        "conflict_pixels": 60292,
+        "dark_pixels": 304429,
+        "dark_percent": 30.356899,
+        "cohesive_area_ratio_percent": 30.356899,
+        "label": 2,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 30.345232,
+          "expanded_percent": 31.58153
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

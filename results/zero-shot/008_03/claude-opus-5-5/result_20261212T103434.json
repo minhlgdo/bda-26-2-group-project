@@ -1,0 +1,182 @@
+{
+  "image": "008_03.png",
+  "model": "claude-opus-5-5",
+  "variant": "zero-shot",
+  "example_images": [],
+  "started_at": "2026-12-12T10:34:34",
+  "elapsed_s": 28.001883916003862,
+  "requests": 2,
+  "input_tokens": 24242,
+  "output_tokens": 1692,
+  "result": {
+    "sample": "008",
+    "cylinder": "03",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "008_03.png",
+    "analysis_image": "008_03/claude-opus-5-5/overlay.png",
+    "circle_pixels": 997463,
+    "visible_pixels": 997463,
+    "dark_pixels": 32055,
+    "dark_percent": 3.213653,
+    "cohesive_area_ratio_percent": 3.213653,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "B is a circle (centre about (868,805), r about 563 px) fitted to the visible arcs of the inner bonding boundary: the left arc at x about 300–540, y about 560–1270; the top edge at y about 245, x about 650–1050; and the lower edge at y about 1360. The right arc is not clearly visible, so the circle was extended to the right from these arcs. The large outer circle and the chipped outer rim were left out. The fitted circle lies inside the image, so nothing is missing (no M). Reference patch picked by eye for residual resin: the dark, rough, granular band in the upper-left to left crescent (around (500–700, 350–500)). Reference patch picked by eye for zirconia: the smoother, brighter grooved surface in the centre and right (around (1000–1300, 600–900)). No patch grey values were measured. S was drawn as the crescent-shaped band of rough, darker texture along the left and upper-left edge of B, running from the top at about x 700–1050 down to the bottom at about x 900. C is every pixel in S with a grey value of 114 or less.",
+    "review_locations": [
+      "Right side of the inner boundary (x about 1300–1430): this arc is unclear, so check the circle fit there.",
+      "Upper-left corner of B near (510,380): this is a raised fragment with deep dark shadows, so check whether those red pixels are really resin.",
+      "The slanted dark linear feature at about (740–830, 520–690) in the central zirconia area: it was left out of S.",
+      "The lower-centre rough area at about (700–1000, 1150–1350): check whether the residual-resin band reaches further into it.",
+      "The boundary between the crescent of S and the central grooved surface."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"008\",\"cylinder\":\"03\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"008_03.png\",\"analysis_image\":\"008_03/claude-opus-5-5/overlay.png\",\"circle_pixels\":997463,\"visible_pixels\":997463,\"dark_pixels\":32055,\"dark_percent\":3.213653,\"cohesive_area_ratio_percent\":3.213653,\"label\":1,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":null,\"expanded_percent\":null},\"roi_rationale\":\"B is a circle (centre about (868,805), r about 563 px) fitted to the visible arcs of the inner bonding boundary: the left arc at x about 300–540, y about 560–1270; the top edge at y about 245, x about 650–1050; and the lower edge at y about 1360. The right arc is not clearly visible, so the circle was extended to the right from these arcs. The large outer circle and the chipped outer rim were left out. The fitted circle lies inside the image, so nothing is missing (no M). Reference patch picked by eye for residual resin: the dark, rough, granular band in the upper-left to left crescent (around (500–700, 350–500)). Reference patch picked by eye for zirconia: the smoother, brighter grooved surface in the centre and right (around (1000–1300, 600–900)). No patch grey values were measured. S was drawn as the crescent-shaped band of rough, darker texture along the left and upper-left edge of B, running from the top at about x 700–1050 down to the bottom at about x 900. C is every pixel in S with a grey value of 114 or less.\",\"review_locations\":[\"Right side of the inner boundary (x about 1300–1430): this arc is unclear, so check the circle fit there.\",\"Upper-left corner of B near (510,380): this is a raised fragment with deep dark shadows, so check whether those red pixels are really resin.\",\"The slanted dark linear feature at about (740–830, 520–690) in the central zirconia area: it was left out of S.\",\"The lower-centre rough area at about (700–1000, 1150–1350): check whether the residual-resin band reaches further into it.\",\"The boundary between the crescent of S and the central grooved surface.\"]}",
+  "analysis_dir": "results/zero-shot/008_03/claude-opus-5-5",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 868.0,
+          "cy": 805.0,
+          "rx": 565.0,
+          "ry": 562.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                560.0,
+                330.0
+              ],
+              [
+                700.0,
+                255.0
+              ],
+              [
+                1000.0,
+                245.0
+              ],
+              [
+                1060.0,
+                270.0
+              ],
+              [
+                850.0,
+                400.0
+              ],
+              [
+                700.0,
+                500.0
+              ],
+              [
+                560.0,
+                560.0
+              ],
+              [
+                450.0,
+                700.0
+              ],
+              [
+                400.0,
+                850.0
+              ],
+              [
+                430.0,
+                1000.0
+              ],
+              [
+                560.0,
+                1150.0
+              ],
+              [
+                750.0,
+                1270.0
+              ],
+              [
+                900.0,
+                1340.0
+              ],
+              [
+                880.0,
+                1365.0
+              ],
+              [
+                700.0,
+                1350.0
+              ],
+              [
+                540.0,
+                1260.0
+              ],
+              [
+                420.0,
+                1130.0
+              ],
+              [
+                340.0,
+                950.0
+              ],
+              [
+                310.0,
+                750.0
+              ],
+              [
+                350.0,
+                560.0
+              ],
+              [
+                440.0,
+                420.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Inner boundary fitted to the left arc (x~300-540, y~560-1270), top edge (y~245, x~650-1050) and bottom edge (y~1360); right arc not clearly visible."
+      },
+      "result": {
+        "analysis_image": "008_03/claude-opus-5-5/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 997463,
+        "visible_pixels": 997463,
+        "missing_pixels": 0,
+        "search_pixels": 209268,
+        "conflict_pixels": 0,
+        "dark_pixels": 32055,
+        "dark_percent": 3.213653,
+        "cohesive_area_ratio_percent": 3.213653,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

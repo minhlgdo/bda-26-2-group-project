@@ -1,0 +1,190 @@
+{
+  "image": "019_01.png",
+  "model": "claude-opus-5-5",
+  "variant": "zero-shot",
+  "example_images": [],
+  "started_at": "2026-12-12T10:47:48",
+  "elapsed_s": 45.40017662500031,
+  "requests": 2,
+  "input_tokens": 24106,
+  "output_tokens": 1746,
+  "result": {
+    "sample": "019",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "019_01.png",
+    "analysis_image": "019_01/claude-opus-5-5/overlay.png",
+    "circle_pixels": 1102751,
+    "visible_pixels": 1102751,
+    "dark_pixels": 79535,
+    "dark_percent": 7.212417,
+    "cohesive_area_ratio_percent": 7.212417,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "I fitted bonded area B as an ellipse (centre 775,915; semi-axes 590×595 px) to the visible edge of the fracture surface: the left arc (x≈185–230), the top arc (y≈320), the right arc (x≈1360) and the bottom arc (y≈1500). The large outer circle was excluded, and none of the bonded surface is cropped off or hidden. Reference patches were chosen by eye and their grey values were not measured. The residual-resin candidate is the darker, textured band in the upper-middle and right part (about x 450–1300, y 330–1000), which has many dark linear and lenticular features. The exposed-zirconia candidates are the uniformly bright, fine-grained lower half (about x 300–1200, y 1050–1450) and the bright patch on the upper left (about x 320–480, y 480–750). I drew search area S as one polygon around the darker band, from the top boundary down to its lower edge, which runs diagonally from about (340,800) to (1200,1060). S also contains some bright patches (around x 500–750, y 380–500 and x 780–900, y 360–450). Because the threshold is fixed, these add very few pixels to C. C is the pixels in S with grey value ≤114, counted the same way for linear and band-shaped dark areas.",
+    "review_locations": [
+      "Lower boundary of S, which runs diagonally from about (340,800) to (1200,1060): the dark streaks just below it (about x 750–1000, y 1000–1100) were left out of S",
+      "Bright upper-left zone (about x 300–480, y 480–750) and the dark rim beside it at the left edge (about x 250–420, y 430–800): both were left out of S",
+      "Damaged lower-right area (about x 1100–1310, y 1150–1420), which was left out of S",
+      "Dark linear areas next to bright lines in the upper-middle (about x 740–1050, y 430–650): these are counted only where the grey value is ≤114",
+      "Fit of the ellipse at the irregular left and lower-left edge (about x 185–300, y 1100–1350)"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"019\",\"cylinder\":\"01\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"019_01.png\",\"analysis_image\":\"019_01/claude-opus-5-5/overlay.png\",\"circle_pixels\":1102751,\"visible_pixels\":1102751,\"dark_pixels\":79535,\"dark_percent\":7.212417,\"cohesive_area_ratio_percent\":7.212417,\"label\":1,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":null,\"expanded_percent\":null},\"roi_rationale\":\"I fitted bonded area B as an ellipse (centre 775,915; semi-axes 590×595 px) to the visible edge of the fracture surface: the left arc (x≈185–230), the top arc (y≈320), the right arc (x≈1360) and the bottom arc (y≈1500). The large outer circle was excluded, and none of the bonded surface is cropped off or hidden. Reference patches were chosen by eye and their grey values were not measured. The residual-resin candidate is the darker, textured band in the upper-middle and right part (about x 450–1300, y 330–1000), which has many dark linear and lenticular features. The exposed-zirconia candidates are the uniformly bright, fine-grained lower half (about x 300–1200, y 1050–1450) and the bright patch on the upper left (about x 320–480, y 480–750). I drew search area S as one polygon around the darker band, from the top boundary down to its lower edge, which runs diagonally from about (340,800) to (1200,1060). S also contains some bright patches (around x 500–750, y 380–500 and x 780–900, y 360–450). Because the threshold is fixed, these add very few pixels to C. C is the pixels in S with grey value ≤114, counted the same way for linear and band-shaped dark areas.\",\"review_locations\":[\"Lower boundary of S, which runs diagonally from about (340,800) to (1200,1060): the dark streaks just below it (about x 750–1000, y 1000–1100) were left out of S\",\"Bright upper-left zone (about x 300–480, y 480–750) and the dark rim beside it at the left edge (about x 250–420, y 430–800): both were left out of S\",\"Damaged lower-right area (about x 1100–1310, y 1150–1420), which was left out of S\",\"Dark linear areas next to bright lines in the upper-middle (about x 740–1050, y 430–650): these are counted only where the grey value is ≤114\",\"Fit of the ellipse at the irregular left and lower-left edge (about x 185–300, y 1100–1350)\"]}",
+  "analysis_dir": "results/zero-shot/019_01/claude-opus-5-5",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 775.0,
+          "cy": 915.0,
+          "rx": 590.0,
+          "ry": 595.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                480.0,
+                470.0
+              ],
+              [
+                560.0,
+                390.0
+              ],
+              [
+                650.0,
+                340.0
+              ],
+              [
+                800.0,
+                320.0
+              ],
+              [
+                950.0,
+                330.0
+              ],
+              [
+                1100.0,
+                390.0
+              ],
+              [
+                1230.0,
+                500.0
+              ],
+              [
+                1290.0,
+                600.0
+              ],
+              [
+                1320.0,
+                700.0
+              ],
+              [
+                1330.0,
+                850.0
+              ],
+              [
+                1300.0,
+                1000.0
+              ],
+              [
+                1200.0,
+                1060.0
+              ],
+              [
+                1050.0,
+                1010.0
+              ],
+              [
+                900.0,
+                960.0
+              ],
+              [
+                800.0,
+                890.0
+              ],
+              [
+                700.0,
+                860.0
+              ],
+              [
+                550.0,
+                840.0
+              ],
+              [
+                450.0,
+                820.0
+              ],
+              [
+                340.0,
+                800.0
+              ],
+              [
+                330.0,
+                760.0
+              ],
+              [
+                380.0,
+                700.0
+              ],
+              [
+                430.0,
+                620.0
+              ],
+              [
+                490.0,
+                520.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Ellipse fitted to the visible outer edge of the fracture surface: left arc x≈185–230, bottom arc y≈1500, right arc x≈1360, top arc y≈320."
+      },
+      "result": {
+        "analysis_image": "019_01/claude-opus-5-5/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1102751,
+        "visible_pixels": 1102751,
+        "missing_pixels": 0,
+        "search_pixels": 476498,
+        "conflict_pixels": 0,
+        "dark_pixels": 79535,
+        "dark_percent": 7.212417,
+        "cohesive_area_ratio_percent": 7.212417,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

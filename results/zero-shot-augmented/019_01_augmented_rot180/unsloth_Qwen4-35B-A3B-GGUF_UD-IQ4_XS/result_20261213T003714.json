@@ -1,0 +1,165 @@
+{
+  "image": "019_01_augmented_rot180.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "zero-shot-augmented",
+  "example_images": [],
+  "started_at": "2026-12-13T00:37:14",
+  "elapsed_s": 97.55832129200007,
+  "requests": 2,
+  "input_tokens": 19355,
+  "output_tokens": 4450,
+  "result": {
+    "sample": "019",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "019_01_augmented_rot180.png",
+    "analysis_image": "019_01_augmented_rot180/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1101259,
+    "visible_pixels": 1101259,
+    "dark_pixels": 71147,
+    "dark_percent": 6.460515,
+    "cohesive_area_ratio_percent": 6.460515,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": 6.460515,
+      "expanded_percent": 6.733566
+    },
+    "roi_rationale": "Reference patches: bright upper region (e.g. ~(700,300), grey ~180-200, uniform bright zirconia-candidate surface with only sparse dark pits) versus the dark mottled lower band (e.g. ~(700,950), grey mostly <114, dense dark elongated/patchy features = residual-resin candidates). The search area S was therefore set to the dark, mottled band occupying the lower half of the button (polygon spanning x~310-1260, y~750-1240, clipped inside B), which is the only region where the BSE brightness distribution indicates a dense residual-resin candidate population; threshold T=114 applied within S. The entire bonding boundary and specimen surface are visible, so the whole-surface formula 100×N(C)/N(B) was used.",
+    "review_locations": [
+      "Fuzzy upper transition of the dark band (approx. x 450-1250, y 630-760): isolated dark speckles and a linear dark arc adjacent to a bright line; included as conflicting region for the expanded ratio (6.73%)",
+      "Right-side mottled zone (approx. x 1000-1260, y 700-900) where dark patches border bright exposed-looking surface",
+      "Dark rim along the bottom-left bonding boundary (approx. x 280-420, y 850-1000) just outside the drawn S polygon"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"019\", \"cylinder\": \"01\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"019_01_augmented_rot180.png\", \"analysis_image\": \"019_01_augmented_rot180/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 1101259, \"visible_pixels\": 1101259, \"dark_pixels\": 71147, \"dark_percent\": 6.460515, \"cohesive_area_ratio_percent\": 6.460515, \"label\": 1, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": 6.460515, \"expanded_percent\": 6.733566}, \"roi_rationale\": \"Reference patches: bright upper region (e.g. ~(700,300), grey ~180-200, uniform bright zirconia-candidate surface with only sparse dark pits) versus the dark mottled lower band (e.g. ~(700,950), grey mostly <114, dense dark elongated/patchy features = residual-resin candidates). The search area S was therefore set to the dark, mottled band occupying the lower half of the button (polygon spanning x~310-1260, y~750-1240, clipped inside B), which is the only region where the BSE brightness distribution indicates a dense residual-resin candidate population; threshold T=114 applied within S. The entire bonding boundary and specimen surface are visible, so the whole-surface formula 100×N(C)/N(B) was used.\", \"review_locations\": [\"Fuzzy upper transition of the dark band (approx. x 450-1250, y 630-760): isolated dark speckles and a linear dark arc adjacent to a bright line; included as conflicting region for the expanded ratio (6.73%)\", \"Right-side mottled zone (approx. x 1000-1260, y 700-900) where dark patches border bright exposed-looking surface\", \"Dark rim along the bottom-left bonding boundary (approx. x 280-420, y 850-1000) just outside the drawn S polygon\"]}",
+  "analysis_dir": "results/zero-shot-augmented/019_01_augmented_rot180/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 740.0,
+          "cy": 640.0,
+          "rx": 570.0,
+          "ry": 615.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                310.0,
+                820.0
+              ],
+              [
+                420.0,
+                760.0
+              ],
+              [
+                560.0,
+                800.0
+              ],
+              [
+                700.0,
+                780.0
+              ],
+              [
+                850.0,
+                760.0
+              ],
+              [
+                1000.0,
+                750.0
+              ],
+              [
+                1150.0,
+                770.0
+              ],
+              [
+                1260.0,
+                800.0
+              ],
+              [
+                1240.0,
+                980.0
+              ],
+              [
+                1130.0,
+                1120.0
+              ],
+              [
+                950.0,
+                1210.0
+              ],
+              [
+                760.0,
+                1240.0
+              ],
+              [
+                560.0,
+                1190.0
+              ],
+              [
+                400.0,
+                1060.0
+              ],
+              [
+                320.0,
+                930.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "ellipse",
+            "cx": 850.0,
+            "cy": 690.0,
+            "rx": 400.0,
+            "ry": 60.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "boundary_note": "Full inner bonding boundary visible on all sides (top arc y~25-45, bottom y~1230-1255, left x~170-200, right x~1290-1320); ellipse fitted to these four arcs."
+      },
+      "result": {
+        "analysis_image": "019_01_augmented_rot180/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1101259,
+        "visible_pixels": 1101259,
+        "missing_pixels": 0,
+        "search_pixels": 346978,
+        "conflict_pixels": 75333,
+        "dark_pixels": 71147,
+        "dark_percent": 6.460515,
+        "cohesive_area_ratio_percent": 6.460515,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 6.460515,
+          "expanded_percent": 6.733566
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

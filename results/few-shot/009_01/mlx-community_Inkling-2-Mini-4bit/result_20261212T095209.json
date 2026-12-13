@@ -1,0 +1,659 @@
+{
+  "image": "009_01.png",
+  "model": "mlx-community/Inkling-2-Mini-4bit",
+  "variant": "few-shot",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-12T09:52:09",
+  "elapsed_s": 1585.7547747089993,
+  "requests": 5,
+  "input_tokens": 206673,
+  "output_tokens": 46022,
+  "result": {
+    "sample": "009",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "009_01.png",
+    "analysis_image": "009_01/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+    "circle_pixels": 761725,
+    "visible_pixels": 761725,
+    "dark_pixels": 22539,
+    "dark_percent": 2.96,
+    "cohesive_area_ratio_percent": 2.96,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "B was defined as the inner flat-disk (resin button) region, bounded by the sharp dark bevel arcs: top crest ~y=395-405, right bevel arc to ~x=1245, bottom arc ~y=1330, lower-left interior line to ~x=340/1120, and the left edge ~x=300 (partly behind a bright glare bar on the left). The outer bevel/rim ring (the large outer circle) was excluded. S was taken as the same whole inner disk, because its surface is uniformly a sandblasted fine-speckled residual-resin candidate (no clearly separate smooth region inside B; the bevel rim stays outside). Within S, pixels with the original 8-bit grey value <= 114 (T=114) were counted as cohesive-failure. No conflicting regions were found, so no conservative/expanded variation is reported.",
+    "review_locations": [
+      "Bright horizontal glare/artifact bar along the left edge (x<245, y~860-1100) - flat-disk left edge sits just right of it; confirm this is an imaging artifact rather than a cropped/instrument info bar",
+      "Upper-right bevel slope: parallel dark streaks (~x=1060-1240, y=470-830) and the strong arc line (~x=1140-1255) - confirm these are inside the flat-disk boundary (resin face) and not the outer rim",
+      "Lower-right rim crack/loop strokes (~x=1240-1270, y=850-1080) - thin red strokes lie near/outside the yellow edge; confirm they are rim fissures rather than disk surface",
+      "Bottom bevel arc (~y=1330-1390) - confirm the yellow boundary is not cutting off a visible sliver of the disk at the bottom",
+      "Unambiguous central-disk region (x~450-1100, y~500-1200) - uniform fine-speckle texture; verify the fine-speckle texture is treated as residual-resin candidate and no smooth zirconia region was missed inside B"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"009\",\"cylinder\":\"01\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"009_01.png\",\"analysis_image\":\"009_01/mlx-community_Inkling-2-Mini-4bit/overlay.png\",\"circle_pixels\":761725,\"visible_pixels\":761725,\"dark_pixels\":22539,\"dark_percent\":2.96,\"cohesive_area_ratio_percent\":2.96,\"label\":1,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":null,\"expanded_percent\":null},\"roi_rationale\":\"B was defined as the inner flat-disk (resin button) region, bounded by the sharp dark bevel arcs: top crest ~y=395-405, right bevel arc to ~x=1245, bottom arc ~y=1330, lower-left interior line to ~x=340/1120, and the left edge ~x=300 (partly behind a bright glare bar on the left). The outer bevel/rim ring (the large outer circle) was excluded. S was taken as the same whole inner disk, because its surface is uniformly a sandblasted fine-speckled residual-resin candidate (no clearly separate smooth region inside B; the bevel rim stays outside). Within S, pixels with the original 8-bit grey value <= 114 (T=114) were counted as cohesive-failure. No conflicting regions were found, so no conservative/expanded variation is reported.\",\"review_locations\":[\"Bright horizontal glare/artifact bar along the left edge (x<245, y~860-1100) - flat-disk left edge sits just right of it; confirm this is an imaging artifact rather than a cropped/instrument info bar\",\"Upper-right bevel slope: parallel dark streaks (~x=1060-1240, y=470-830) and the strong arc line (~x=1140-1255) - confirm these are inside the flat-disk boundary (resin face) and not the outer rim\",\"Lower-right rim crack/loop strokes (~x=1240-1270, y=850-1080) - thin red strokes lie near/outside the yellow edge; confirm they are rim fissures rather than disk surface\",\"Bottom bevel arc (~y=1330-1390) - confirm the yellow boundary is not cutting off a visible sliver of the disk at the bottom\",\"Unambiguous central-disk region (x~450-1100, y~500-1200) - uniform fine-speckle texture; verify the fine-speckle texture is treated as residual-resin candidate and no smooth zirconia region was missed inside B\"]}",
+  "analysis_dir": "results/few-shot/009_01/mlx-community_Inkling-2-Mini-4bit",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 728.0,
+          "cy": 856.0,
+          "rx": 495.0,
+          "ry": 458.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 728.0,
+            "cy": 856.0,
+            "rx": 470.0,
+            "ry": 438.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Inner flat-disk boundary of the resin button estimated as an axis-aligned ellipse from the bevel arcs (top crest ~y=400, right interior bevel ~x=1240, bottom ~y=1320, left ~x=235 partly behind bright glare bar). Large outer bevel ring excluded."
+      },
+      "result": {
+        "analysis_image": "009_01/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 712215,
+        "visible_pixels": 712215,
+        "missing_pixels": 0,
+        "search_pixels": 646685,
+        "conflict_pixels": 0,
+        "dark_pixels": 8917,
+        "dark_percent": 1.25201,
+        "cohesive_area_ratio_percent": 1.25201,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "polygon",
+          "points": [
+            [
+              620.0,
+              398.0
+            ],
+            [
+              820.0,
+              395.0
+            ],
+            [
+              1030.0,
+              405.0
+            ],
+            [
+              1150.0,
+              450.0
+            ],
+            [
+              1240.0,
+              560.0
+            ],
+            [
+              1275.0,
+              800.0
+            ],
+            [
+              1250.0,
+              1010.0
+            ],
+            [
+              1230.0,
+              1180.0
+            ],
+            [
+              1050.0,
+              1280.0
+            ],
+            [
+              820.0,
+              1320.0
+            ],
+            [
+              550.0,
+              1300.0
+            ],
+            [
+              360.0,
+              1150.0
+            ],
+            [
+              280.0,
+              900.0
+            ],
+            [
+              290.0,
+              650.0
+            ],
+            [
+              380.0,
+              480.0
+            ],
+            [
+              520.0,
+              408.0
+            ]
+          ]
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                626.0,
+                416.0
+              ],
+              [
+                818.0,
+                414.0
+              ],
+              [
+                1019.0,
+                423.0
+              ],
+              [
+                1134.0,
+                466.0
+              ],
+              [
+                1221.0,
+                572.0
+              ],
+              [
+                1254.0,
+                802.0
+              ],
+              [
+                1230.0,
+                1004.0
+              ],
+              [
+                1211.0,
+                1167.0
+              ],
+              [
+                1038.0,
+                1263.0
+              ],
+              [
+                818.0,
+                1302.0
+              ],
+              [
+                558.0,
+                1282.0
+              ],
+              [
+                376.0,
+                1138.0
+              ],
+              [
+                299.0,
+                898.0
+              ],
+              [
+                309.0,
+                658.0
+              ],
+              [
+                395.0,
+                495.0
+              ],
+              [
+                530.0,
+                426.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Inner flat-disk (resin) boundary traced from the sharp dark bevel arcs: top crest ~y=400, right bevel arc to ~x=1275/800, right-lower to ~x=1230/1180, bottom to ~y=1320, lower-left interior line to ~x=330/1000, upper-left to ~x=380/480. Outer bevel ring excluded. Left edge partly behind the bright glare bar."
+      },
+      "result": {
+        "analysis_image": "009_01/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 789374,
+        "visible_pixels": 789374,
+        "missing_pixels": 0,
+        "search_pixels": 727366,
+        "conflict_pixels": 0,
+        "dark_pixels": 20090,
+        "dark_percent": 2.545055,
+        "cohesive_area_ratio_percent": 2.545055,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 3,
+      "args": {
+        "bonded_boundary": {
+          "kind": "polygon",
+          "points": [
+            [
+              610.0,
+              400.0
+            ],
+            [
+              800.0,
+              395.0
+            ],
+            [
+              1020.0,
+              405.0
+            ],
+            [
+              1130.0,
+              445.0
+            ],
+            [
+              1200.0,
+              530.0
+            ],
+            [
+              1240.0,
+              700.0
+            ],
+            [
+              1245.0,
+              850.0
+            ],
+            [
+              1230.0,
+              1000.0
+            ],
+            [
+              1150.0,
+              1190.0
+            ],
+            [
+              1020.0,
+              1280.0
+            ],
+            [
+              820.0,
+              1330.0
+            ],
+            [
+              600.0,
+              1330.0
+            ],
+            [
+              450.0,
+              1270.0
+            ],
+            [
+              340.0,
+              1120.0
+            ],
+            [
+              300.0,
+              900.0
+            ],
+            [
+              325.0,
+              600.0
+            ],
+            [
+              410.0,
+              470.0
+            ],
+            [
+              520.0,
+              408.0
+            ]
+          ]
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                622.0,
+                433.0
+              ],
+              [
+                798.0,
+                428.0
+              ],
+              [
+                1003.0,
+                437.0
+              ],
+              [
+                1105.0,
+                474.0
+              ],
+              [
+                1170.0,
+                553.0
+              ],
+              [
+                1207.0,
+                712.0
+              ],
+              [
+                1212.0,
+                851.0
+              ],
+              [
+                1198.0,
+                991.0
+              ],
+              [
+                1124.0,
+                1167.0
+              ],
+              [
+                1003.0,
+                1251.0
+              ],
+              [
+                817.0,
+                1297.0
+              ],
+              [
+                612.0,
+                1297.0
+              ],
+              [
+                473.0,
+                1242.0
+              ],
+              [
+                371.0,
+                1102.0
+              ],
+              [
+                334.0,
+                898.0
+              ],
+              [
+                357.0,
+                619.0
+              ],
+              [
+                436.0,
+                498.0
+              ],
+              [
+                538.0,
+                440.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Inner flat-disk (resin button) boundary traced from the sharp dark bevel arc: top crest ~y=395-405, right bevel arc to x~1245/850, lower-right to x~1230/1000, bottom arc ~y=1330, lower-left interior line to x~340/1120, left/upper-left to x~300/600 and x~410/470. Outer bevel ring (large circle) excluded."
+      },
+      "result": {
+        "analysis_image": "009_01/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 761725,
+        "visible_pixels": 761725,
+        "missing_pixels": 0,
+        "search_pixels": 658195,
+        "conflict_pixels": 0,
+        "dark_pixels": 15719,
+        "dark_percent": 2.063606,
+        "cohesive_area_ratio_percent": 2.063606,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 4,
+      "args": {
+        "bonded_boundary": {
+          "kind": "polygon",
+          "points": [
+            [
+              610.0,
+              400.0
+            ],
+            [
+              800.0,
+              395.0
+            ],
+            [
+              1020.0,
+              405.0
+            ],
+            [
+              1130.0,
+              445.0
+            ],
+            [
+              1200.0,
+              530.0
+            ],
+            [
+              1240.0,
+              700.0
+            ],
+            [
+              1245.0,
+              850.0
+            ],
+            [
+              1230.0,
+              1000.0
+            ],
+            [
+              1150.0,
+              1190.0
+            ],
+            [
+              1020.0,
+              1280.0
+            ],
+            [
+              820.0,
+              1330.0
+            ],
+            [
+              600.0,
+              1330.0
+            ],
+            [
+              450.0,
+              1270.0
+            ],
+            [
+              340.0,
+              1120.0
+            ],
+            [
+              300.0,
+              900.0
+            ],
+            [
+              325.0,
+              600.0
+            ],
+            [
+              410.0,
+              470.0
+            ],
+            [
+              520.0,
+              408.0
+            ]
+          ]
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                610.0,
+                400.0
+              ],
+              [
+                800.0,
+                395.0
+              ],
+              [
+                1020.0,
+                405.0
+              ],
+              [
+                1130.0,
+                445.0
+              ],
+              [
+                1200.0,
+                530.0
+              ],
+              [
+                1240.0,
+                700.0
+              ],
+              [
+                1245.0,
+                850.0
+              ],
+              [
+                1230.0,
+                1000.0
+              ],
+              [
+                1150.0,
+                1190.0
+              ],
+              [
+                1020.0,
+                1280.0
+              ],
+              [
+                820.0,
+                1330.0
+              ],
+              [
+                600.0,
+                1330.0
+              ],
+              [
+                450.0,
+                1270.0
+              ],
+              [
+                340.0,
+                1120.0
+              ],
+              [
+                300.0,
+                900.0
+              ],
+              [
+                325.0,
+                600.0
+              ],
+              [
+                410.0,
+                470.0
+              ],
+              [
+                520.0,
+                408.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Inner flat-disk (resin button) boundary traced from the sharp dark bevel arc: top crest ~y=395-405, right bevel arc to x~1245/850, lower-right to x~1230/1000, bottom arc ~y=1330, lower-left interior line to x~340/1120, left/upper-left to x~300/600 and x~410/470. Outer bevel ring (large circle) excluded. Left edge partly behind the bright glare bar on the left side."
+      },
+      "result": {
+        "analysis_image": "009_01/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 761725,
+        "visible_pixels": 761725,
+        "missing_pixels": 0,
+        "search_pixels": 761725,
+        "conflict_pixels": 0,
+        "dark_pixels": 22539,
+        "dark_percent": 2.958942,
+        "cohesive_area_ratio_percent": 2.958942,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

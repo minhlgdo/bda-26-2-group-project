@@ -1,0 +1,99 @@
+{
+  "image": "010_02_augmented_rot180.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "few-shot-augmented",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-13T01:51:17",
+  "elapsed_s": 61.50022333299967,
+  "requests": 3,
+  "input_tokens": 57556,
+  "output_tokens": 2253,
+  "result": {
+    "sample": "010",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "010_02_augmented_rot180.png",
+    "analysis_image": "010_02_augmented_rot180/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1149841,
+    "visible_pixels": 1149841,
+    "dark_pixels": 311884,
+    "dark_percent": 27.124098,
+    "cohesive_area_ratio_percent": 27.124098,
+    "label": 2,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "The whole inner bonded surface shows one uniform residual-resin morphology (mid-grey, smooth with diagonal polishing/flow scratches and scattered small dark pits), so the search area S was taken as the entire button interior (circle, centre (650,650), r=560 px), inset from the fitted boundary B (r=605 px) to exclude the debonded rim flaps. Reference patches: resin candidate at approx (600,600) is smooth uniform grey (~150-170); no large bright exposed-zirconia patch exists inside B, only small bright specks within the resin. Within S, pixels with grey value <= 114 (scratch troughs, dark linear marks, pits, and the dense dark cluster near (1050,950) and along the lower-left inner margin) were counted as cohesive failure. The bright rectangular regions at bottom-right/top-left are imaging/charging artifacts over the background and do not cover the specimen surface inside B, so the whole-surface formula was used and no region was treated as conflicting.",
+    "review_locations": [
+      "Dense dark-pit cluster near (1050, 950) - judged cohesive-failure candidate by brightness <=114",
+      "Dark linear/band-shaped marks along the lower-left inner margin (~x=200-400, y=950-1150)",
+      "Upper boundary of fitted circle near (900, 60) where a triangular flap crosses the boundary, if a tighter inner boundary is preferred"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"010\", \"cylinder\": \"02\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"010_02_augmented_rot180.png\", \"analysis_image\": \"010_02_augmented_rot180/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 1149841, \"visible_pixels\": 1149841, \"dark_pixels\": 311884, \"dark_percent\": 27.124098, \"cohesive_area_ratio_percent\": 27.124098, \"label\": 2, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": null, \"expanded_percent\": null}, \"roi_rationale\": \"The whole inner bonded surface shows one uniform residual-resin morphology (mid-grey, smooth with diagonal polishing/flow scratches and scattered small dark pits), so the search area S was taken as the entire button interior (circle, centre (650,650), r=560 px), inset from the fitted boundary B (r=605 px) to exclude the debonded rim flaps. Reference patches: resin candidate at approx (600,600) is smooth uniform grey (~150-170); no large bright exposed-zirconia patch exists inside B, only small bright specks within the resin. Within S, pixels with grey value <= 114 (scratch troughs, dark linear marks, pits, and the dense dark cluster near (1050,950) and along the lower-left inner margin) were counted as cohesive failure. The bright rectangular regions at bottom-right/top-left are imaging/charging artifacts over the background and do not cover the specimen surface inside B, so the whole-surface formula was used and no region was treated as conflicting.\", \"review_locations\": [\"Dense dark-pit cluster near (1050, 950) - judged cohesive-failure candidate by brightness <=114\", \"Dark linear/band-shaped marks along the lower-left inner margin (~x=200-400, y=950-1150)\", \"Upper boundary of fitted circle near (900, 60) where a triangular flap crosses the boundary, if a tighter inner boundary is preferred\"]}",
+  "analysis_dir": "results/few-shot-augmented/010_02_augmented_rot180/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 650.0,
+          "cy": 650.0,
+          "r": 605.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 650.0,
+            "cy": 650.0,
+            "r": 560.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Full inner bonding boundary visible; circle fitted to button edge arcs at top (~y=25), left (~x=60), bottom (~y=1280) and right (~x=1250). Debonded rim flaps excluded."
+      },
+      "result": {
+        "analysis_image": "010_02_augmented_rot180/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1149841,
+        "visible_pixels": 1149841,
+        "missing_pixels": 0,
+        "search_pixels": 985093,
+        "conflict_pixels": 0,
+        "dark_pixels": 311884,
+        "dark_percent": 27.124098,
+        "cohesive_area_ratio_percent": 27.124098,
+        "label": 2,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

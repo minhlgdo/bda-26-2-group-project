@@ -1,0 +1,320 @@
+{
+  "image": "029_01_augmented_bright.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "zero-shot-augmented",
+  "example_images": [],
+  "started_at": "2026-12-13T01:11:38",
+  "elapsed_s": 124.44731745799982,
+  "requests": 2,
+  "input_tokens": 20781,
+  "output_tokens": 6096,
+  "result": {
+    "sample": "029",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "029_01_augmented_bright.png",
+    "analysis_image": "029_01_augmented_bright/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 941291,
+    "visible_pixels": 941291,
+    "dark_pixels": 27990,
+    "dark_percent": 2.973576,
+    "cohesive_area_ratio_percent": 2.973576,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": 2.443771,
+      "expanded_percent": 2.973576
+    },
+    "roi_rationale": "Reference patches: (a) residual-resin candidate patch at ~(700,520) in the upper band shows a mottled, darker texture with linear/band-shaped dark features whose grey values frequently fall at or below T=114; (b) exposed/bright patch at ~(760,1100) in the lower centre shows a smooth, uniform light-grey flow surface with grey values well above 114. The search area S was therefore set to the upper and right-hand mottled band of the button (from the upper bonding boundary down to the transition with the smooth bright fan, plus the dark-textured right-edge strip), where dark linear, band-shaped and pit-like features occur. Slightly scattered dark specks inside S are counted as cohesive failure at T=114; the smooth bright lower region was excluded from S because its dark specks are isolated pits in a bright surface rather than cohesive-resin features. The whole bonding boundary is visible, so the whole-surface formula was used and T was not adjusted.",
+    "review_locations": [
+      "Lower boundary of S through the mid grey mottled transition band (~x 450-1100, y 700-1050): if this band were treated as search area, additional dark pixels would join the numerator",
+      "Orange-outlined bright fan wedge (~x 820-1200, y 500-900) with mixed bright streaks and dark speck rows: conservative reading excludes it, expanded reading includes it",
+      "Right-edge strip along the jagged boundary (~x 1100-1210, y 600-1000) where dark texture abuts the bonded edge",
+      "Left upper boundary segment near (320-430, 560-700) where the traced B boundary runs close to the blurred resin edge"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"029\", \"cylinder\": \"01\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"029_01_augmented_bright.png\", \"analysis_image\": \"029_01_augmented_bright/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 941291, \"visible_pixels\": 941291, \"dark_pixels\": 27990, \"dark_percent\": 2.973576, \"cohesive_area_ratio_percent\": 2.973576, \"label\": 1, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": 2.443771, \"expanded_percent\": 2.973576}, \"roi_rationale\": \"Reference patches: (a) residual-resin candidate patch at ~(700,520) in the upper band shows a mottled, darker texture with linear/band-shaped dark features whose grey values frequently fall at or below T=114; (b) exposed/bright patch at ~(760,1100) in the lower centre shows a smooth, uniform light-grey flow surface with grey values well above 114. The search area S was therefore set to the upper and right-hand mottled band of the button (from the upper bonding boundary down to the transition with the smooth bright fan, plus the dark-textured right-edge strip), where dark linear, band-shaped and pit-like features occur. Slightly scattered dark specks inside S are counted as cohesive failure at T=114; the smooth bright lower region was excluded from S because its dark specks are isolated pits in a bright surface rather than cohesive-resin features. The whole bonding boundary is visible, so the whole-surface formula was used and T was not adjusted.\", \"review_locations\": [\"Lower boundary of S through the mid grey mottled transition band (~x 450-1100, y 700-1050): if this band were treated as search area, additional dark pixels would join the numerator\", \"Orange-outlined bright fan wedge (~x 820-1200, y 500-900) with mixed bright streaks and dark speck rows: conservative reading excludes it, expanded reading includes it\", \"Right-edge strip along the jagged boundary (~x 1100-1210, y 600-1000) where dark texture abuts the bonded edge\", \"Left upper boundary segment near (320-430, 560-700) where the traced B boundary runs close to the blurred resin edge\"]}",
+  "analysis_dir": "results/zero-shot-augmented/029_01_augmented_bright/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "polygon",
+          "points": [
+            [
+              390.0,
+              560.0
+            ],
+            [
+              560.0,
+              440.0
+            ],
+            [
+              760.0,
+              395.0
+            ],
+            [
+              960.0,
+              425.0
+            ],
+            [
+              1090.0,
+              480.0
+            ],
+            [
+              1170.0,
+              560.0
+            ],
+            [
+              1205.0,
+              680.0
+            ],
+            [
+              1215.0,
+              800.0
+            ],
+            [
+              1200.0,
+              900.0
+            ],
+            [
+              1215.0,
+              1000.0
+            ],
+            [
+              1240.0,
+              1100.0
+            ],
+            [
+              1250.0,
+              1250.0
+            ],
+            [
+              1190.0,
+              1330.0
+            ],
+            [
+              1160.0,
+              1420.0
+            ],
+            [
+              1080.0,
+              1480.0
+            ],
+            [
+              950.0,
+              1510.0
+            ],
+            [
+              820.0,
+              1520.0
+            ],
+            [
+              700.0,
+              1490.0
+            ],
+            [
+              560.0,
+              1440.0
+            ],
+            [
+              430.0,
+              1380.0
+            ],
+            [
+              330.0,
+              1300.0
+            ],
+            [
+              230.0,
+              1230.0
+            ],
+            [
+              160.0,
+              1150.0
+            ],
+            [
+              150.0,
+              1050.0
+            ],
+            [
+              180.0,
+              950.0
+            ],
+            [
+              250.0,
+              830.0
+            ],
+            [
+              320.0,
+              700.0
+            ]
+          ]
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                420.0,
+                600.0
+              ],
+              [
+                540.0,
+                460.0
+              ],
+              [
+                700.0,
+                410.0
+              ],
+              [
+                900.0,
+                415.0
+              ],
+              [
+                1060.0,
+                470.0
+              ],
+              [
+                1160.0,
+                555.0
+              ],
+              [
+                1200.0,
+                660.0
+              ],
+              [
+                1210.0,
+                790.0
+              ],
+              [
+                1200.0,
+                900.0
+              ],
+              [
+                1160.0,
+                1000.0
+              ],
+              [
+                1060.0,
+                1000.0
+              ],
+              [
+                980.0,
+                900.0
+              ],
+              [
+                880.0,
+                820.0
+              ],
+              [
+                760.0,
+                760.0
+              ],
+              [
+                620.0,
+                740.0
+              ],
+              [
+                500.0,
+                700.0
+              ],
+              [
+                430.0,
+                660.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                820.0,
+                560.0
+              ],
+              [
+                950.0,
+                520.0
+              ],
+              [
+                1080.0,
+                500.0
+              ],
+              [
+                1150.0,
+                560.0
+              ],
+              [
+                1190.0,
+                680.0
+              ],
+              [
+                1195.0,
+                800.0
+              ],
+              [
+                1150.0,
+                900.0
+              ],
+              [
+                1050.0,
+                870.0
+              ],
+              [
+                950.0,
+                790.0
+              ],
+              [
+                870.0,
+                700.0
+              ],
+              [
+                820.0,
+                620.0
+              ]
+            ]
+          }
+        ],
+        "boundary_note": "Inner bonding boundary traced as a polygon over the fully visible resin-button outline: upper arc from (390,560) through (760,395) to (1090,480), right edge with jagged notches down to (1250,1250), scalloped petal-shaped bottom edge around y=1380-1520, and left edge via (160,1150)-(180,950)-(320,700). The large outer ring arc (top, radius larger) was excluded. No cropping of the bonded area detected; the whole outline lies inside the 1536x1536 frame."
+      },
+      "result": {
+        "analysis_image": "029_01_augmented_bright/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 941291,
+        "visible_pixels": 941291,
+        "missing_pixels": 0,
+        "search_pixels": 279856,
+        "conflict_pixels": 100616,
+        "dark_pixels": 27990,
+        "dark_percent": 2.973576,
+        "cohesive_area_ratio_percent": 2.973576,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 2.443771,
+          "expanded_percent": 2.973576
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

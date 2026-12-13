@@ -1,0 +1,390 @@
+{
+  "image": "012_02.png",
+  "model": "gpt-6.2-sol",
+  "variant": "few-shot",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-12T11:25:51",
+  "elapsed_s": 67.0324435000075,
+  "requests": 2,
+  "input_tokens": 43261,
+  "output_tokens": 1497,
+  "result": {
+    "sample": "012",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "012_02.png",
+    "analysis_image": "012_02/gpt-6.2-sol/overlay.png",
+    "circle_pixels": 802603,
+    "visible_pixels": 802603,
+    "dark_pixels": 89224,
+    "dark_percent": 11.116829,
+    "cohesive_area_ratio_percent": 11.116829,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": 10.130912,
+      "expanded_percent": 11.280795
+    },
+    "roi_rationale": "The inner bonding ellipse was fitted to the right, lower-right, bottom, and lower-left arcs, using the upper-right and left transitions as checks. The irregular upper projection and wider outer skirt were excluded. The entire fitted footprint is in frame. A reference patch near (1110, 920) shows relatively dark, coarse mottling and linear features consistent with residual resin; a patch near (730, 550) is relatively bright and more uniform, consistent with exposed zirconia. These are visual brightness comparisons, not measured patch means. The search area follows the central-to-lower striations and the rough right and bottom sectors, rather than the brighter upper field. Only uncorrected PNG pixels at or below grey level 114 were counted within the search area.",
+    "review_locations": [
+      "Upper margin of the striated field (x≈443–1014, y≈690–897): check where faint dark lines become continuous with the main striations.",
+      "Lower-right mottled patch (x≈795–1158, y≈1065–1353): check the sparse dark markings within the brighter field where it meets the darker rim."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\n  \"sample\": \"012\",\n  \"cylinder\": \"02\",\n  \"diameter_mm\": null,\n  \"maximum_load_N\": null,\n  \"bonded_area_mm2\": null,\n  \"SBS_MPa\": null,\n  \"cohesive_area_mm2\": null,\n  \"SEM_image\": \"012_02.png\",\n  \"analysis_image\": \"012_02/gpt-6.2-sol/overlay.png\",\n  \"circle_pixels\": 802603,\n  \"visible_pixels\": 802603,\n  \"dark_pixels\": 89224,\n  \"dark_percent\": 11.116829,\n  \"cohesive_area_ratio_percent\": 11.116829,\n  \"label\": 1,\n  \"calculation_method\": \"whole surface measured\",\n  \"threshold_T\": 114,\n  \"occlusion_ratio_percent\": null,\n  \"occlusion_location\": null,\n  \"reading_variation\": {\n    \"conservative_percent\": 10.130912,\n    \"expanded_percent\": 11.280795\n  },\n  \"roi_rationale\": \"The inner bonding ellipse was fitted to the right, lower-right, bottom, and lower-left arcs, using the upper-right and left transitions as checks. The irregular upper projection and wider outer skirt were excluded. The entire fitted footprint is in frame. A reference patch near (1110, 920) shows relatively dark, coarse mottling and linear features consistent with residual resin; a patch near (730, 550) is relatively bright and more uniform, consistent with exposed zirconia. These are visual brightness comparisons, not measured patch means. The search area follows the central-to-lower striations and the rough right and bottom sectors, rather than the brighter upper field. Only uncorrected PNG pixels at or below grey level 114 were counted within the search area.\",\n  \"review_locations\": [\n    \"Upper margin of the striated field (x≈443–1014, y≈690–897): check where faint dark lines become continuous with the main striations.\",\n    \"Lower-right mottled patch (x≈795–1158, y≈1065–1353): check the sparse dark markings within the brighter field where it meets the darker rim.\"\n  ]\n}",
+  "analysis_dir": "results/few-shot/012_02/gpt-6.2-sol",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 749.0,
+          "cy": 919.0,
+          "rx": 500.0,
+          "ry": 511.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                235.0,
+                1055.0
+              ],
+              [
+                282.0,
+                1000.0
+              ],
+              [
+                355.0,
+                975.0
+              ],
+              [
+                412.0,
+                920.0
+              ],
+              [
+                449.0,
+                872.0
+              ],
+              [
+                500.0,
+                831.0
+              ],
+              [
+                564.0,
+                789.0
+              ],
+              [
+                626.0,
+                778.0
+              ],
+              [
+                687.0,
+                769.0
+              ],
+              [
+                754.0,
+                744.0
+              ],
+              [
+                821.0,
+                738.0
+              ],
+              [
+                882.0,
+                731.0
+              ],
+              [
+                949.0,
+                725.0
+              ],
+              [
+                1003.0,
+                739.0
+              ],
+              [
+                1051.0,
+                722.0
+              ],
+              [
+                1092.0,
+                686.0
+              ],
+              [
+                1132.0,
+                642.0
+              ],
+              [
+                1172.0,
+                649.0
+              ],
+              [
+                1232.0,
+                736.0
+              ],
+              [
+                1282.0,
+                818.0
+              ],
+              [
+                1290.0,
+                1029.0
+              ],
+              [
+                1238.0,
+                1154.0
+              ],
+              [
+                1168.0,
+                1276.0
+              ],
+              [
+                1084.0,
+                1362.0
+              ],
+              [
+                965.0,
+                1420.0
+              ],
+              [
+                838.0,
+                1450.0
+              ],
+              [
+                658.0,
+                1450.0
+              ],
+              [
+                524.0,
+                1411.0
+              ],
+              [
+                416.0,
+                1340.0
+              ],
+              [
+                320.0,
+                1246.0
+              ],
+              [
+                260.0,
+                1162.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                795.0,
+                1284.0
+              ],
+              [
+                830.0,
+                1225.0
+              ],
+              [
+                864.0,
+                1174.0
+              ],
+              [
+                913.0,
+                1125.0
+              ],
+              [
+                949.0,
+                1099.0
+              ],
+              [
+                974.0,
+                1069.0
+              ],
+              [
+                1005.0,
+                1066.0
+              ],
+              [
+                1058.0,
+                1091.0
+              ],
+              [
+                1088.0,
+                1065.0
+              ],
+              [
+                1126.0,
+                1067.0
+              ],
+              [
+                1158.0,
+                1099.0
+              ],
+              [
+                1148.0,
+                1162.0
+              ],
+              [
+                1119.0,
+                1223.0
+              ],
+              [
+                1078.0,
+                1275.0
+              ],
+              [
+                1025.0,
+                1315.0
+              ],
+              [
+                957.0,
+                1339.0
+              ],
+              [
+                897.0,
+                1353.0
+              ],
+              [
+                840.0,
+                1351.0
+              ],
+              [
+                796.0,
+                1326.0
+              ]
+            ]
+          },
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                443.0,
+                868.0
+              ],
+              [
+                481.0,
+                803.0
+              ],
+              [
+                548.0,
+                757.0
+              ],
+              [
+                609.0,
+                735.0
+              ],
+              [
+                671.0,
+                715.0
+              ],
+              [
+                739.0,
+                694.0
+              ],
+              [
+                811.0,
+                690.0
+              ],
+              [
+                877.0,
+                695.0
+              ],
+              [
+                941.0,
+                690.0
+              ],
+              [
+                1009.0,
+                716.0
+              ],
+              [
+                1014.0,
+                742.0
+              ],
+              [
+                952.0,
+                748.0
+              ],
+              [
+                899.0,
+                757.0
+              ],
+              [
+                826.0,
+                759.0
+              ],
+              [
+                752.0,
+                775.0
+              ],
+              [
+                695.0,
+                795.0
+              ],
+              [
+                623.0,
+                804.0
+              ],
+              [
+                570.0,
+                817.0
+              ],
+              [
+                507.0,
+                848.0
+              ],
+              [
+                467.0,
+                897.0
+              ]
+            ]
+          }
+        ],
+        "boundary_note": "Fitted to the inner right, lower-right, bottom and lower-left arcs, with the upper-right and left transitions as checks. The irregular upper projection and wider peripheral skirt were not used as the bonding boundary. The fitted footprint is entirely in frame."
+      },
+      "result": {
+        "analysis_image": "012_02/gpt-6.2-sol/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 802603,
+        "visible_pixels": 802603,
+        "missing_pixels": 0,
+        "search_pixels": 530755,
+        "conflict_pixels": 106890,
+        "dark_pixels": 89224,
+        "dark_percent": 11.116829,
+        "cohesive_area_ratio_percent": 11.116829,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 10.130912,
+          "expanded_percent": 11.280795
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

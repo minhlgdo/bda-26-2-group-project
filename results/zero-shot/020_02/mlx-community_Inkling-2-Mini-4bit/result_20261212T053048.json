@@ -1,0 +1,284 @@
+{
+  "image": "020_02.png",
+  "model": "mlx-community/Inkling-2-Mini-4bit",
+  "variant": "zero-shot",
+  "example_images": [],
+  "started_at": "2026-12-12T05:30:48",
+  "elapsed_s": 710.8755787080008,
+  "requests": 6,
+  "input_tokens": 132829,
+  "output_tokens": 23170,
+  "result": {
+    "sample": "020",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "020_02.png",
+    "analysis_image": "020_02/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+    "circle_pixels": 1539297,
+    "visible_pixels": 1434124,
+    "dark_pixels": 140477,
+    "dark_percent": 9.795318,
+    "cohesive_area_ratio_percent": 9.795318,
+    "label": 1,
+    "calculation_method": "estimated from visible-area ratio",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": 6.832535,
+    "occlusion_location": "bottom and right image edges of the frame (the disk extends past the bottom edge over x≈550–1314 and past the right edge over y≈600–1300)",
+    "reading_variation": {
+      "conservative_percent": 9.23386,
+      "expanded_percent": 9.795318
+    },
+    "roi_rationale": "Reference patches: residual-resin candidate at (850,1250) in the dense dark band (greyvalues cluster below ~114, roughly 60-110), exposed-zirconia candidate at (700,600) in the bright upper region (greyvalues ~145-170). The transition between them is a gradual stippled band, not a sharp edge, so S was limited to the dark lower band (ellipse centred ~(870,1215), ~560×320 px) rather than the whole disk; the threshold T=114 is applied unchanged within S.",
+    "review_locations": [
+      "lower-right interior rim / magenta band along the right and bottom image edges (excluded missing area M)",
+      "top of the dark band / orange conflict ellipse (y≈905–1055): gradual light-to-dark transition strip where including it moves the whole-surface ratio between 9.23% (conservative) and 9.80% (expanded)",
+      "lower-left rim of the disk and the ragged edge near (230,880)/(550,1536) where the boundary was inferred from arcs",
+      "upper bright region around (700,600) and (900,500) where no pixels should reach T=114"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"020\", \"cylinder\": \"02\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"020_02.png\", \"analysis_image\": \"020_02/mlx-community_Inkling-2-Mini-4bit/overlay.png\", \"circle_pixels\": 1539297, \"visible_pixels\": 1434124, \"dark_pixels\": 140477, \"dark_percent\": 9.795318, \"cohesive_area_ratio_percent\": 9.795318, \"label\": 1, \"calculation_method\": \"estimated from visible-area ratio\", \"threshold_T\": 114, \"occlusion_ratio_percent\": 6.832535, \"occlusion_location\": \"bottom and right image edges of the frame (the disk extends past the bottom edge over x≈550–1314 and past the right edge over y≈600–1300)\", \"reading_variation\": {\"conservative_percent\": 9.23386, \"expanded_percent\": 9.795318}, \"roi_rationale\": \"Reference patches: residual-resin candidate at (850,1250) in the dense dark band (greyvalues cluster below ~114, roughly 60-110), exposed-zirconia candidate at (700,600) in the bright upper region (greyvalues ~145-170). The transition between them is a gradual stippled band, not a sharp edge, so S was limited to the dark lower band (ellipse centred ~(870,1215), ~560×320 px) rather than the whole disk; the threshold T=114 is applied unchanged within S.\", \"review_locations\": [\"lower-right interior rim / magenta band along the right and bottom image edges (excluded missing area M)\", \"top of the dark band / orange conflict ellipse (y≈905–1055): gradual light-to-dark transition strip where including it moves the whole-surface ratio between 9.23% (conservative) and 9.80% (expanded)\", \"lower-left rim of the disk and the ragged edge near (230,880)/(550,1536) where the boundary was inferred from arcs\", \"upper bright region around (700,600) and (900,500) where no pixels should reach T=114\"]}",
+  "analysis_dir": "results/zero-shot/020_02/mlx-community_Inkling-2-Mini-4bit",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 900.0,
+          "cy": 900.0,
+          "r": 680.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 870.0,
+            "cy": 1200.0,
+            "rx": 560.0,
+            "ry": 310.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "ellipse",
+            "cx": 870.0,
+            "cy": 980.0,
+            "rx": 330.0,
+            "ry": 75.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "boundary_note": "Visible arcs: top-left rim (from left edge near (230,720) up over the top to the upper-right rim around (1500,600)) and the lower-left edge (down to the bottom edge near x~660). The boundary continues past the bottom (y=1536) and right (x=1536) image edges, so the full circle is inferred from the visible arcs."
+      },
+      "result": {
+        "analysis_image": "020_02/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1452649,
+        "visible_pixels": 1423763,
+        "missing_pixels": 28886,
+        "search_pixels": 544238,
+        "conflict_pixels": 77727,
+        "dark_pixels": 131659,
+        "dark_percent": 9.247255,
+        "cohesive_area_ratio_percent": 9.247255,
+        "label": 1,
+        "calculation_method": "estimated from visible-area ratio",
+        "occlusion_ratio_percent": 1.988505,
+        "reading_variation": {
+          "conservative_percent": 8.681712,
+          "expanded_percent": 9.247255
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 898.0,
+          "cy": 908.0,
+          "r": 664.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 870.0,
+            "cy": 1200.0,
+            "rx": 560.0,
+            "ry": 310.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "ellipse",
+            "cx": 870.0,
+            "cy": 980.0,
+            "rx": 330.0,
+            "ry": 75.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "boundary_note": "Visible arcs: top-left rim (from left rim near (230,880) up over the top to the right rim around (1486,600)) and the lower-left rim down to the bottom edge near x~680. The boundary continues past the bottom (y=1536) and right (x=1536) edges, so the full circle is inferred from the visible arcs."
+      },
+      "result": {
+        "analysis_image": "020_02/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1385005,
+        "visible_pixels": 1367827,
+        "missing_pixels": 17178,
+        "search_pixels": 542122,
+        "conflict_pixels": 77727,
+        "dark_pixels": 131478,
+        "dark_percent": 9.61218,
+        "cohesive_area_ratio_percent": 9.61218,
+        "label": 1,
+        "calculation_method": "estimated from visible-area ratio",
+        "occlusion_ratio_percent": 1.240284,
+        "reading_variation": {
+          "conservative_percent": 9.02351,
+          "expanded_percent": 9.61218
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 3,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 931.0,
+          "cy": 950.0,
+          "r": 700.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 870.0,
+            "cy": 1200.0,
+            "rx": 560.0,
+            "ry": 310.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "ellipse",
+            "cx": 870.0,
+            "cy": 980.0,
+            "rx": 330.0,
+            "ry": 75.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "boundary_note": "Visible arcs: top rim (y~250, x 700-1050), top-right rim (down to (1486,600)), left rim (to (235,880)) and lower-left rim down to the bottom edge (x~550, y=1536). The boundary continues past the bottom (y=1536) and right (x=1536) image edges; the full circle is inferred from these arcs."
+      },
+      "result": {
+        "analysis_image": "020_02/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1539297,
+        "visible_pixels": 1434124,
+        "missing_pixels": 105173,
+        "search_pixels": 545345,
+        "conflict_pixels": 77727,
+        "dark_pixels": 131752,
+        "dark_percent": 9.186932,
+        "cohesive_area_ratio_percent": 9.186932,
+        "label": 1,
+        "calculation_method": "estimated from visible-area ratio",
+        "occlusion_ratio_percent": 6.832535,
+        "reading_variation": {
+          "conservative_percent": 8.625475,
+          "expanded_percent": 9.186932
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 4,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 931.0,
+          "cy": 950.0,
+          "r": 700.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 870.0,
+            "cy": 1215.0,
+            "rx": 560.0,
+            "ry": 320.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "ellipse",
+            "cx": 870.0,
+            "cy": 980.0,
+            "rx": 330.0,
+            "ry": 75.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "boundary_note": "Visible arcs: top rim (y~250, x 700-1050), top-right rim (down to (1486,600)), left rim (to (235,880)) and lower-left rim down to the bottom edge (x~550, y=1536). The boundary continues past the bottom (y=1536) and right (x=1536) image edges; the full circle is inferred from these arcs."
+      },
+      "result": {
+        "analysis_image": "020_02/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1539297,
+        "visible_pixels": 1434124,
+        "missing_pixels": 105173,
+        "search_pixels": 562905,
+        "conflict_pixels": 77727,
+        "dark_pixels": 140477,
+        "dark_percent": 9.795318,
+        "cohesive_area_ratio_percent": 9.795318,
+        "label": 1,
+        "calculation_method": "estimated from visible-area ratio",
+        "occlusion_ratio_percent": 6.832535,
+        "reading_variation": {
+          "conservative_percent": 9.23386,
+          "expanded_percent": 9.795318
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

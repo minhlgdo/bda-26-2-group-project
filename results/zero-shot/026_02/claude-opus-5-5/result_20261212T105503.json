@@ -1,0 +1,217 @@
+{
+  "image": "026_02.png",
+  "model": "claude-opus-5-5",
+  "variant": "zero-shot",
+  "example_images": [],
+  "started_at": "2026-12-12T10:55:03",
+  "elapsed_s": 33.059888540999964,
+  "requests": 2,
+  "input_tokens": 24278,
+  "output_tokens": 1649,
+  "result": {
+    "sample": "026",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "026_02.png",
+    "analysis_image": "026_02/claude-opus-5-5/overlay.png",
+    "circle_pixels": 1188165,
+    "visible_pixels": 1188165,
+    "dark_pixels": 35124,
+    "dark_percent": 2.956155,
+    "cohesive_area_ratio_percent": 2.956155,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": 2.956155,
+      "expanded_percent": 3.139884
+    },
+    "roi_rationale": "Bonded area B is a circle (centre 850,740, r 615 px) fitted to the inner rim arcs on the left (~x235), right (~x1465), top (~y125) and bottom (~y1355). The larger outer circle that reaches y≈1480 was left out. The resin button lies fully inside the image, so nothing is missing. Reference patches were not measured with the tool, so the patch locations below are approximate and no grey values were recorded. Resin-candidate patch: the darker, rough-textured lower band near (750,1150). Zirconia-candidate patch: the brighter, smooth upper/central area with fine striations near (850,500). Search area S is the darker lower band, which curves from about (440,1100) through the lower centre and up to the right edge near (1445,850). Inside S, pixels with grey value ≤114 make up C. These are mostly small linear and spot-like dark areas, not a continuous dark sheet. The left rim band (x≈245–440, y≈610–1100) has a cracked, layered texture whose reading is uncertain, so it was treated as a conflict region.",
+    "review_locations": [
+      "Left rim band x≈245–440, y≈610–1100 (cracked layered region, conflict)",
+      "Boundary between the darker lower band and the brighter striated area, near (870–1000, 1040–1180)",
+      "Right edge dark band near (1300–1440, 850–1100)",
+      "Upper-right rough region near (1250–1380, 550–720), not included in S"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"026\",\"cylinder\":\"02\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"026_02.png\",\"analysis_image\":\"026_02/claude-opus-5-5/overlay.png\",\"circle_pixels\":1188165,\"visible_pixels\":1188165,\"dark_pixels\":35124,\"dark_percent\":2.956155,\"cohesive_area_ratio_percent\":2.956155,\"label\":1,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":2.956155,\"expanded_percent\":3.139884},\"roi_rationale\":\"Bonded area B is a circle (centre 850,740, r 615 px) fitted to the inner rim arcs on the left (~x235), right (~x1465), top (~y125) and bottom (~y1355). The larger outer circle that reaches y≈1480 was left out. The resin button lies fully inside the image, so nothing is missing. Reference patches were not measured with the tool, so the patch locations below are approximate and no grey values were recorded. Resin-candidate patch: the darker, rough-textured lower band near (750,1150). Zirconia-candidate patch: the brighter, smooth upper/central area with fine striations near (850,500). Search area S is the darker lower band, which curves from about (440,1100) through the lower centre and up to the right edge near (1445,850). Inside S, pixels with grey value ≤114 make up C. These are mostly small linear and spot-like dark areas, not a continuous dark sheet. The left rim band (x≈245–440, y≈610–1100) has a cracked, layered texture whose reading is uncertain, so it was treated as a conflict region.\",\"review_locations\":[\"Left rim band x≈245–440, y≈610–1100 (cracked layered region, conflict)\",\"Boundary between the darker lower band and the brighter striated area, near (870–1000, 1040–1180)\",\"Right edge dark band near (1300–1440, 850–1100)\",\"Upper-right rough region near (1250–1380, 550–720), not included in S\"]}",
+  "analysis_dir": "results/zero-shot/026_02/claude-opus-5-5",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 850.0,
+          "cy": 740.0,
+          "r": 615.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                440.0,
+                1100.0
+              ],
+              [
+                560.0,
+                1000.0
+              ],
+              [
+                650.0,
+                950.0
+              ],
+              [
+                760.0,
+                960.0
+              ],
+              [
+                870.0,
+                1040.0
+              ],
+              [
+                960.0,
+                1110.0
+              ],
+              [
+                1000.0,
+                1180.0
+              ],
+              [
+                1080.0,
+                1180.0
+              ],
+              [
+                1200.0,
+                1100.0
+              ],
+              [
+                1330.0,
+                1000.0
+              ],
+              [
+                1400.0,
+                900.0
+              ],
+              [
+                1445.0,
+                850.0
+              ],
+              [
+                1440.0,
+                980.0
+              ],
+              [
+                1360.0,
+                1130.0
+              ],
+              [
+                1250.0,
+                1250.0
+              ],
+              [
+                1100.0,
+                1330.0
+              ],
+              [
+                900.0,
+                1352.0
+              ],
+              [
+                700.0,
+                1320.0
+              ],
+              [
+                560.0,
+                1240.0
+              ],
+              [
+                470.0,
+                1160.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                245.0,
+                640.0
+              ],
+              [
+                300.0,
+                610.0
+              ],
+              [
+                350.0,
+                760.0
+              ],
+              [
+                345.0,
+                900.0
+              ],
+              [
+                380.0,
+                1000.0
+              ],
+              [
+                440.0,
+                1100.0
+              ],
+              [
+                400.0,
+                1060.0
+              ],
+              [
+                300.0,
+                960.0
+              ],
+              [
+                245.0,
+                850.0
+              ]
+            ]
+          }
+        ],
+        "boundary_note": "Circle fitted to the visible inner rim arcs: left (~x235), right (~x1465), top (~y125) and bottom (~y1355). The large outer circle was excluded."
+      },
+      "result": {
+        "analysis_image": "026_02/claude-opus-5-5/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1188165,
+        "visible_pixels": 1188165,
+        "missing_pixels": 0,
+        "search_pixels": 211313,
+        "conflict_pixels": 33706,
+        "dark_pixels": 35124,
+        "dark_percent": 2.956155,
+        "cohesive_area_ratio_percent": 2.956155,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 2.956155,
+          "expanded_percent": 3.139884
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "image": "019_01_augmented_rot180.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "few-shot-augmented",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-13T02:13:16",
+  "elapsed_s": 86.04219466699942,
+  "requests": 3,
+  "input_tokens": 62669,
+  "output_tokens": 3081,
+  "result": {
+    "sample": "019",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "019_01_augmented_rot180.png",
+    "analysis_image": "019_01_augmented_rot180/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1093557,
+    "visible_pixels": 1093557,
+    "dark_pixels": 76083,
+    "dark_percent": 6.957388,
+    "cohesive_area_ratio_percent": 6.957388,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": 6.553294,
+      "expanded_percent": 6.957388
+    },
+    "roi_rationale": "Total bonded area B was taken as the small inner resin button; its boundary is fully visible, so a circle (centre ~758,622; r ~590 px) was fitted to the rim arcs on the top, left, right and bottom, excluding the surrounding specimen surface and the outer region. Within B, the surface splits into a brighter, smoother speckled upper zone and a darker, mottled lower zone. The search area S was set to the lower dark mottled zone (ellipse centred ~740,860) where residual-resin candidates with grey values near or below T=114 occur, plus the diagonal streaked band in the mid-left (ellipse ~560,590) whose darker linear/dab-like streaks adjacent to brighter areas are ambiguous: they may be resin flow lines on adhesive-failed surface rather than cohesive-failure texture. Only pixels with original grey value <= 114 inside S were counted as cohesive failure (C, red).",
+    "review_locations": [
+      "Diagonal streaked band, mid-left of the button (approx. x 350-770, y 480-700, PNG pixels): whether the dark streaks belong to cohesive-failure texture or are flow lines on a smooth failed interface (this is the flagged conflict region, conservative 6.55% vs expanded 6.96%).",
+      "Boundary of the dark mottled zone in the lower half (approx. y 700-1200): upper edge of the search area where mottled texture fades into the brighter smooth zone.",
+      "Lower rim of the button (approx. y 1150-1220): rough dark band along the bond edge, partially included by S."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"019\", \"cylinder\": \"01\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"019_01_augmented_rot180.png\", \"analysis_image\": \"019_01_augmented_rot180/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 1093557, \"visible_pixels\": 1093557, \"dark_pixels\": 76083, \"dark_percent\": 6.957388, \"cohesive_area_ratio_percent\": 6.957388, \"label\": 1, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": 6.553294, \"expanded_percent\": 6.957388}, \"roi_rationale\": \"Total bonded area B was taken as the small inner resin button; its boundary is fully visible, so a circle (centre ~758,622; r ~590 px) was fitted to the rim arcs on the top, left, right and bottom, excluding the surrounding specimen surface and the outer region. Within B, the surface splits into a brighter, smoother speckled upper zone and a darker, mottled lower zone. The search area S was set to the lower dark mottled zone (ellipse centred ~740,860) where residual-resin candidates with grey values near or below T=114 occur, plus the diagonal streaked band in the mid-left (ellipse ~560,590) whose darker linear/dab-like streaks adjacent to brighter areas are ambiguous: they may be resin flow lines on adhesive-failed surface rather than cohesive-failure texture. Only pixels with original grey value <= 114 inside S were counted as cohesive failure (C, red).\", \"review_locations\": [\"Diagonal streaked band, mid-left of the button (approx. x 350-770, y 480-700, PNG pixels): whether the dark streaks belong to cohesive-failure texture or are flow lines on a smooth failed interface (this is the flagged conflict region, conservative 6.55% vs expanded 6.96%).\", \"Boundary of the dark mottled zone in the lower half (approx. y 700-1200): upper edge of the search area where mottled texture fades into the brighter smooth zone.\", \"Lower rim of the button (approx. y 1150-1220): rough dark band along the bond edge, partially included by S.\"]}",
+  "analysis_dir": "results/few-shot-augmented/019_01_augmented_rot180/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 755.0,
+          "cy": 620.0,
+          "r": 575.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 740.0,
+            "cy": 900.0,
+            "rx": 450.0,
+            "ry": 280.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "019_01_augmented_rot180/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1038597,
+        "visible_pixels": 1038597,
+        "missing_pixels": 0,
+        "search_pixels": 394222,
+        "conflict_pixels": 0,
+        "dark_pixels": 71118,
+        "dark_percent": 6.847507,
+        "cohesive_area_ratio_percent": 6.847507,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 758.0,
+          "cy": 622.0,
+          "r": 590.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 740.0,
+            "cy": 860.0,
+            "rx": 460.0,
+            "ry": 320.0,
+            "angle_deg": 0.0
+          },
+          {
+            "kind": "ellipse",
+            "cx": 560.0,
+            "cy": 590.0,
+            "rx": 220.0,
+            "ry": 110.0,
+            "angle_deg": -15.0
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "ellipse",
+            "cx": 560.0,
+            "cy": 590.0,
+            "rx": 220.0,
+            "ry": 110.0,
+            "angle_deg": -15.0
+          }
+        ],
+        "boundary_note": "Full bonding boundary visible; circle fitted to the visible rim arcs on all sides (top, left, right, bottom)."
+      },
+      "result": {
+        "analysis_image": "019_01_augmented_rot180/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1093557,
+        "visible_pixels": 1093557,
+        "missing_pixels": 0,
+        "search_pixels": 496500,
+        "conflict_pixels": 76035,
+        "dark_pixels": 76083,
+        "dark_percent": 6.957388,
+        "cohesive_area_ratio_percent": 6.957388,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 6.553294,
+          "expanded_percent": 6.957388
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "image": "011_02_augmented_fliph.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "zero-shot-augmented",
+  "example_images": [],
+  "started_at": "2026-12-13T00:16:30",
+  "elapsed_s": 134.6118755829998,
+  "requests": 3,
+  "input_tokens": 32313,
+  "output_tokens": 6809,
+  "result": {
+    "sample": "011",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "011_02_augmented_fliph.png",
+    "analysis_image": "011_02_augmented_fliph/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1269451,
+    "visible_pixels": 1269451,
+    "dark_pixels": 301667,
+    "dark_percent": 23.76358,
+    "cohesive_area_ratio_percent": 23.76358,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "The inner bonding boundary (yellow) was traced along the dark scalloped rim line of the resin button, excluding the faint larger outer circle visible at the left and right image margins. Reference patches: a bright exposed-zirconia candidate on the uniform mid-grey background (e.g. around x=700, y=600, grey ~150-170) and a dark residual-resin candidate on an individual speck (e.g. around x=900, y=1050, grey <100). Dark specks, linear dark streaks and dark band-shaped patches occur across the whole inner surface rather than in one localized zone, so the search area S was set as an ellipse inset ~40-60 px from the bonding rim (so the dark interface rim line itself is not counted) covering essentially the entire specimen surface; within S all pixels with original grey value <=114 were counted as cohesive failure. The whole bonded surface is visible (no cropping of the button, the white triangle at bottom-left lies outside B), so the whole-surface formula was used.",
+    "review_locations": [
+      "Bottom coarse dark band (x~300-1100, y~1250-1400): dense dark patches near the lower boundary, partially inside/outside S - confirm these are residual resin and not interface shadow",
+      "Central mottled darker zone (x~500-950, y~550-950): slightly darker background grey - confirm it is zirconia, not thin resin",
+      "Dark notch on right rim at (x~1270, y~800): dark gap just outside S, excluded from C - confirm it is interface, not surface",
+      "Triangular inclusion outline at (x~340, y~460) and small crack-like dark line at (x~150-450, y~780-820): dark linear features inside S counted as cohesive by threshold - verify",
+      "Rim strips between the yellow boundary and the inset S ellipse (top y~160-210, left x~40-100, bottom y~1390-1450): dark interface rim deliberately excluded from S - confirm no residual resin lies in these strips"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"011\", \"cylinder\": \"02\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"011_02_augmented_fliph.png\", \"analysis_image\": \"011_02_augmented_fliph/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 1269451, \"visible_pixels\": 1269451, \"dark_pixels\": 301667, \"dark_percent\": 23.76358, \"cohesive_area_ratio_percent\": 23.76358, \"label\": 1, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": null, \"expanded_percent\": null}, \"roi_rationale\": \"The inner bonding boundary (yellow) was traced along the dark scalloped rim line of the resin button, excluding the faint larger outer circle visible at the left and right image margins. Reference patches: a bright exposed-zirconia candidate on the uniform mid-grey background (e.g. around x=700, y=600, grey ~150-170) and a dark residual-resin candidate on an individual speck (e.g. around x=900, y=1050, grey <100). Dark specks, linear dark streaks and dark band-shaped patches occur across the whole inner surface rather than in one localized zone, so the search area S was set as an ellipse inset ~40-60 px from the bonding rim (so the dark interface rim line itself is not counted) covering essentially the entire specimen surface; within S all pixels with original grey value <=114 were counted as cohesive failure. The whole bonded surface is visible (no cropping of the button, the white triangle at bottom-left lies outside B), so the whole-surface formula was used.\", \"review_locations\": [\"Bottom coarse dark band (x~300-1100, y~1250-1400): dense dark patches near the lower boundary, partially inside/outside S - confirm these are residual resin and not interface shadow\", \"Central mottled darker zone (x~500-950, y~550-950): slightly darker background grey - confirm it is zirconia, not thin resin\", \"Dark notch on right rim at (x~1270, y~800): dark gap just outside S, excluded from C - confirm it is interface, not surface\", \"Triangular inclusion outline at (x~340, y~460) and small crack-like dark line at (x~150-450, y~780-820): dark linear features inside S counted as cohesive by threshold - verify\", \"Rim strips between the yellow boundary and the inset S ellipse (top y~160-210, left x~40-100, bottom y~1390-1450): dark interface rim deliberately excluded from S - confirm no residual resin lies in these strips\"]}",
+  "analysis_dir": "results/zero-shot-augmented/011_02_augmented_fliph/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "polygon",
+          "points": [
+            [
+              620.0,
+              158.0
+            ],
+            [
+              760.0,
+              168.0
+            ],
+            [
+              900.0,
+              195.0
+            ],
+            [
+              1000.0,
+              230.0
+            ],
+            [
+              1040.0,
+              265.0
+            ],
+            [
+              1100.0,
+              290.0
+            ],
+            [
+              1180.0,
+              310.0
+            ],
+            [
+              1225.0,
+              380.0
+            ],
+            [
+              1245.0,
+              450.0
+            ],
+            [
+              1235.0,
+              520.0
+            ],
+            [
+              1265.0,
+              600.0
+            ],
+            [
+              1255.0,
+              700.0
+            ],
+            [
+              1260.0,
+              800.0
+            ],
+            [
+              1250.0,
+              900.0
+            ],
+            [
+              1255.0,
+              1000.0
+            ],
+            [
+              1240.0,
+              1100.0
+            ],
+            [
+              1245.0,
+              1180.0
+            ],
+            [
+              1200.0,
+              1260.0
+            ],
+            [
+              1130.0,
+              1330.0
+            ],
+            [
+              1040.0,
+              1385.0
+            ],
+            [
+              950.0,
+              1420.0
+            ],
+            [
+              850.0,
+              1440.0
+            ],
+            [
+              740.0,
+              1452.0
+            ],
+            [
+              630.0,
+              1445.0
+            ],
+            [
+              520.0,
+              1420.0
+            ],
+            [
+              430.0,
+              1380.0
+            ],
+            [
+              350.0,
+              1330.0
+            ],
+            [
+              270.0,
+              1260.0
+            ],
+            [
+              190.0,
+              1180.0
+            ],
+            [
+              120.0,
+              1090.0
+            ],
+            [
+              70.0,
+              1000.0
+            ],
+            [
+              38.0,
+              920.0
+            ],
+            [
+              45.0,
+              860.0
+            ],
+            [
+              70.0,
+              820.0
+            ],
+            [
+              45.0,
+              770.0
+            ],
+            [
+              80.0,
+              700.0
+            ],
+            [
+              95.0,
+              620.0
+            ],
+            [
+              120.0,
+              540.0
+            ],
+            [
+              160.0,
+              470.0
+            ],
+            [
+              220.0,
+              400.0
+            ],
+            [
+              290.0,
+              330.0
+            ],
+            [
+              360.0,
+              270.0
+            ],
+            [
+              450.0,
+              215.0
+            ],
+            [
+              540.0,
+              180.0
+            ]
+          ]
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 655.0,
+            "cy": 800.0,
+            "rx": 555.0,
+            "ry": 590.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "011_02_augmented_fliph/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1269451,
+        "visible_pixels": 1269451,
+        "missing_pixels": 0,
+        "search_pixels": 1028647,
+        "conflict_pixels": 0,
+        "dark_pixels": 301667,
+        "dark_percent": 23.76358,
+        "cohesive_area_ratio_percent": 23.76358,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

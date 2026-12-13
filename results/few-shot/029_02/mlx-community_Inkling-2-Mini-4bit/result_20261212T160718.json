@@ -1,0 +1,513 @@
+{
+  "image": "029_02.png",
+  "model": "mlx-community/Inkling-2-Mini-4bit",
+  "variant": "few-shot",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-12T16:07:18",
+  "elapsed_s": 959.7915928329894,
+  "requests": 3,
+  "input_tokens": 76182,
+  "output_tokens": 25992,
+  "result": {
+    "sample": "029",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "029_02.png",
+    "analysis_image": "029_02/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+    "circle_pixels": 1082461,
+    "visible_pixels": 1082461,
+    "dark_pixels": 160101,
+    "dark_percent": 14.790464,
+    "cohesive_area_ratio_percent": 14.790464,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "Residual-resin candidate: the textured/speckled inner button, especially the lower-left ridged band and rough rim/crack zones. Exposed-zirconia candidate: the smooth grey surround outside the inner button rather than a smooth subregion inside it. Within the inner button there is no clear separate smooth exposed-zirconia patch, so S was taken as the whole visible inner bonding boundary.",
+    "review_locations": [
+      "top-right rim/debris edge where the disc rim meets the black twig-like fragment",
+      "left rim/notches around the dark jagged edge",
+      "bottom rim where the inner button meets the outer ring",
+      "lower-left hatched/ridged band",
+      "overall yellow-boundary fit against the dark rim"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\n  \"sample\": \"029\",\n  \"cylinder\": \"02\",\n  \"diameter_mm\": null,\n  \"maximum_load_N\": null,\n  \"bonded_area_mm2\": null,\n  \"SBS_MPa\": null,\n  \"cohesive_area_mm2\": null,\n  \"SEM_image\": \"029_02.png\",\n  \"analysis_image\": \"029_02/mlx-community_Inkling-2-Mini-4bit/overlay.png\",\n  \"circle_pixels\": 1082461,\n  \"visible_pixels\": 1082461,\n  \"dark_pixels\": 160101,\n  \"dark_percent\": 14.790464,\n  \"cohesive_area_ratio_percent\": 14.790464,\n  \"label\": 1,\n  \"calculation_method\": \"whole surface measured\",\n  \"threshold_T\": 114,\n  \"occlusion_ratio_percent\": null,\n  \"occlusion_location\": null,\n  \"reading_variation\": {\n    \"conservative_percent\": null,\n    \"expanded_percent\": null\n  },\n  \"roi_rationale\": \"Residual-resin candidate: the textured/speckled inner button, especially the lower-left ridged band and rough rim/crack zones. Exposed-zirconia candidate: the smooth grey surround outside the inner button rather than a smooth subregion inside it. Within the inner button there is no clear separate smooth exposed-zirconia patch, so S was taken as the whole visible inner bonding boundary.\",\n  \"review_locations\": [\n    \"top-right rim/debris edge where the disc rim meets the black twig-like fragment\",\n    \"left rim/notches around the dark jagged edge\",\n    \"bottom rim where the inner button meets the outer ring\",\n    \"lower-left hatched/ridged band\",\n    \"overall yellow-boundary fit against the dark rim\"\n  ]\n}",
+  "analysis_dir": "results/few-shot/029_02/mlx-community_Inkling-2-Mini-4bit",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "polygon",
+          "points": [
+            [
+              430.0,
+              285.0
+            ],
+            [
+              510.0,
+              255.0
+            ],
+            [
+              700.0,
+              250.0
+            ],
+            [
+              900.0,
+              260.0
+            ],
+            [
+              1040.0,
+              315.0
+            ],
+            [
+              1160.0,
+              410.0
+            ],
+            [
+              1260.0,
+              500.0
+            ],
+            [
+              1315.0,
+              620.0
+            ],
+            [
+              1310.0,
+              760.0
+            ],
+            [
+              1300.0,
+              900.0
+            ],
+            [
+              1270.0,
+              1030.0
+            ],
+            [
+              1200.0,
+              1230.0
+            ],
+            [
+              1080.0,
+              1350.0
+            ],
+            [
+              900.0,
+              1450.0
+            ],
+            [
+              700.0,
+              1500.0
+            ],
+            [
+              500.0,
+              1470.0
+            ],
+            [
+              350.0,
+              1330.0
+            ],
+            [
+              240.0,
+              1120.0
+            ],
+            [
+              195.0,
+              900.0
+            ],
+            [
+              175.0,
+              700.0
+            ],
+            [
+              205.0,
+              545.0
+            ],
+            [
+              290.0,
+              430.0
+            ],
+            [
+              370.0,
+              350.0
+            ]
+          ]
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                430.0,
+                285.0
+              ],
+              [
+                510.0,
+                255.0
+              ],
+              [
+                700.0,
+                250.0
+              ],
+              [
+                900.0,
+                260.0
+              ],
+              [
+                1040.0,
+                315.0
+              ],
+              [
+                1160.0,
+                410.0
+              ],
+              [
+                1260.0,
+                500.0
+              ],
+              [
+                1315.0,
+                620.0
+              ],
+              [
+                1310.0,
+                760.0
+              ],
+              [
+                1300.0,
+                900.0
+              ],
+              [
+                1270.0,
+                1030.0
+              ],
+              [
+                1200.0,
+                1230.0
+              ],
+              [
+                1080.0,
+                1350.0
+              ],
+              [
+                900.0,
+                1450.0
+              ],
+              [
+                700.0,
+                1500.0
+              ],
+              [
+                500.0,
+                1470.0
+              ],
+              [
+                350.0,
+                1330.0
+              ],
+              [
+                240.0,
+                1120.0
+              ],
+              [
+                195.0,
+                900.0
+              ],
+              [
+                175.0,
+                700.0
+              ],
+              [
+                205.0,
+                545.0
+              ],
+              [
+                290.0,
+                430.0
+              ],
+              [
+                370.0,
+                350.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "jagged inner-disc rim used; bottom rim estimated/visible just above image edge"
+      },
+      "result": {
+        "analysis_image": "029_02/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1135031,
+        "visible_pixels": 1135031,
+        "missing_pixels": 0,
+        "search_pixels": 1135031,
+        "conflict_pixels": 0,
+        "dark_pixels": 174316,
+        "dark_percent": 15.357818,
+        "cohesive_area_ratio_percent": 15.357818,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "polygon",
+          "points": [
+            [
+              445.0,
+              345.0
+            ],
+            [
+              510.0,
+              285.0
+            ],
+            [
+              650.0,
+              255.0
+            ],
+            [
+              820.0,
+              260.0
+            ],
+            [
+              960.0,
+              290.0
+            ],
+            [
+              1080.0,
+              360.0
+            ],
+            [
+              1185.0,
+              430.0
+            ],
+            [
+              1265.0,
+              510.0
+            ],
+            [
+              1305.0,
+              620.0
+            ],
+            [
+              1305.0,
+              760.0
+            ],
+            [
+              1285.0,
+              930.0
+            ],
+            [
+              1230.0,
+              1120.0
+            ],
+            [
+              1145.0,
+              1290.0
+            ],
+            [
+              1010.0,
+              1410.0
+            ],
+            [
+              820.0,
+              1490.0
+            ],
+            [
+              590.0,
+              1480.0
+            ],
+            [
+              410.0,
+              1380.0
+            ],
+            [
+              285.0,
+              1160.0
+            ],
+            [
+              225.0,
+              900.0
+            ],
+            [
+              205.0,
+              700.0
+            ],
+            [
+              230.0,
+              520.0
+            ],
+            [
+              320.0,
+              430.0
+            ],
+            [
+              400.0,
+              375.0
+            ]
+          ]
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                445.0,
+                345.0
+              ],
+              [
+                510.0,
+                285.0
+              ],
+              [
+                650.0,
+                255.0
+              ],
+              [
+                820.0,
+                260.0
+              ],
+              [
+                960.0,
+                290.0
+              ],
+              [
+                1080.0,
+                360.0
+              ],
+              [
+                1185.0,
+                430.0
+              ],
+              [
+                1265.0,
+                510.0
+              ],
+              [
+                1305.0,
+                620.0
+              ],
+              [
+                1305.0,
+                760.0
+              ],
+              [
+                1285.0,
+                930.0
+              ],
+              [
+                1230.0,
+                1120.0
+              ],
+              [
+                1145.0,
+                1290.0
+              ],
+              [
+                1010.0,
+                1410.0
+              ],
+              [
+                820.0,
+                1490.0
+              ],
+              [
+                590.0,
+                1480.0
+              ],
+              [
+                410.0,
+                1380.0
+              ],
+              [
+                285.0,
+                1160.0
+              ],
+              [
+                225.0,
+                900.0
+              ],
+              [
+                205.0,
+                700.0
+              ],
+              [
+                230.0,
+                520.0
+              ],
+              [
+                320.0,
+                430.0
+              ],
+              [
+                400.0,
+                375.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "jagged inner disc rim; bottom/right rim aligned with dark edge, outer smooth ring excluded"
+      },
+      "result": {
+        "analysis_image": "029_02/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1082461,
+        "visible_pixels": 1082461,
+        "missing_pixels": 0,
+        "search_pixels": 1082461,
+        "conflict_pixels": 0,
+        "dark_pixels": 160101,
+        "dark_percent": 14.790464,
+        "cohesive_area_ratio_percent": 14.790464,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

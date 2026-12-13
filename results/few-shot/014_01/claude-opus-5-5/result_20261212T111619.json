@@ -1,0 +1,179 @@
+{
+  "image": "014_01.png",
+  "model": "claude-opus-5-5",
+  "variant": "few-shot",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-12T11:16:19",
+  "elapsed_s": 74.79795525000372,
+  "requests": 2,
+  "input_tokens": 53180,
+  "output_tokens": 3399,
+  "result": {
+    "sample": "014",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "014_01.png",
+    "analysis_image": "014_01/claude-opus-5-5/overlay.png",
+    "circle_pixels": 738917,
+    "visible_pixels": 738917,
+    "dark_pixels": 524115,
+    "dark_percent": 70.930159,
+    "cohesive_area_ratio_percent": 70.930159,
+    "label": 3,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "The bonded area B is a circle (centre 745,790; radius 485 px). I fitted it to the inner dark arc on the left side (x≈265–350, y≈480–900) and the bottom arc (x≈450–1180, y≈1100–1275). The top and right parts of the boundary are extrapolated. I excluded the outer resin flash ring. Reference patches: the residual-resin candidate is the left and centre surface with dark pits and diagonal flow striations, around (400,700) and (650,850). The exposed-zirconia candidate is the smoother, featureless surface in the right part of B, around (1130,800). I did not record grey-value readings for these patches; the choice rests on texture and relative brightness. Search area S covers the pitted and striated area. It runs from the top-left of B, diagonally down to the bottom arc, and ends at the line from about (1000,665) to (1120,1090), past which the surface is smooth. I left the bright non-imaged tiles out of S. Within S, about 98.5% of pixels are at or below T=114. This is because the darker stitched tiles have a base grey level below 114, so the size of S largely sets the ratio. The tool counted no hidden or missing pixels, but the non-imaged tiles are really an occlusion; I copied the tool's counts unchanged.",
+    "review_locations": [
+      "Bright non-imaged stitch tile inside B (x≈655–1095, y≈450–665) and the bright corners inside B at upper right (x>880, y<450) and upper left (x<445, y<440). Together I estimate these at about 15% of B, from geometry only, not a pixel count. They have no SEM data. The tool counted them as visible (V = B, nothing hidden), so the 70.93% is computed over all of B, while those areas are not in S, so the ratio may be underestimated. If they were treated as occlusion, the value would be an estimate from the visible-area ratio.",
+      "Right edge of S, along the line from about (1000,665) to (1120,1090): the boundary between striated resin-like texture and the smoother right surface is unclear.",
+      "The circle for B was extrapolated at the top (y≈305) and right (x≈1230), where the inner boundary is not clearly visible.",
+      "The striated surface in the stitched tiles has a base grey level of about 100, below T, so almost all of S counts as C. Check that the striated surface is residual resin and not zirconia."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"014\",\"cylinder\":\"01\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"014_01.png\",\"analysis_image\":\"014_01/claude-opus-5-5/overlay.png\",\"circle_pixels\":738917,\"visible_pixels\":738917,\"dark_pixels\":524115,\"dark_percent\":70.930159,\"cohesive_area_ratio_percent\":70.930159,\"label\":3,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":null,\"expanded_percent\":null},\"roi_rationale\":\"The bonded area B is a circle (centre 745,790; radius 485 px). I fitted it to the inner dark arc on the left side (x≈265–350, y≈480–900) and the bottom arc (x≈450–1180, y≈1100–1275). The top and right parts of the boundary are extrapolated. I excluded the outer resin flash ring. Reference patches: the residual-resin candidate is the left and centre surface with dark pits and diagonal flow striations, around (400,700) and (650,850). The exposed-zirconia candidate is the smoother, featureless surface in the right part of B, around (1130,800). I did not record grey-value readings for these patches; the choice rests on texture and relative brightness. Search area S covers the pitted and striated area. It runs from the top-left of B, diagonally down to the bottom arc, and ends at the line from about (1000,665) to (1120,1090), past which the surface is smooth. I left the bright non-imaged tiles out of S. Within S, about 98.5% of pixels are at or below T=114. This is because the darker stitched tiles have a base grey level below 114, so the size of S largely sets the ratio. The tool counted no hidden or missing pixels, but the non-imaged tiles are really an occlusion; I copied the tool's counts unchanged.\",\"review_locations\":[\"Bright non-imaged stitch tile inside B (x≈655–1095, y≈450–665) and the bright corners inside B at upper right (x>880, y<450) and upper left (x<445, y<440). Together I estimate these at about 15% of B, from geometry only, not a pixel count. They have no SEM data. The tool counted them as visible (V = B, nothing hidden), so the 70.93% is computed over all of B, while those areas are not in S, so the ratio may be underestimated. If they were treated as occlusion, the value would be an estimate from the visible-area ratio.\",\"Right edge of S, along the line from about (1000,665) to (1120,1090): the boundary between striated resin-like texture and the smoother right surface is unclear.\",\"The circle for B was extrapolated at the top (y≈305) and right (x≈1230), where the inner boundary is not clearly visible.\",\"The striated surface in the stitched tiles has a base grey level of about 100, below T, so almost all of S counts as C. Check that the striated surface is residual resin and not zirconia.\"]}",
+  "analysis_dir": "results/few-shot/014_01/claude-opus-5-5",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 745.0,
+          "cy": 790.0,
+          "r": 485.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                300.0,
+                520.0
+              ],
+              [
+                445.0,
+                445.0
+              ],
+              [
+                445.0,
+                330.0
+              ],
+              [
+                560.0,
+                300.0
+              ],
+              [
+                700.0,
+                292.0
+              ],
+              [
+                860.0,
+                300.0
+              ],
+              [
+                860.0,
+                450.0
+              ],
+              [
+                655.0,
+                450.0
+              ],
+              [
+                655.0,
+                665.0
+              ],
+              [
+                1000.0,
+                665.0
+              ],
+              [
+                1050.0,
+                800.0
+              ],
+              [
+                1100.0,
+                950.0
+              ],
+              [
+                1120.0,
+                1090.0
+              ],
+              [
+                1000.0,
+                1170.0
+              ],
+              [
+                800.0,
+                1262.0
+              ],
+              [
+                650.0,
+                1265.0
+              ],
+              [
+                450.0,
+                1170.0
+              ],
+              [
+                320.0,
+                1000.0
+              ],
+              [
+                270.0,
+                800.0
+              ],
+              [
+                280.0,
+                640.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Circle fitted to the inner dark arc on the left (x≈265-350, y≈480-900), the bottom arc (x≈450-1180, y≈1100-1275); upper and right parts estimated."
+      },
+      "result": {
+        "analysis_image": "014_01/claude-opus-5-5/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 738917,
+        "visible_pixels": 738917,
+        "missing_pixels": 0,
+        "search_pixels": 532093,
+        "conflict_pixels": 0,
+        "dark_pixels": 524115,
+        "dark_percent": 70.930159,
+        "cohesive_area_ratio_percent": 70.930159,
+        "label": 3,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

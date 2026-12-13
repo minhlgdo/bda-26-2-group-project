@@ -1,0 +1,143 @@
+{
+  "image": "009_02.png",
+  "model": "mlx-community/Inkling-2-Mini-4bit",
+  "variant": "zero-shot",
+  "example_images": [],
+  "started_at": "2026-12-12T02:07:01",
+  "elapsed_s": 358.3798604170006,
+  "requests": 3,
+  "input_tokens": 37636,
+  "output_tokens": 10814,
+  "result": {
+    "sample": "009",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "009_02.png",
+    "analysis_image": "009_02/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+    "circle_pixels": 738917,
+    "visible_pixels": 738917,
+    "dark_pixels": 70744,
+    "dark_percent": 9.574012,
+    "cohesive_area_ratio_percent": 9.574012,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "The yellow boundary is the small inner resin-button rim, approximated as a circle centered near (755,810) with radius about 485 px; the large outer circle is excluded. Reference residual-resin/candidate patches were read from the broad central disk (left/center smoother plateau and right-lower speckled/cracked zone), while the exposed-zirconia candidate is the brighter textured annulus/background outside that rim. S was taken as the inner disk because it is the residual-resin-bearing button; within S, pixels with original grey value <=114 were counted as cohesive failure.",
+    "review_locations": [
+      "Bottom rim around (730,1290) where the thick dark ridge meets the yellow boundary",
+      "Right rim around the small rectangular marker at (1185,690) and adjacent cracked edge",
+      "Left rim around (275,880) where the white rectangular artifact stays outside the boundary but is close to it"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\n  \"sample\": \"009\",\n  \"cylinder\": \"02\",\n  \"diameter_mm\": null,\n  \"maximum_load_N\": null,\n  \"bonded_area_mm2\": null,\n  \"SBS_MPa\": null,\n  \"cohesive_area_mm2\": null,\n  \"SEM_image\": \"009_02.png\",\n  \"analysis_image\": \"009_02/mlx-community_Inkling-2-Mini-4bit/overlay.png\",\n  \"circle_pixels\": 738917,\n  \"visible_pixels\": 738917,\n  \"dark_pixels\": 70744,\n  \"dark_percent\": 9.574012,\n  \"cohesive_area_ratio_percent\": 9.574012,\n  \"label\": 1,\n  \"calculation_method\": \"whole surface measured\",\n  \"threshold_T\": 114,\n  \"occlusion_ratio_percent\": null,\n  \"occlusion_location\": null,\n  \"reading_variation\": {\n    \"conservative_percent\": null,\n    \"expanded_percent\": null\n  },\n  \"roi_rationale\": \"The yellow boundary is the small inner resin-button rim, approximated as a circle centered near (755,810) with radius about 485 px; the large outer circle is excluded. Reference residual-resin/candidate patches were read from the broad central disk (left/center smoother plateau and right-lower speckled/cracked zone), while the exposed-zirconia candidate is the brighter textured annulus/background outside that rim. S was taken as the inner disk because it is the residual-resin-bearing button; within S, pixels with original grey value <=114 were counted as cohesive failure.\",\n  \"review_locations\": [\n    \"Bottom rim around (730,1290) where the thick dark ridge meets the yellow boundary\",\n    \"Right rim around the small rectangular marker at (1185,690) and adjacent cracked edge\",\n    \"Left rim around (275,880) where the white rectangular artifact stays outside the boundary but is close to it\"\n  ]\n}",
+  "analysis_dir": "results/zero-shot/009_02/mlx-community_Inkling-2-Mini-4bit",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 760.0,
+          "cy": 815.0,
+          "r": 470.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 760.0,
+            "cy": 815.0,
+            "r": 470.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "009_02/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 693913,
+        "visible_pixels": 693913,
+        "missing_pixels": 0,
+        "search_pixels": 693913,
+        "conflict_pixels": 0,
+        "dark_pixels": 61539,
+        "dark_percent": 8.868403,
+        "cohesive_area_ratio_percent": 8.868403,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 755.0,
+          "cy": 810.0,
+          "r": 485.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 755.0,
+            "cy": 810.0,
+            "r": 485.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "009_02/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 738917,
+        "visible_pixels": 738917,
+        "missing_pixels": 0,
+        "search_pixels": 738917,
+        "conflict_pixels": 0,
+        "dark_pixels": 70744,
+        "dark_percent": 9.574012,
+        "cohesive_area_ratio_percent": 9.574012,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

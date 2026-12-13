@@ -1,0 +1,180 @@
+{
+  "image": "019_02.png",
+  "model": "claude-opus-5-5",
+  "variant": "few-shot",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-12T11:21:04",
+  "elapsed_s": 106.86017325001012,
+  "requests": 2,
+  "input_tokens": 51974,
+  "output_tokens": 1643,
+  "result": {
+    "sample": "019",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "019_02.png",
+    "analysis_image": "019_02/claude-opus-5-5/overlay.png",
+    "circle_pixels": 992173,
+    "visible_pixels": 992173,
+    "dark_pixels": 84900,
+    "dark_percent": 8.556975,
+    "cohesive_area_ratio_percent": 8.556975,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "The bonded area B is a circle (centre 735,870; r 562). It was fitted to four arcs of the inner button edge: the top arc (y≈305, x 600–800), the left arc (x≈180), the right arc (x≈1290) and the bottom arc (y≈1430). The large outer circle was left out. For the residual-resin reference, I used the darker, rough-textured upper half (for example, the area around x 600–900, y 450–650). For the exposed-zirconia reference, I used the lighter, finer-grained lower half (for example, around x 700–1000, y 1100–1300). The brightness of these patches was judged by eye, not measured. The search area S is a polygon over the dark upper region. Its lower edge runs from about (200,960) through (600,960) to (1270,720). Inside S, the light patches (around 450,500; 850,420; and the round pit at 690,345) were left in S, and the threshold T = 114 alone decided which pixels count. Only pixels with a grey value of 114 or less in S were counted. In the overlay, these show up as rims of dark particles and grooves. Even inside the dark region, the textured surface sits mostly above 114, so the measured area ratio (8.56%) is low.",
+    "review_locations": [
+      "The lower edge of S, from (200,960) to (1270,720), where the dark textured region shades into the lighter lower surface",
+      "The lower-left speckled area (x 250–600, y 900–1050), where small dark marks continue below S",
+      "The light patches inside S at about (450,500), (850,420) and (1000,740), and the round pit at (690,345)",
+      "The dark particles near the right edge at (1230,860) and the loose fragments at the left edge (x≈180–200), next to the boundary of B",
+      "The dark textured surface inside S whose grey values mostly sit just above T = 114, so the area ratio may understate how much resin is left"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"019\",\"cylinder\":\"02\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"019_02.png\",\"analysis_image\":\"019_02/claude-opus-5-5/overlay.png\",\"circle_pixels\":992173,\"visible_pixels\":992173,\"dark_pixels\":84900,\"dark_percent\":8.556975,\"cohesive_area_ratio_percent\":8.556975,\"label\":1,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":null,\"expanded_percent\":null},\"roi_rationale\":\"The bonded area B is a circle (centre 735,870; r 562). It was fitted to four arcs of the inner button edge: the top arc (y≈305, x 600–800), the left arc (x≈180), the right arc (x≈1290) and the bottom arc (y≈1430). The large outer circle was left out. For the residual-resin reference, I used the darker, rough-textured upper half (for example, the area around x 600–900, y 450–650). For the exposed-zirconia reference, I used the lighter, finer-grained lower half (for example, around x 700–1000, y 1100–1300). The brightness of these patches was judged by eye, not measured. The search area S is a polygon over the dark upper region. Its lower edge runs from about (200,960) through (600,960) to (1270,720). Inside S, the light patches (around 450,500; 850,420; and the round pit at 690,345) were left in S, and the threshold T = 114 alone decided which pixels count. Only pixels with a grey value of 114 or less in S were counted. In the overlay, these show up as rims of dark particles and grooves. Even inside the dark region, the textured surface sits mostly above 114, so the measured area ratio (8.56%) is low.\",\"review_locations\":[\"The lower edge of S, from (200,960) to (1270,720), where the dark textured region shades into the lighter lower surface\",\"The lower-left speckled area (x 250–600, y 900–1050), where small dark marks continue below S\",\"The light patches inside S at about (450,500), (850,420) and (1000,740), and the round pit at (690,345)\",\"The dark particles near the right edge at (1230,860) and the loose fragments at the left edge (x≈180–200), next to the boundary of B\",\"The dark textured surface inside S whose grey values mostly sit just above T = 114, so the area ratio may understate how much resin is left\"]}",
+  "analysis_dir": "results/few-shot/019_02/claude-opus-5-5",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 735.0,
+          "cy": 870.0,
+          "r": 562.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                200.0,
+                700.0
+              ],
+              [
+                260.0,
+                560.0
+              ],
+              [
+                340.0,
+                440.0
+              ],
+              [
+                450.0,
+                360.0
+              ],
+              [
+                600.0,
+                315.0
+              ],
+              [
+                800.0,
+                305.0
+              ],
+              [
+                950.0,
+                330.0
+              ],
+              [
+                1100.0,
+                410.0
+              ],
+              [
+                1200.0,
+                520.0
+              ],
+              [
+                1260.0,
+                640.0
+              ],
+              [
+                1270.0,
+                720.0
+              ],
+              [
+                1150.0,
+                770.0
+              ],
+              [
+                1000.0,
+                800.0
+              ],
+              [
+                850.0,
+                830.0
+              ],
+              [
+                700.0,
+                880.0
+              ],
+              [
+                600.0,
+                960.0
+              ],
+              [
+                500.0,
+                1000.0
+              ],
+              [
+                350.0,
+                1010.0
+              ],
+              [
+                200.0,
+                960.0
+              ],
+              [
+                180.0,
+                850.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Circle fitted to the top arc (y~305 near x 600-800), left arc (x~180 at y~800-900), right arc (x~1290 at y~800) and bottom arc (y~1430 near x 700-800)."
+      },
+      "result": {
+        "analysis_image": "019_02/claude-opus-5-5/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 992173,
+        "visible_pixels": 992173,
+        "missing_pixels": 0,
+        "search_pixels": 507727,
+        "conflict_pixels": 0,
+        "dark_pixels": 84900,
+        "dark_percent": 8.556975,
+        "cohesive_area_ratio_percent": 8.556975,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

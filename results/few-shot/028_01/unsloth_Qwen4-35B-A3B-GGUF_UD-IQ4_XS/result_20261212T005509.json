@@ -1,0 +1,100 @@
+{
+  "image": "028_01.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "few-shot",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-12T00:55:09",
+  "elapsed_s": 63.00628304100246,
+  "requests": 3,
+  "input_tokens": 57569,
+  "output_tokens": 2468,
+  "result": {
+    "sample": "028",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "028_01.png",
+    "analysis_image": "028_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1020677,
+    "visible_pixels": 1020677,
+    "dark_pixels": 62109,
+    "dark_percent": 6.085079,
+    "cohesive_area_ratio_percent": 6.085079,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "B was fitted as a circle to the multiple visible dark crack arcs that mark the inner bonding boundary of the resin button (upper arc y≈300-420, right arc x≈1360-1400, bottom arc y≈1400-1460, faint left arc x≈230-330), excluding the large outer circle of the button. Reference-patch comparison: the moderately dark speckled mid-grey band surrounding the button centre corresponds to residual-resin candidates (mid-grey ~120-160 with discrete dark features), whereas the smooth bright zone in the upper-centre (~grey 190-220) and the bright polished zone at the bottom are exposed-zirconia candidates (~grey 180-230). The speckled resin-candidate texture extends across essentially the whole inner region between the crack arcs, so the search area S was taken as the full inner bonded circle; the bright zirconia zones are automatically excluded from the numerator by the fixed threshold T = 114 because their grey values are well above it. Within S, pixels ≤ 114 (the dark speckles, the linear dark areas along the boundary crack and the dark band adjacent to the bright crack line at the top) were counted as the cohesive-failure region C.",
+    "review_locations": [
+      "Dark band along the upper boundary crack (x≈480-1150, y≈300-430): the linear dark area adjacent to the bright crack line is included as cohesive failure; confirm it is resin rather than a shadowed crack gap.",
+      "Bright striated zone at upper centre (x≈600-1050, y≈450-800) treated as exposed zirconia and excluded from C except for its dark speckles.",
+      "Dark speckle clusters near x≈1050-1250, y≈600-950 on the right side.",
+      "Bottom boundary region (x≈500-1100, y≈1350-1460) where the fitted boundary arc was weakest."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"028\", \"cylinder\": \"01\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"028_01.png\", \"analysis_image\": \"028_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 1020677, \"visible_pixels\": 1020677, \"dark_pixels\": 62109, \"dark_percent\": 6.085079, \"cohesive_area_ratio_percent\": 6.085079, \"label\": 1, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": null, \"expanded_percent\": null}, \"roi_rationale\": \"B was fitted as a circle to the multiple visible dark crack arcs that mark the inner bonding boundary of the resin button (upper arc y≈300-420, right arc x≈1360-1400, bottom arc y≈1400-1460, faint left arc x≈230-330), excluding the large outer circle of the button. Reference-patch comparison: the moderately dark speckled mid-grey band surrounding the button centre corresponds to residual-resin candidates (mid-grey ~120-160 with discrete dark features), whereas the smooth bright zone in the upper-centre (~grey 190-220) and the bright polished zone at the bottom are exposed-zirconia candidates (~grey 180-230). The speckled resin-candidate texture extends across essentially the whole inner region between the crack arcs, so the search area S was taken as the full inner bonded circle; the bright zirconia zones are automatically excluded from the numerator by the fixed threshold T = 114 because their grey values are well above it. Within S, pixels ≤ 114 (the dark speckles, the linear dark areas along the boundary crack and the dark band adjacent to the bright crack line at the top) were counted as the cohesive-failure region C.\", \"review_locations\": [\"Dark band along the upper boundary crack (x≈480-1150, y≈300-430): the linear dark area adjacent to the bright crack line is included as cohesive failure; confirm it is resin rather than a shadowed crack gap.\", \"Bright striated zone at upper centre (x≈600-1050, y≈450-800) treated as exposed zirconia and excluded from C except for its dark speckles.\", \"Dark speckle clusters near x≈1050-1250, y≈600-950 on the right side.\", \"Bottom boundary region (x≈500-1100, y≈1350-1460) where the fitted boundary arc was weakest.\"]}",
+  "analysis_dir": "results/few-shot/028_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 800.0,
+          "cy": 860.0,
+          "r": 570.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 800.0,
+            "cy": 860.0,
+            "r": 570.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Boundary fitted to the visible dark crack arcs: upper arc around y≈300-420 (x≈480-1400), right arc near x≈1360-1400 (y≈600-1100), bottom arc near y≈1400-1460 (x≈500-1100); faint left arc near x≈230-330."
+      },
+      "result": {
+        "analysis_image": "028_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1020677,
+        "visible_pixels": 1020677,
+        "missing_pixels": 0,
+        "search_pixels": 1020677,
+        "conflict_pixels": 0,
+        "dark_pixels": 62109,
+        "dark_percent": 6.085079,
+        "cohesive_area_ratio_percent": 6.085079,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

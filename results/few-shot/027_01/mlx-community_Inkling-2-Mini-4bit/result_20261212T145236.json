@@ -1,0 +1,570 @@
+{
+  "image": "027_01.png",
+  "model": "mlx-community/Inkling-2-Mini-4bit",
+  "variant": "few-shot",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-12T14:52:36",
+  "elapsed_s": 1354.0315155419958,
+  "requests": 10,
+  "input_tokens": 354411,
+  "output_tokens": 35325,
+  "result": {
+    "sample": "027",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "027_01.png",
+    "analysis_image": "027_01/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+    "circle_pixels": 1082727,
+    "visible_pixels": 1082727,
+    "dark_pixels": 238993,
+    "dark_percent": 22.07,
+    "cohesive_area_ratio_percent": 22.07,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": 20.83,
+      "expanded_percent": 23.04
+    },
+    "roi_rationale": "B is the geometric ellipse (cx=760, cy=845, rx=565, ry=610) fitted to the resin-button rim arcs (top ~y=235, bottom ~y=1455, left ~x=195/right ~x=1335); the large outer circle is excluded (the disk fills the frame). The interior of B is the fine-striation/textured upper ~70% of the button: a narrow textured/darker rim band across the top (fine lip shadow, ~y=245-450), the striated band with parallel wavy lines across the center-left (y~430-1000), and the dark-speckled textured ring on the right (x~880-1260, y~330-870). The lower smooth-speckle region (y>1000, brighter ~180) was excluded as exposed zirconia. Reference patches: upper rim/textured ring (dark, ~<=110), striated band (medium ~150-165 with fine lines), right textured ring (dark speckle ~110-125), lower smooth speckle (bright ~180). S = union of two ellipses covering this textured upper area (top ellipse y~235-625, bottom ellipse y~450-1070); the bottom edge passes through the gradual transition from faded lines to the smooth speckled region, forming a fade-band conflict region (y~880-1100). Within S, cohesive-failure pixels are grey <= 114.",
+    "review_locations": [
+      "Bottom edge of S / conflict band (y~880-1100, x~250-1290): the striated lines fade into smooth speckles; check whether the faded-line zone should count as residual resin (conservative 20.83% vs expanded 23.04%).",
+      "Top rim shadow/lip band (y~235-330, x~430-1130): confirm the dark outer rim band is residual resin rather than the outer zirconia rim.",
+      "Left-bottom torn edge region (x~210-330, y~860-1100): verify the ellipse fit; the torn/jagged disk edge there is irregular and should not be treated as image occlusion.",
+      "Right textured ring boundary (x~1260-1300, y~500-850): check where S exits the disk cleanly at the rim."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\n  \"sample\": \"027\",\n  \"cylinder\": \"01\",\n  \"diameter_mm\": null,\n  \"maximum_load_N\": null,\n  \"bonded_area_mm2\": null,\n  \"SBS_MPa\": null,\n  \"cohesive_area_mm2\": null,\n  \"SEM_image\": \"027_01.png\",\n  \"analysis_image\": \"027_01/mlx-community_Inkling-2-Mini-4bit/overlay.png\",\n  \"circle_pixels\": 1082727,\n  \"visible_pixels\": 1082727,\n  \"dark_pixels\": 238993,\n  \"dark_percent\": 22.07,\n  \"cohesive_area_ratio_percent\": 22.07,\n  \"label\": 1,\n  \"calculation_method\": \"whole surface measured\",\n  \"threshold_T\": 114,\n  \"occlusion_ratio_percent\": null,\n  \"occlusion_location\": null,\n  \"reading_variation\": {\n    \"conservative_percent\": 20.83,\n    \"expanded_percent\": 23.04\n  },\n  \"roi_rationale\": \"B is the geometric ellipse (cx=760, cy=845, rx=565, ry=610) fitted to the resin-button rim arcs (top ~y=235, bottom ~y=1455, left ~x=195/right ~x=1335); the large outer circle is excluded (the disk fills the frame). The interior of B is the fine-striation/textured upper ~70% of the button: a narrow textured/darker rim band across the top (fine lip shadow, ~y=245-450), the striated band with parallel wavy lines across the center-left (y~430-1000), and the dark-speckled textured ring on the right (x~880-1260, y~330-870). The lower smooth-speckle region (y>1000, brighter ~180) was excluded as exposed zirconia. Reference patches: upper rim/textured ring (dark, ~<=110), striated band (medium ~150-165 with fine lines), right textured ring (dark speckle ~110-125), lower smooth speckle (bright ~180). S = union of two ellipses covering this textured upper area (top ellipse y~235-625, bottom ellipse y~450-1070); the bottom edge passes through the gradual transition from faded lines to the smooth speckled region, forming a fade-band conflict region (y~880-1100). Within S, cohesive-failure pixels are grey <= 114.\",\n  \"review_locations\": [\n    \"Bottom edge of S / conflict band (y~880-1100, x~250-1290): the striated lines fade into smooth speckles; check whether the faded-line zone should count as residual resin (conservative 20.83% vs expanded 23.04%).\",\n    \"Top rim shadow/lip band (y~235-330, x~430-1130): confirm the dark outer rim band is residual resin rather than the outer zirconia rim.\",\n    \"Left-bottom torn edge region (x~210-330, y~860-1100): verify the ellipse fit; the torn/jagged disk edge there is irregular and should not be treated as image occlusion.\",\n    \"Right textured ring boundary (x~1260-1300, y~500-850): check where S exits the disk cleanly at the rim.\"\n  ]\n}",
+  "analysis_dir": "results/few-shot/027_01/mlx-community_Inkling-2-Mini-4bit",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 680.0,
+          "cy": 720.0,
+          "r": 500.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 600.0,
+            "cy": 700.0,
+            "rx": 330.0,
+            "ry": 430.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "027_01/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 785349,
+        "visible_pixels": 785349,
+        "missing_pixels": 0,
+        "search_pixels": 445745,
+        "conflict_pixels": 0,
+        "dark_pixels": 117648,
+        "dark_percent": 14.980346,
+        "cohesive_area_ratio_percent": 14.980346,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 690.0,
+          "cy": 700.0,
+          "r": 560.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 600.0,
+            "cy": 660.0,
+            "r": 330.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "027_01/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 985093,
+        "visible_pixels": 985093,
+        "missing_pixels": 0,
+        "search_pixels": 342077,
+        "conflict_pixels": 0,
+        "dark_pixels": 92481,
+        "dark_percent": 9.388048,
+        "cohesive_area_ratio_percent": 9.388048,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 3,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 760.0,
+          "cy": 845.0,
+          "r": 610.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 760.0,
+            "cy": 640.0,
+            "rx": 520.0,
+            "ry": 420.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "027_01/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1168869,
+        "visible_pixels": 1168869,
+        "missing_pixels": 0,
+        "search_pixels": 672420,
+        "conflict_pixels": 0,
+        "dark_pixels": 248310,
+        "dark_percent": 21.243612,
+        "cohesive_area_ratio_percent": 21.243612,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 4,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 760.0,
+          "cy": 845.0,
+          "rx": 565.0,
+          "ry": 610.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 760.0,
+            "cy": 625.0,
+            "rx": 530.0,
+            "ry": 395.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "027_01/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1082727,
+        "visible_pixels": 1082727,
+        "missing_pixels": 0,
+        "search_pixels": 627088,
+        "conflict_pixels": 0,
+        "dark_pixels": 237132,
+        "dark_percent": 21.901366,
+        "cohesive_area_ratio_percent": 21.901366,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 5,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 760.0,
+          "cy": 845.0,
+          "rx": 565.0,
+          "ry": 610.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 760.0,
+            "cy": 500.0,
+            "rx": 560.0,
+            "ry": 270.0,
+            "angle_deg": 0.0
+          },
+          {
+            "kind": "ellipse",
+            "cx": 760.0,
+            "cy": 820.0,
+            "rx": 510.0,
+            "ry": 200.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "027_01/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1082727,
+        "visible_pixels": 1082727,
+        "missing_pixels": 0,
+        "search_pixels": 639168,
+        "conflict_pixels": 0,
+        "dark_pixels": 234996,
+        "dark_percent": 21.704086,
+        "cohesive_area_ratio_percent": 21.704086,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 6,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 760.0,
+          "cy": 845.0,
+          "rx": 565.0,
+          "ry": 610.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 760.0,
+            "cy": 430.0,
+            "rx": 540.0,
+            "ry": 115.0,
+            "angle_deg": 0.0
+          },
+          {
+            "kind": "ellipse",
+            "cx": 760.0,
+            "cy": 740.0,
+            "rx": 530.0,
+            "ry": 330.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "027_01/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1082727,
+        "visible_pixels": 1082727,
+        "missing_pixels": 0,
+        "search_pixels": 644478,
+        "conflict_pixels": 0,
+        "dark_pixels": 221985,
+        "dark_percent": 20.502398,
+        "cohesive_area_ratio_percent": 20.502398,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 7,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 760.0,
+          "cy": 845.0,
+          "rx": 565.0,
+          "ry": 610.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 760.0,
+            "cy": 430.0,
+            "rx": 545.0,
+            "ry": 195.0,
+            "angle_deg": 0.0
+          },
+          {
+            "kind": "ellipse",
+            "cx": 760.0,
+            "cy": 760.0,
+            "rx": 520.0,
+            "ry": 310.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "027_01/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1082727,
+        "visible_pixels": 1082727,
+        "missing_pixels": 0,
+        "search_pixels": 673904,
+        "conflict_pixels": 0,
+        "dark_pixels": 238993,
+        "dark_percent": 22.073247,
+        "cohesive_area_ratio_percent": 22.073247,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 8,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 760.0,
+          "cy": 845.0,
+          "rx": 565.0,
+          "ry": 610.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 760.0,
+            "cy": 430.0,
+            "rx": 545.0,
+            "ry": 195.0,
+            "angle_deg": 0.0
+          },
+          {
+            "kind": "ellipse",
+            "cx": 760.0,
+            "cy": 760.0,
+            "rx": 520.0,
+            "ry": 310.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "ellipse",
+            "cx": 760.0,
+            "cy": 1010.0,
+            "rx": 530.0,
+            "ry": 130.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "027_01/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1082727,
+        "visible_pixels": 1082727,
+        "missing_pixels": 0,
+        "search_pixels": 673904,
+        "conflict_pixels": 216405,
+        "dark_pixels": 238993,
+        "dark_percent": 22.073247,
+        "cohesive_area_ratio_percent": 22.073247,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 20.883196,
+          "expanded_percent": 23.38946
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 9,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 760.0,
+          "cy": 845.0,
+          "rx": 565.0,
+          "ry": 610.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 760.0,
+            "cy": 430.0,
+            "rx": 545.0,
+            "ry": 195.0,
+            "angle_deg": 0.0
+          },
+          {
+            "kind": "ellipse",
+            "cx": 760.0,
+            "cy": 760.0,
+            "rx": 520.0,
+            "ry": 310.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "ellipse",
+            "cx": 760.0,
+            "cy": 990.0,
+            "rx": 530.0,
+            "ry": 110.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "027_01/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1082727,
+        "visible_pixels": 1082727,
+        "missing_pixels": 0,
+        "search_pixels": 673904,
+        "conflict_pixels": 183097,
+        "dark_pixels": 238993,
+        "dark_percent": 22.073247,
+        "cohesive_area_ratio_percent": 22.073247,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 20.832121,
+          "expanded_percent": 23.037294
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,318 @@
+{
+  "image": "008_03.png",
+  "model": "gemini-4-neon",
+  "variant": "zero-shot",
+  "example_images": [],
+  "started_at": "2026-12-12T11:29:53",
+  "elapsed_s": 98.85633700000471,
+  "requests": 3,
+  "input_tokens": 31693,
+  "output_tokens": 8493,
+  "result": {
+    "sample": "008",
+    "cylinder": "03",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "008_03.png",
+    "analysis_image": "008_03/gemini-4-neon/overlay.png",
+    "circle_pixels": 967597,
+    "visible_pixels": 967597,
+    "dark_pixels": 33678,
+    "dark_percent": 3.480581,
+    "cohesive_area_ratio_percent": 3.480581,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": 3.478721,
+      "expanded_percent": 3.966321
+    },
+    "roi_rationale": "The inner bonding boundary B was fitted as a circle (cx=863, cy=793, r=555 px) using the clearly visible inner margin arcs along the left (8 to 11 o'clock), top (11 to 1 o'clock), and bottom-left (6 to 8 o'clock) edges, excluding the large outer flash ring. Reference patches were compared between the dark, textured residual-resin candidate near the upper-left inner margin (around x=510, y=390, grey values <=114) and the bright, uniform exposed-zirconia candidate across the central-right fracture surface (around x=1100, y=750, high grey values). Search area S was defined as the crescent-shaped peripheral band spanning the upper-left, left, and bottom-left margins where dark mottled residual resin, dense dark specks, and the upper-left dark flake are concentrated, while excluding the clean bright exposed zirconia on the center and right half. Two ambiguous regions were marked as conflict regions to evaluate reading variation: (1) a curved linear dark area adjacent to a bright edge near the upper center (x=730-835, y=515-705), and (2) a lower-center zone of sparse dark speckles along diagonal surface lines together with a short bottom-right linear dark edge (x=550-1055, y=980-1340).",
+    "review_locations": [
+      "Right-side bonding boundary arc (2 to 5 o'clock, around x=1250-1418, y=400-1150) where the inner step is indistinct against exposed zirconia",
+      "Upper-left dark flake and densely speckled margin inside S (x=470-560, y=340-440)",
+      "Central curved linear dark area adjacent to a bright edge marked as a conflict region (x=730-835, y=515-705)",
+      "Lower-center sparse speckled zone and bottom-right linear dark edge marked as a conflict region (x=550-1055, y=980-1340)"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"008\", \"cylinder\": \"03\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"008_03.png\", \"analysis_image\": \"008_03/gemini-4-neon/overlay.png\", \"circle_pixels\": 967597, \"visible_pixels\": 967597, \"dark_pixels\": 33678, \"dark_percent\": 3.480581, \"cohesive_area_ratio_percent\": 3.480581, \"label\": 1, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": 3.478721, \"expanded_percent\": 3.966321}, \"roi_rationale\": \"The inner bonding boundary B was fitted as a circle (cx=863, cy=793, r=555 px) using the clearly visible inner margin arcs along the left (8 to 11 o'clock), top (11 to 1 o'clock), and bottom-left (6 to 8 o'clock) edges, excluding the large outer flash ring. Reference patches were compared between the dark, textured residual-resin candidate near the upper-left inner margin (around x=510, y=390, grey values <=114) and the bright, uniform exposed-zirconia candidate across the central-right fracture surface (around x=1100, y=750, high grey values). Search area S was defined as the crescent-shaped peripheral band spanning the upper-left, left, and bottom-left margins where dark mottled residual resin, dense dark specks, and the upper-left dark flake are concentrated, while excluding the clean bright exposed zirconia on the center and right half. Two ambiguous regions were marked as conflict regions to evaluate reading variation: (1) a curved linear dark area adjacent to a bright edge near the upper center (x=730-835, y=515-705), and (2) a lower-center zone of sparse dark speckles along diagonal surface lines together with a short bottom-right linear dark edge (x=550-1055, y=980-1340).\", \"review_locations\": [\"Right-side bonding boundary arc (2 to 5 o'clock, around x=1250-1418, y=400-1150) where the inner step is indistinct against exposed zirconia\", \"Upper-left dark flake and densely speckled margin inside S (x=470-560, y=340-440)\", \"Central curved linear dark area adjacent to a bright edge marked as a conflict region (x=730-835, y=515-705)\", \"Lower-center sparse speckled zone and bottom-right linear dark edge marked as a conflict region (x=550-1055, y=980-1340)\"]}",
+  "analysis_dir": "results/zero-shot/008_03/gemini-4-neon",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 855.0,
+          "cy": 795.0,
+          "r": 560.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 855.0,
+            "cy": 795.0,
+            "r": 560.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Fitted circle to the visible inner bonding boundary arcs on the left (8 to 11 o'clock), top (11 to 1 o'clock), and bottom-left (6 to 8 o'clock). The right arc (2 to 5 o'clock) is indistinct where the surface transitions smoothly to exposed zirconia."
+      },
+      "result": {
+        "analysis_image": "008_03/gemini-4-neon/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 985093,
+        "visible_pixels": 985093,
+        "missing_pixels": 0,
+        "search_pixels": 985093,
+        "conflict_pixels": 0,
+        "dark_pixels": 53251,
+        "dark_percent": 5.405683,
+        "cohesive_area_ratio_percent": 5.405683,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 863.0,
+          "cy": 793.0,
+          "r": 555.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                820.0,
+                240.0
+              ],
+              [
+                700.0,
+                263.0
+              ],
+              [
+                580.0,
+                315.0
+              ],
+              [
+                470.0,
+                400.0
+              ],
+              [
+                385.0,
+                515.0
+              ],
+              [
+                330.0,
+                650.0
+              ],
+              [
+                308.0,
+                793.0
+              ],
+              [
+                330.0,
+                935.0
+              ],
+              [
+                385.0,
+                1070.0
+              ],
+              [
+                470.0,
+                1185.0
+              ],
+              [
+                580.0,
+                1270.0
+              ],
+              [
+                700.0,
+                1323.0
+              ],
+              [
+                820.0,
+                1346.0
+              ],
+              [
+                950.0,
+                1341.0
+              ],
+              [
+                880.0,
+                1230.0
+              ],
+              [
+                720.0,
+                1180.0
+              ],
+              [
+                550.0,
+                1080.0
+              ],
+              [
+                450.0,
+                960.0
+              ],
+              [
+                420.0,
+                820.0
+              ],
+              [
+                440.0,
+                680.0
+              ],
+              [
+                500.0,
+                560.0
+              ],
+              [
+                630.0,
+                520.0
+              ],
+              [
+                740.0,
+                480.0
+              ],
+              [
+                780.0,
+                380.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                730.0,
+                515.0
+              ],
+              [
+                770.0,
+                515.0
+              ],
+              [
+                835.0,
+                620.0
+              ],
+              [
+                825.0,
+                660.0
+              ],
+              [
+                765.0,
+                705.0
+              ],
+              [
+                740.0,
+                685.0
+              ],
+              [
+                785.0,
+                635.0
+              ],
+              [
+                730.0,
+                545.0
+              ]
+            ]
+          },
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                550.0,
+                1080.0
+              ],
+              [
+                720.0,
+                1180.0
+              ],
+              [
+                880.0,
+                1230.0
+              ],
+              [
+                950.0,
+                1340.0
+              ],
+              [
+                1055.0,
+                1315.0
+              ],
+              [
+                1055.0,
+                1230.0
+              ],
+              [
+                980.0,
+                1120.0
+              ],
+              [
+                860.0,
+                1020.0
+              ],
+              [
+                700.0,
+                980.0
+              ]
+            ]
+          }
+        ],
+        "boundary_note": "Fitted circle (cx=863, cy=793, r=555) to the visible inner bonding boundary arcs along the left (8 to 11 o'clock), top (11 to 1 o'clock), and bottom-left (6 to 8 o'clock) margins. The right arc (2 to 5 o'clock) lacks a distinct step because the resin button detached cleanly from the zirconia surface there."
+      },
+      "result": {
+        "analysis_image": "008_03/gemini-4-neon/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 967597,
+        "visible_pixels": 967597,
+        "missing_pixels": 0,
+        "search_pixels": 208835,
+        "conflict_pixels": 93717,
+        "dark_pixels": 33678,
+        "dark_percent": 3.480581,
+        "cohesive_area_ratio_percent": 3.480581,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 3.478721,
+          "expanded_percent": 3.966321
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

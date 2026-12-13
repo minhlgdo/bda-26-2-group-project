@@ -1,0 +1,261 @@
+{
+  "image": "019_01_augmented_fliph.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "zero-shot-augmented",
+  "example_images": [],
+  "started_at": "2026-12-13T00:35:46",
+  "elapsed_s": 87.85967520800023,
+  "requests": 3,
+  "input_tokens": 31522,
+  "output_tokens": 3467,
+  "result": {
+    "sample": "019",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "019_01_augmented_fliph.png",
+    "analysis_image": "019_01_augmented_fliph/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1179919,
+    "visible_pixels": 1179919,
+    "dark_pixels": 77556,
+    "dark_percent": 6.572994,
+    "cohesive_area_ratio_percent": 6.572994,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "The whole inner button outline is visible, so B was traced as a polygon along the bonding boundary (including the irregular lower-left lobe near x=250-460, y=1240-1460) and N(V)=N(B); nothing is cropped. The fracture surface splits into two contrast domains: a dark mottled band across the upper half of the button (roughly x=260-1200, y=320-920) with patchy dark grey values consistent with residual resin, and a uniformly bright lower half with fine sandblasting texture consistent with exposed zirconia. The search area S was set as the ellipse (centre 735,625; rx 470, ry 300) covering the entire dark resin-candidate band, since only within such a domain do sub-threshold (<=114) pixels represent cohesive-failure candidates. The bright lower domain was excluded because its pixels sit well above T=114 and represent exposed zirconia; reference comparison: dark mottled patches (e.g. near 600,500) read dark grey (resin candidate) while the lower region (e.g. near 700,1100) reads bright (zirconia candidate).",
+    "review_locations": [
+      "Upper boundary band of S near (950-1200, 380-520): dark residue near the top edge of the button - included in S, worth checking",
+      "Transition zone between the dark upper band and the bright lower region around y=850-950, x=500-1100: sparse dark flecks were included where they fall inside S",
+      "Lower-left lobe (x=250-460, y=1240-1460): included in B by the polygon fit; contains bright exposed surface with dark debris, excluded from S",
+      "Right side of the button near (1250-1350, 600-1150): dark rim debris along the boundary was excluded from S as edge artifact rather than cohesive failure"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"019\", \"cylinder\": \"01\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"019_01_augmented_fliph.png\", \"analysis_image\": \"019_01_augmented_fliph/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 1179919, \"visible_pixels\": 1179919, \"dark_pixels\": 77556, \"dark_percent\": 6.572994, \"cohesive_area_ratio_percent\": 6.572994, \"label\": 1, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": null, \"expanded_percent\": null}, \"roi_rationale\": \"The whole inner button outline is visible, so B was traced as a polygon along the bonding boundary (including the irregular lower-left lobe near x=250-460, y=1240-1460) and N(V)=N(B); nothing is cropped. The fracture surface splits into two contrast domains: a dark mottled band across the upper half of the button (roughly x=260-1200, y=320-920) with patchy dark grey values consistent with residual resin, and a uniformly bright lower half with fine sandblasting texture consistent with exposed zirconia. The search area S was set as the ellipse (centre 735,625; rx 470, ry 300) covering the entire dark resin-candidate band, since only within such a domain do sub-threshold (<=114) pixels represent cohesive-failure candidates. The bright lower domain was excluded because its pixels sit well above T=114 and represent exposed zirconia; reference comparison: dark mottled patches (e.g. near 600,500) read dark grey (resin candidate) while the lower region (e.g. near 700,1100) reads bright (zirconia candidate).\", \"review_locations\": [\"Upper boundary band of S near (950-1200, 380-520): dark residue near the top edge of the button - included in S, worth checking\", \"Transition zone between the dark upper band and the bright lower region around y=850-950, x=500-1100: sparse dark flecks were included where they fall inside S\", \"Lower-left lobe (x=250-460, y=1240-1460): included in B by the polygon fit; contains bright exposed surface with dark debris, excluded from S\", \"Right side of the button near (1250-1350, 600-1150): dark rim debris along the boundary was excluded from S as edge artifact rather than cohesive failure\"]}",
+  "analysis_dir": "results/zero-shot-augmented/019_01_augmented_fliph/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 765.0,
+          "cy": 905.0,
+          "rx": 590.0,
+          "ry": 602.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 735.0,
+            "cy": 625.0,
+            "rx": 470.0,
+            "ry": 300.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Boundary fully visible; ellipse fitted to the entire inner button outline (left arc near x=175 at y≈800, right arc near x=1350 at y≈1150, top arc near y=310 at x≈760, bottom arc near y=1510 at x≈800). The button is slightly irregular/wider at lower right, but the ellipse follows the overall outline."
+      },
+      "result": {
+        "analysis_image": "019_01_augmented_fliph/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1115729,
+        "visible_pixels": 1115729,
+        "missing_pixels": 0,
+        "search_pixels": 439213,
+        "conflict_pixels": 0,
+        "dark_pixels": 77736,
+        "dark_percent": 6.967283,
+        "cohesive_area_ratio_percent": 6.967283,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "polygon",
+          "points": [
+            [
+              760.0,
+              315.0
+            ],
+            [
+              1000.0,
+              340.0
+            ],
+            [
+              1180.0,
+              430.0
+            ],
+            [
+              1300.0,
+              600.0
+            ],
+            [
+              1350.0,
+              780.0
+            ],
+            [
+              1345.0,
+              950.0
+            ],
+            [
+              1355.0,
+              1100.0
+            ],
+            [
+              1330.0,
+              1200.0
+            ],
+            [
+              1290.0,
+              1290.0
+            ],
+            [
+              1230.0,
+              1380.0
+            ],
+            [
+              1130.0,
+              1460.0
+            ],
+            [
+              1000.0,
+              1500.0
+            ],
+            [
+              850.0,
+              1512.0
+            ],
+            [
+              700.0,
+              1490.0
+            ],
+            [
+              560.0,
+              1450.0
+            ],
+            [
+              460.0,
+              1445.0
+            ],
+            [
+              400.0,
+              1462.0
+            ],
+            [
+              300.0,
+              1420.0
+            ],
+            [
+              240.0,
+              1340.0
+            ],
+            [
+              212.0,
+              1240.0
+            ],
+            [
+              232.0,
+              1130.0
+            ],
+            [
+              185.0,
+              1020.0
+            ],
+            [
+              175.0,
+              900.0
+            ],
+            [
+              185.0,
+              780.0
+            ],
+            [
+              215.0,
+              650.0
+            ],
+            [
+              280.0,
+              520.0
+            ],
+            [
+              400.0,
+              420.0
+            ],
+            [
+              560.0,
+              350.0
+            ]
+          ]
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 735.0,
+            "cy": 625.0,
+            "rx": 470.0,
+            "ry": 300.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Boundary fully visible; polygon traced along the entire inner button outline, including the irregular lower-left lobe (near x=250-460, y=1240-1460) that the previous ellipse cut off. Top arc near y=315 at x≈760, bottom near y=1512 at x≈850, left near x=175 at y≈900, right near x=1355 at y≈1100."
+      },
+      "result": {
+        "analysis_image": "019_01_augmented_fliph/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1179919,
+        "visible_pixels": 1179919,
+        "missing_pixels": 0,
+        "search_pixels": 440334,
+        "conflict_pixels": 0,
+        "dark_pixels": 77556,
+        "dark_percent": 6.572994,
+        "cohesive_area_ratio_percent": 6.572994,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

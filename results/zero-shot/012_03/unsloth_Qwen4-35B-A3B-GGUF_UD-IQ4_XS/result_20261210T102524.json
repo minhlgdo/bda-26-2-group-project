@@ -1,0 +1,100 @@
+{
+  "image": "012_03.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "started_at": "2026-12-10T10:25:24",
+  "elapsed_s": 102.85228666700004,
+  "requests": 2,
+  "input_tokens": 17846,
+  "output_tokens": 4685,
+  "result": {
+    "sample": "012",
+    "cylinder": "03",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "012_03.png",
+    "analysis_image": "012_03/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1046743,
+    "visible_pixels": 1046743,
+    "dark_pixels": 906681,
+    "dark_percent": 86.619256,
+    "cohesive_area_ratio_percent": 86.619256,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "The total bonded area B was fitted as an ellipse (centre ~790, 905; rx ~595, ry ~560) to the fully visible inner resin-button boundary arcs (top, left, right, bottom); the larger outer contour circle was excluded. Reference patches: (1) the central speckled disc interior shows a mid-to-dark grey distribution mostly at or below T = 114 and a rough resin-covered texture, taken as the residual-resin candidate; (2) the smooth bright band across the lower part of the disc (y ~1270-1420) and the bright patches at the upper rim are clearly brighter (grey > 114) and smooth, taken as the exposed-zirconia candidate. Because the residual-resin candidate brightness extends essentially over the whole inner disc, the search area S was set to the entire inner bonded disc and the fixed original grey-value threshold T = 114 applied uniformly. No region had genuinely conflicting morphology, so no conflict regions were declared.",
+    "review_locations": [
+      "Dark peripheral ring along the entire bonding boundary (top rim y ~360-500, right rim x ~1250-1390, bottom rim y ~1400-1470): counted as dark by T = 114, but part of this ring may be a shadowed debonded gap rather than residual resin - verify with EDS if available",
+      "Bright smooth band across the lower disc (approx. x 350-1150, y 1270-1430): brighter than T = 114 and excluded from C; confirm it is exposed zirconia rather than an illumination artefact",
+      "Upper-right boundary bulge near (950-1200, 340-420) where the boundary contour is raised and blurred; the fitted ellipse passes slightly inside/outside the visible edge there",
+      "Slightly left-inferior ellipse segment near (200-280, 950-1250) where the fitted boundary may marginally overhang onto the darker shadowed background"
+    ],
+    "label": 4
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"012\",\"cylinder\":\"03\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"012_03.png\",\"analysis_image\":\"012_03/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\",\"circle_pixels\":1046743,\"visible_pixels\":1046743,\"dark_pixels\":906681,\"dark_percent\":86.619256,\"cohesive_area_ratio_percent\":86.619256,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":null,\"expanded_percent\":null},\"roi_rationale\":\"The total bonded area B was fitted as an ellipse (centre ~790, 905; rx ~595, ry ~560) to the fully visible inner resin-button boundary arcs (top, left, right, bottom); the larger outer contour circle was excluded. Reference patches: (1) the central speckled disc interior shows a mid-to-dark grey distribution mostly at or below T = 114 and a rough resin-covered texture, taken as the residual-resin candidate; (2) the smooth bright band across the lower part of the disc (y ~1270-1420) and the bright patches at the upper rim are clearly brighter (grey > 114) and smooth, taken as the exposed-zirconia candidate. Because the residual-resin candidate brightness extends essentially over the whole inner disc, the search area S was set to the entire inner bonded disc and the fixed original grey-value threshold T = 114 applied uniformly. No region had genuinely conflicting morphology, so no conflict regions were declared.\",\"review_locations\":[\"Dark peripheral ring along the entire bonding boundary (top rim y ~360-500, right rim x ~1250-1390, bottom rim y ~1400-1470): counted as dark by T = 114, but part of this ring may be a shadowed debonded gap rather than residual resin - verify with EDS if available\",\"Bright smooth band across the lower disc (approx. x 350-1150, y 1270-1430): brighter than T = 114 and excluded from C; confirm it is exposed zirconia rather than an illumination artefact\",\"Upper-right boundary bulge near (950-1200, 340-420) where the boundary contour is raised and blurred; the fitted ellipse passes slightly inside/outside the visible edge there\",\"Slightly left-inferior ellipse segment near (200-280, 950-1250) where the fitted boundary may marginally overhang onto the darker shadowed background\"]}",
+  "analysis_dir": "results/zero-shot/012_03/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 790.0,
+          "cy": 905.0,
+          "rx": 595.0,
+          "ry": 560.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 790.0,
+            "cy": 905.0,
+            "rx": 595.0,
+            "ry": 560.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Fitted to the fully visible inner bonding-boundary arcs: top arc (~y=350 at x=750), left arc (~x=200 at y=820), right arc (~x=1385 at y=870) and bottom arc (~y=1460 at x=700) of the inner resin-button edge; the larger outer contour circle was excluded."
+      },
+      "result": {
+        "analysis_image": "012_03/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1046743,
+        "visible_pixels": 1046743,
+        "missing_pixels": 0,
+        "search_pixels": 1046743,
+        "conflict_pixels": 0,
+        "dark_pixels": 906681,
+        "dark_percent": 86.619256,
+        "cohesive_area_ratio_percent": 86.619256,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ],
+  "variant": "zero-shot",
+  "prompt_version": "old (copied from results_old_prompt, run 2026-12-10)",
+  "label_note": "label derived afterwards from cohesive_area_ratio_percent (old schema had none)"
+}

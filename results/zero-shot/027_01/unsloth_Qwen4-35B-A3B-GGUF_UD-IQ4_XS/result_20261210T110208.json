@@ -1,0 +1,144 @@
+{
+  "image": "027_01.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "started_at": "2026-12-10T11:02:08",
+  "elapsed_s": 163.39154108299954,
+  "requests": 4,
+  "input_tokens": 48773,
+  "output_tokens": 7367,
+  "result": {
+    "sample": "027",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "027_01.png",
+    "analysis_image": "027_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1038597,
+    "visible_pixels": 1038597,
+    "dark_pixels": 325519,
+    "dark_percent": 31.342186,
+    "cohesive_area_ratio_percent": 31.342186,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "The inner bonding boundary of the resin button was fitted as one circle to the observable arcs: upper arc (x 500-1250, y 220-430), right arc (x 1300-1350, y 500-900), left arc (x 205-230, y 700-950) and the lower arc near (790, 1385). The resin flare at the lower left and the drip at the bottom centre are resin overflow outside this circular contact boundary and were excluded from B. Reference patches: a residual-resin candidate patch in the dark speckled band at the upper right (~1000, 500; mean grey clearly below T=114) and an exposed-zirconia candidate patch in the bright horizontally striped area at the upper-left centre (~650, 560; mean grey well above 114). Following the BSE/EDS criterion, dark = residual resin candidate and bright = exposed zirconia, so the search area S was taken as the entire inner bonded surface (S = B); within S, all pixels with uncorrected 8-bit grey value <= 114 were counted as cohesive failure, including the dark speckled band, the dark crack ring adjacent to bright areas along the right and lower-right boundary, and the scattered dark specks within the bright zirconia area. No region had conflicting evidence strong enough to define a conservative/expanded pair, so no conflict regions were declared.",
+    "review_locations": [
+      "Upper-right dark speckled band (x 850-1250, y 300-700): confirm by EDS that this darker region is residual resin and not a charging/shadow artefact of the dark background field.",
+      "Dark crack band along the right-inner boundary (x 1150-1260, y 600-1100): verify these linear dark pixels are debonded/cracked resin rather than topographic shadow.",
+      "Lower-right dark band inside B (x 950-1200, y 1100-1350): boundary between counted dark crack area and the bright region below it.",
+      "Excluded resin flare at lower left (x 170-450, y 900-1350) and bottom drip (x 650-950, y 1300-1460): confirm these overflow regions belong outside the fitted circular bonding boundary.",
+      "Bright striped area at upper-left centre (x 450-900, y 380-700): confirm it is exposed zirconia (adhesive failure) and not striated residual resin, since it is excluded from the numerator except for scattered dark specks."
+    ],
+    "label": 2
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"027\",\"cylinder\":\"01\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"027_01.png\",\"analysis_image\":\"027_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\",\"circle_pixels\":1038597,\"visible_pixels\":1038597,\"dark_pixels\":325519,\"dark_percent\":31.342186,\"cohesive_area_ratio_percent\":31.342186,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":null,\"expanded_percent\":null},\"roi_rationale\":\"The inner bonding boundary of the resin button was fitted as one circle to the observable arcs: upper arc (x 500-1250, y 220-430), right arc (x 1300-1350, y 500-900), left arc (x 205-230, y 700-950) and the lower arc near (790, 1385). The resin flare at the lower left and the drip at the bottom centre are resin overflow outside this circular contact boundary and were excluded from B. Reference patches: a residual-resin candidate patch in the dark speckled band at the upper right (~1000, 500; mean grey clearly below T=114) and an exposed-zirconia candidate patch in the bright horizontally striped area at the upper-left centre (~650, 560; mean grey well above 114). Following the BSE/EDS criterion, dark = residual resin candidate and bright = exposed zirconia, so the search area S was taken as the entire inner bonded surface (S = B); within S, all pixels with uncorrected 8-bit grey value <= 114 were counted as cohesive failure, including the dark speckled band, the dark crack ring adjacent to bright areas along the right and lower-right boundary, and the scattered dark specks within the bright zirconia area. No region had conflicting evidence strong enough to define a conservative/expanded pair, so no conflict regions were declared.\",\"review_locations\":[\"Upper-right dark speckled band (x 850-1250, y 300-700): confirm by EDS that this darker region is residual resin and not a charging/shadow artefact of the dark background field.\",\"Dark crack band along the right-inner boundary (x 1150-1260, y 600-1100): verify these linear dark pixels are debonded/cracked resin rather than topographic shadow.\",\"Lower-right dark band inside B (x 950-1200, y 1100-1350): boundary between counted dark crack area and the bright region below it.\",\"Excluded resin flare at lower left (x 170-450, y 900-1350) and bottom drip (x 650-950, y 1300-1460): confirm these overflow regions belong outside the fitted circular bonding boundary.\",\"Bright striped area at upper-left centre (x 450-900, y 380-700): confirm it is exposed zirconia (adhesive failure) and not striated residual resin, since it is excluded from the numerator except for scattered dark specks.\"]}",
+  "analysis_dir": "results/zero-shot/027_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 795.0,
+          "cy": 815.0,
+          "r": 585.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 795.0,
+            "cy": 815.0,
+            "r": 585.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Boundary fitted as a single circle to the visible arcs: upper arc (x 500-1250, y 220-430), right arc (x 1300-1350, y 500-900), left arc (x 205-230, y 700-950) and lower arc near (800, 1400). The resin flare at the lower left (x 170-450, y 900-1350) and the drip at the bottom centre (x 650-950, y 1300-1460) are resin overflow outside the fitted circular bonding boundary and were excluded from B."
+      },
+      "result": {
+        "analysis_image": "027_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1075105,
+        "visible_pixels": 1075105,
+        "missing_pixels": 0,
+        "search_pixels": 1075105,
+        "conflict_pixels": 0,
+        "dark_pixels": 338876,
+        "dark_percent": 31.52027,
+        "cohesive_area_ratio_percent": 31.52027,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 785.0,
+          "cy": 808.0,
+          "r": 575.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 785.0,
+            "cy": 808.0,
+            "r": 575.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Refit of the bonding boundary to the visible arcs: upper arc (x 500-1250, y 220-430), right arc (x 1300-1350, y 500-900), left arc (x 205-230, y 700-950) and lower arc near (790, 1385). The resin flare at the lower left (x 170-450, y 900-1350) and the drip at the bottom centre (x 650-950, y 1300-1460) are resin overflow outside the fitted circular bonding boundary and were excluded from B."
+      },
+      "result": {
+        "analysis_image": "027_01/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1038597,
+        "visible_pixels": 1038597,
+        "missing_pixels": 0,
+        "search_pixels": 1038597,
+        "conflict_pixels": 0,
+        "dark_pixels": 325519,
+        "dark_percent": 31.342186,
+        "cohesive_area_ratio_percent": 31.342186,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ],
+  "variant": "zero-shot",
+  "prompt_version": "old (copied from results_old_prompt, run 2026-12-10)",
+  "label_note": "label derived afterwards from cohesive_area_ratio_percent (old schema had none)"
+}

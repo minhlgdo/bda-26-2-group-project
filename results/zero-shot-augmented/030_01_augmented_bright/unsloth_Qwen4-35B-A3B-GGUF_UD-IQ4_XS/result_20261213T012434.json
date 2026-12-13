@@ -1,0 +1,271 @@
+{
+  "image": "030_01_augmented_bright.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "zero-shot-augmented",
+  "example_images": [],
+  "started_at": "2026-12-13T01:24:34",
+  "elapsed_s": 136.2645301249995,
+  "requests": 3,
+  "input_tokens": 35158,
+  "output_tokens": 6389,
+  "result": {
+    "sample": "030",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "030_01_augmented_bright.png",
+    "analysis_image": "030_01_augmented_bright/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1130913,
+    "visible_pixels": 1130488,
+    "dark_pixels": 18332,
+    "dark_percent": 1.621601,
+    "cohesive_area_ratio_percent": 1.621601,
+    "label": 1,
+    "calculation_method": "estimated from visible-area ratio",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": 0.03758,
+    "occlusion_location": "Only a narrow band at the bottom image edge (around x 700-950, y 1530-1536) where the fitted bonded boundary continues slightly beyond the center-cropped PNG; occlusion is negligible.",
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "The bonded boundary was fitted as a circle (centre ~(850,940), r~600) from the upper dark rim arc ((560,490)-(880,350)-(1300,510)) and the lower dark rim arc ((300,1250)-(700,1530)-(1290,1430)); the large outer circle was excluded. The central region of the button is bright and smooth with radial/concentric hackle marks, matching the exposed-zirconia candidate (bright in BSE). The mottled, relatively darker band following the inner rim (widest along the top, y~360-700, and continuing along the left, right and lower rim) matches the residual-resin candidate, so the search area S was defined as this rim band (union of an upper crescent polygon and a lower band polygon, ~150-250 px thick). Within S, pixels with original grey value <= 114 (T = 114) were counted as the cohesive-failure region C; these are mainly the dark linear crack adjacent to the bright line at the top rim, the branching dark crack near (560-620, 560-700), and scattered dark spots and the dark notches along the rim.",
+    "review_locations": [
+      "Branching dark crack at approx. (560-640, 550-700) with an elongated dark void near (620, 620)",
+      "Dark linear crack adjacent to the bright line along the upper rim, approx. (820-1130, 440-480)",
+      "Dark notch/debris regions along the right rim near (1350-1440, 830-1050)",
+      "Whether the smooth bright central hackle region (exposed zirconia candidate) should remain fully excluded from S",
+      "Mottled texture of the lower rim band between (500,1300) and (1200,1450) where resin/residual contrast is less clear"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"030\", \"cylinder\": \"01\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"030_01_augmented_bright.png\", \"analysis_image\": \"030_01_augmented_bright/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 1130913, \"visible_pixels\": 1130488, \"dark_pixels\": 18332, \"dark_percent\": 1.621601, \"cohesive_area_ratio_percent\": 1.621601, \"label\": 1, \"calculation_method\": \"estimated from visible-area ratio\", \"threshold_T\": 114, \"occlusion_ratio_percent\": 0.03758, \"occlusion_location\": \"Only a narrow band at the bottom image edge (around x 700-950, y 1530-1536) where the fitted bonded boundary continues slightly beyond the center-cropped PNG; occlusion is negligible.\", \"reading_variation\": {\"conservative_percent\": null, \"expanded_percent\": null}, \"roi_rationale\": \"The bonded boundary was fitted as a circle (centre ~(850,940), r~600) from the upper dark rim arc ((560,490)-(880,350)-(1300,510)) and the lower dark rim arc ((300,1250)-(700,1530)-(1290,1430)); the large outer circle was excluded. The central region of the button is bright and smooth with radial/concentric hackle marks, matching the exposed-zirconia candidate (bright in BSE). The mottled, relatively darker band following the inner rim (widest along the top, y~360-700, and continuing along the left, right and lower rim) matches the residual-resin candidate, so the search area S was defined as this rim band (union of an upper crescent polygon and a lower band polygon, ~150-250 px thick). Within S, pixels with original grey value <= 114 (T = 114) were counted as the cohesive-failure region C; these are mainly the dark linear crack adjacent to the bright line at the top rim, the branching dark crack near (560-620, 560-700), and scattered dark spots and the dark notches along the rim.\", \"review_locations\": [\"Branching dark crack at approx. (560-640, 550-700) with an elongated dark void near (620, 620)\", \"Dark linear crack adjacent to the bright line along the upper rim, approx. (820-1130, 440-480)\", \"Dark notch/debris regions along the right rim near (1350-1440, 830-1050)\", \"Whether the smooth bright central hackle region (exposed zirconia candidate) should remain fully excluded from S\", \"Mottled texture of the lower rim band between (500,1300) and (1200,1450) where resin/residual contrast is less clear\"]}",
+  "analysis_dir": "results/zero-shot-augmented/030_01_augmented_bright/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 850.0,
+          "cy": 940.0,
+          "r": 600.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 890.0,
+            "cy": 555.0,
+            "rx": 430.0,
+            "ry": 205.0,
+            "angle_deg": 0.0
+          },
+          {
+            "kind": "ellipse",
+            "cx": 620.0,
+            "cy": 620.0,
+            "rx": 130.0,
+            "ry": 90.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Boundary fitted from the upper dark rim arc (approx. (560,490)-(880,350)-(1300,510)) and the lower dark rim arc (approx. (300,1250)-(700,1530)-(1290,1430)); full circle reconstructed, only partly visible."
+      },
+      "result": {
+        "analysis_image": "030_01_augmented_bright/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1130913,
+        "visible_pixels": 1130488,
+        "missing_pixels": 425,
+        "search_pixels": 268755,
+        "conflict_pixels": 0,
+        "dark_pixels": 17070,
+        "dark_percent": 1.509967,
+        "cohesive_area_ratio_percent": 1.509967,
+        "label": 1,
+        "calculation_method": "estimated from visible-area ratio",
+        "occlusion_ratio_percent": 0.03758,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 850.0,
+          "cy": 940.0,
+          "r": 600.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                270.0,
+                940.0
+              ],
+              [
+                343.0,
+                648.0
+              ],
+              [
+                557.0,
+                433.0
+              ],
+              [
+                850.0,
+                355.0
+              ],
+              [
+                1142.0,
+                433.0
+              ],
+              [
+                1357.0,
+                648.0
+              ],
+              [
+                1435.0,
+                940.0
+              ],
+              [
+                1290.0,
+                900.0
+              ],
+              [
+                1230.0,
+                700.0
+              ],
+              [
+                1080.0,
+                540.0
+              ],
+              [
+                850.0,
+                470.0
+              ],
+              [
+                650.0,
+                520.0
+              ],
+              [
+                500.0,
+                660.0
+              ],
+              [
+                430.0,
+                850.0
+              ]
+            ]
+          },
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                270.0,
+                940.0
+              ],
+              [
+                343.0,
+                1232.0
+              ],
+              [
+                557.0,
+                1447.0
+              ],
+              [
+                850.0,
+                1525.0
+              ],
+              [
+                1142.0,
+                1447.0
+              ],
+              [
+                1357.0,
+                1232.0
+              ],
+              [
+                1435.0,
+                940.0
+              ],
+              [
+                1300.0,
+                980.0
+              ],
+              [
+                1230.0,
+                1170.0
+              ],
+              [
+                1080.0,
+                1320.0
+              ],
+              [
+                850.0,
+                1390.0
+              ],
+              [
+                620.0,
+                1320.0
+              ],
+              [
+                470.0,
+                1170.0
+              ],
+              [
+                400.0,
+                980.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Full boundary reconstructed from the upper dark rim arc ((560,490)-(880,350)-(1300,510)) and the lower dark rim arc ((300,1250)-(700,1530)-(1290,1430)); circle centre ~(850,940), r~600."
+      },
+      "result": {
+        "analysis_image": "030_01_augmented_bright/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1130913,
+        "visible_pixels": 1130488,
+        "missing_pixels": 425,
+        "search_pixels": 400067,
+        "conflict_pixels": 0,
+        "dark_pixels": 18332,
+        "dark_percent": 1.621601,
+        "cohesive_area_ratio_percent": 1.621601,
+        "label": 1,
+        "calculation_method": "estimated from visible-area ratio",
+        "occlusion_ratio_percent": 0.03758,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "image": "029_02.png",
+  "model": "claude-opus-5-5",
+  "variant": "zero-shot",
+  "example_images": [],
+  "started_at": "2026-12-12T10:58:18",
+  "elapsed_s": 32.192530250002164,
+  "requests": 2,
+  "input_tokens": 24064,
+  "output_tokens": 1803,
+  "result": {
+    "sample": "029",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "029_02.png",
+    "analysis_image": "029_02/claude-opus-5-5/overlay.png",
+    "circle_pixels": 894085,
+    "visible_pixels": 894085,
+    "dark_pixels": 112297,
+    "dark_percent": 12.559991,
+    "cohesive_area_ratio_percent": 12.559991,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "I fitted bonded area B as an ellipse with centre (760, 870), rx 495 px and ry 575 px. The fit used the left edge of the textured surface (x about 270), the right edge (x about 1250 at y about 900–1000), the inner rim at the bottom (y about 1440) and the upper edge of the resin (y about 300). I left out the large, smooth outer circle of resin. The whole button lies inside the image, so nothing is missing (M = 0). Almost all of the surface inside B is mid-grey with a fine texture, which matches the residual-resin candidate. I saw no large bright patch that would mark exposed zirconia. So search area S is almost all of B: a slightly smaller ellipse (rx 490 px, ry 570 px) that keeps the yellow boundary line out of the count. I did not measure reference-patch coordinates or grey values. The resin-like candidate is the textured centre, and the brighter candidate is the outer area outside B. Inside S, only pixels with grey value 114 or less are counted in C. These are dark specks, the linear dark streaks in the lower-left band and the denser dark areas next to the left, lower and lower-right rim. Most of the resin-like surface is brighter than 114, so the measured ratio (12.56%) is low even though the surface looks like resin.",
+    "review_locations": [
+      "Upper-left textured area (x 200–450, y 280–600) outside the fitted ellipse: check whether it is part of the bonded area or outer resin flash",
+      "Curled resin sliver at the top (x 610–1060, y 290–450): its linear dark edges next to bright lines are counted in C",
+      "Dense dark rim band at the left (x 270–420, y 780–1100) and bottom (x 650–1150, y 1250–1440): grey values are close to the threshold",
+      "Lower-right rim (x 1150–1250, y 900–1300): the fitted boundary may cut through the transition to the outer resin"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"029\",\"cylinder\":\"02\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"029_02.png\",\"analysis_image\":\"029_02/claude-opus-5-5/overlay.png\",\"circle_pixels\":894085,\"visible_pixels\":894085,\"dark_pixels\":112297,\"dark_percent\":12.559991,\"cohesive_area_ratio_percent\":12.559991,\"label\":1,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":null,\"expanded_percent\":null},\"roi_rationale\":\"I fitted bonded area B as an ellipse with centre (760, 870), rx 495 px and ry 575 px. The fit used the left edge of the textured surface (x about 270), the right edge (x about 1250 at y about 900–1000), the inner rim at the bottom (y about 1440) and the upper edge of the resin (y about 300). I left out the large, smooth outer circle of resin. The whole button lies inside the image, so nothing is missing (M = 0). Almost all of the surface inside B is mid-grey with a fine texture, which matches the residual-resin candidate. I saw no large bright patch that would mark exposed zirconia. So search area S is almost all of B: a slightly smaller ellipse (rx 490 px, ry 570 px) that keeps the yellow boundary line out of the count. I did not measure reference-patch coordinates or grey values. The resin-like candidate is the textured centre, and the brighter candidate is the outer area outside B. Inside S, only pixels with grey value 114 or less are counted in C. These are dark specks, the linear dark streaks in the lower-left band and the denser dark areas next to the left, lower and lower-right rim. Most of the resin-like surface is brighter than 114, so the measured ratio (12.56%) is low even though the surface looks like resin.\",\"review_locations\":[\"Upper-left textured area (x 200–450, y 280–600) outside the fitted ellipse: check whether it is part of the bonded area or outer resin flash\",\"Curled resin sliver at the top (x 610–1060, y 290–450): its linear dark edges next to bright lines are counted in C\",\"Dense dark rim band at the left (x 270–420, y 780–1100) and bottom (x 650–1150, y 1250–1440): grey values are close to the threshold\",\"Lower-right rim (x 1150–1250, y 900–1300): the fitted boundary may cut through the transition to the outer resin\"]}",
+  "analysis_dir": "results/zero-shot/029_02/claude-opus-5-5",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 760.0,
+          "cy": 870.0,
+          "rx": 495.0,
+          "ry": 575.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 760.0,
+            "cy": 870.0,
+            "rx": 490.0,
+            "ry": 570.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Ellipse fitted to the left textured edge (x~270), right edge (x~1250 at y~900-1000), bottom inner rim (y~1440) and upper resin edge (y~300)."
+      },
+      "result": {
+        "analysis_image": "029_02/claude-opus-5-5/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 894085,
+        "visible_pixels": 894085,
+        "missing_pixels": 0,
+        "search_pixels": 877377,
+        "conflict_pixels": 0,
+        "dark_pixels": 112297,
+        "dark_percent": 12.559991,
+        "cohesive_area_ratio_percent": 12.559991,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

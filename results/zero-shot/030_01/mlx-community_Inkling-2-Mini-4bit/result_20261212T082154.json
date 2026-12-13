@@ -1,0 +1,288 @@
+{
+  "image": "030_01.png",
+  "model": "mlx-community/Inkling-2-Mini-4bit",
+  "variant": "zero-shot",
+  "example_images": [],
+  "started_at": "2026-12-12T08:21:54",
+  "elapsed_s": 1311.9840156249993,
+  "requests": 6,
+  "input_tokens": 175624,
+  "output_tokens": 40510,
+  "result": {
+    "sample": "030",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "030_01.png",
+    "analysis_image": "030_01/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+    "circle_pixels": 1038597,
+    "visible_pixels": 1038597,
+    "dark_pixels": 57912,
+    "dark_percent": 5.575984,
+    "cohesive_area_ratio_percent": 5.575984,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "The large thin arc is the outside substrate disc edge and is excluded; the small inner resin button is the rough, granular-textured disk (dark granular band along the top, wavy striations below, linear edge cracks). The boundary was fitted to the visible arcs (apex under the dark band ~ (860,340); left granular edge ~ (330,850); right edge ~ (1470,1050); bottom ~ (900,1486), r=575, centre (899,911)). Search area S was taken as the full inner disk, so any bright (exposed-zirconia / non-cohesive) pixels inside the button are light blue and any pixel with uncorrected 8-bit grey value <=114 is red (dark band + linear cracks). The button is fully inside the image frame, so no hidden area.",
+    "review_locations": [
+      "Top granular/dark band edge (~y=340, x=700-1100)",
+      "Right-edge crack cluster (~x=1440-1490, y=950-1200)",
+      "Left-edge wound/crack cluster (~x=280-350, y=1000-1250)",
+      "Bottom fade-out of the textured region (~y=1470-1486)"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"030\",\"cylinder\":\"01\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"030_01.png\",\"analysis_image\":\"030_01/mlx-community_Inkling-2-Mini-4bit/overlay.png\",\"circle_pixels\":1038597,\"visible_pixels\":1038597,\"dark_pixels\":57912,\"dark_percent\":5.575984,\"cohesive_area_ratio_percent\":5.575984,\"label\":1,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":null,\"expanded_percent\":null},\"roi_rationale\":\"The large thin arc is the outside substrate disc edge and is excluded; the small inner resin button is the rough, granular-textured disk (dark granular band along the top, wavy striations below, linear edge cracks). The boundary was fitted to the visible arcs (apex under the dark band ~ (860,340); left granular edge ~ (330,850); right edge ~ (1470,1050); bottom ~ (900,1486), r=575, centre (899,911)). Search area S was taken as the full inner disk, so any bright (exposed-zirconia / non-cohesive) pixels inside the button are light blue and any pixel with uncorrected 8-bit grey value <=114 is red (dark band + linear cracks). The button is fully inside the image frame, so no hidden area.\",\"review_locations\":[\"Top granular/dark band edge (~y=340, x=700-1100)\",\"Right-edge crack cluster (~x=1440-1490, y=950-1200)\",\"Left-edge wound/crack cluster (~x=280-350, y=1000-1250)\",\"Bottom fade-out of the textured region (~y=1470-1486)\"]}",
+  "analysis_dir": "results/zero-shot/030_01/mlx-community_Inkling-2-Mini-4bit",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 870.0,
+          "cy": 895.0,
+          "r": 685.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 870.0,
+            "cy": 895.0,
+            "r": 660.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Top arc apex ~ (870,215); left arc leftmost ~(230,790); right arc ~ (1500,1050); bottom exits image edge"
+      },
+      "result": {
+        "analysis_image": "030_01/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1474053,
+        "visible_pixels": 1455340,
+        "missing_pixels": 18713,
+        "search_pixels": 1364263,
+        "conflict_pixels": 0,
+        "dark_pixels": 70120,
+        "dark_percent": 4.818118,
+        "cohesive_area_ratio_percent": 4.818118,
+        "label": 1,
+        "calculation_method": "estimated from visible-area ratio",
+        "occlusion_ratio_percent": 1.269493,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 912.0,
+          "cy": 922.0,
+          "r": 701.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 912.0,
+            "cy": 922.0,
+            "r": 701.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Arc apex (865,222); left arc passes (230,760); bottom exits image edge"
+      },
+      "result": {
+        "analysis_image": "030_01/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1543713,
+        "visible_pixels": 1470167,
+        "missing_pixels": 73546,
+        "search_pixels": 1470167,
+        "conflict_pixels": 0,
+        "dark_pixels": 73605,
+        "dark_percent": 5.006574,
+        "cohesive_area_ratio_percent": 5.006574,
+        "label": 1,
+        "calculation_method": "estimated from visible-area ratio",
+        "occlusion_ratio_percent": 4.764228,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 3,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 925.0,
+          "cy": 928.0,
+          "r": 700.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 925.0,
+            "cy": 928.0,
+            "r": 700.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Top apex (865,222); left arc (230,760); bottom exits frame ~(520,1536)-(1320,1536); top-right arc (1300,380)"
+      },
+      "result": {
+        "analysis_image": "030_01/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1539297,
+        "visible_pixels": 1454406,
+        "missing_pixels": 84891,
+        "search_pixels": 1454406,
+        "conflict_pixels": 0,
+        "dark_pixels": 72588,
+        "dark_percent": 4.990904,
+        "cohesive_area_ratio_percent": 4.990904,
+        "label": 1,
+        "calculation_method": "estimated from visible-area ratio",
+        "occlusion_ratio_percent": 5.51492,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 4,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 891.0,
+          "cy": 915.0,
+          "r": 565.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 891.0,
+            "cy": 915.0,
+            "r": 565.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Rough-region edge: top under dark band (860,350); left (330,850); right (1450,1000)"
+      },
+      "result": {
+        "analysis_image": "030_01/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1002833,
+        "visible_pixels": 1002833,
+        "missing_pixels": 0,
+        "search_pixels": 1002833,
+        "conflict_pixels": 0,
+        "dark_pixels": 54845,
+        "dark_percent": 5.469006,
+        "cohesive_area_ratio_percent": 5.469006,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 5,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 899.0,
+          "cy": 911.0,
+          "r": 575.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 899.0,
+            "cy": 911.0,
+            "r": 575.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Inner resin-button edge: dark-band top (860,340); left granular edge (325,850); right (1470,1050); bottom ~1486"
+      },
+      "result": {
+        "analysis_image": "030_01/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1038597,
+        "visible_pixels": 1038597,
+        "missing_pixels": 0,
+        "search_pixels": 1038597,
+        "conflict_pixels": 0,
+        "dark_pixels": 57912,
+        "dark_percent": 5.575984,
+        "cohesive_area_ratio_percent": 5.575984,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

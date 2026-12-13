@@ -1,0 +1,404 @@
+{
+  "image": "020_02_augmented_contrast.png",
+  "model": "gpt-6.2-sol",
+  "variant": "zero-shot-augmented",
+  "example_images": [],
+  "started_at": "2026-12-13T00:24:20",
+  "elapsed_s": 37.1487507920001,
+  "requests": 2,
+  "input_tokens": 17754,
+  "output_tokens": 1365,
+  "result": {
+    "sample": "020",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "020_02_augmented_contrast.png",
+    "analysis_image": "020_02_augmented_contrast/gpt-6.2-sol/overlay.png",
+    "circle_pixels": 1017045,
+    "visible_pixels": 1015944,
+    "dark_pixels": 159500,
+    "dark_percent": 15.699684,
+    "cohesive_area_ratio_percent": 15.699684,
+    "label": 1,
+    "calculation_method": "estimated from visible-area ratio",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": 0.108255,
+    "occlusion_location": "A shallow segment of the fitted inner boundary is cropped at the bottom center, approximately x=775–980 px.",
+    "reading_variation": {
+      "conservative_percent": 15.472408,
+      "expanded_percent": 16.642354
+    },
+    "roi_rationale": "The inner ellipse was fitted to the left and right side arcs near (308, 975) and (1445, 980) and the lower arcs near (499, 1400) and (1300, 1355). The upper arc was inferred from that fit, not traced along the irregular outer outline. A patch near (950, 1220) showed clustered dark, mottled texture and served as a residual-resin candidate; a brighter, more uniform patch near (775, 650) served as an exposed-zirconia candidate. These brightness comparisons were qualitative. The representative search area followed the lower field of clustered dark texture; only original PNG pixels at or below grey value 114 were counted. Sparse dark lines at the transition and dark bands adjacent to bright material on the right were tested as conflicting regions.",
+    "review_locations": [
+      "Upper inner arc: verify the inferred boundary where no clear inner edge is visible.",
+      "Lower-field transition from approximately (330, 925) to (1230, 750): check sparse linear dark features for continuity with the denser candidate region.",
+      "Right inner margin, approximately y=650–1370: check dark bands adjacent to bright strips.",
+      "Bottom center: verify the shallow cropped segment of the fitted ellipse."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\n  \"sample\": \"020\",\n  \"cylinder\": \"02\",\n  \"diameter_mm\": null,\n  \"maximum_load_N\": null,\n  \"bonded_area_mm2\": null,\n  \"SBS_MPa\": null,\n  \"cohesive_area_mm2\": null,\n  \"SEM_image\": \"020_02_augmented_contrast.png\",\n  \"analysis_image\": \"020_02_augmented_contrast/gpt-6.2-sol/overlay.png\",\n  \"circle_pixels\": 1017045,\n  \"visible_pixels\": 1015944,\n  \"dark_pixels\": 159500,\n  \"dark_percent\": 15.699684,\n  \"cohesive_area_ratio_percent\": 15.699684,\n  \"label\": 1,\n  \"calculation_method\": \"estimated from visible-area ratio\",\n  \"threshold_T\": 114,\n  \"occlusion_ratio_percent\": 0.108255,\n  \"occlusion_location\": \"A shallow segment of the fitted inner boundary is cropped at the bottom center, approximately x=775–980 px.\",\n  \"reading_variation\": {\n    \"conservative_percent\": 15.472408,\n    \"expanded_percent\": 16.642354\n  },\n  \"roi_rationale\": \"The inner ellipse was fitted to the left and right side arcs near (308, 975) and (1445, 980) and the lower arcs near (499, 1400) and (1300, 1355). The upper arc was inferred from that fit, not traced along the irregular outer outline. A patch near (950, 1220) showed clustered dark, mottled texture and served as a residual-resin candidate; a brighter, more uniform patch near (775, 650) served as an exposed-zirconia candidate. These brightness comparisons were qualitative. The representative search area followed the lower field of clustered dark texture; only original PNG pixels at or below grey value 114 were counted. Sparse dark lines at the transition and dark bands adjacent to bright material on the right were tested as conflicting regions.\",\n  \"review_locations\": [\n    \"Upper inner arc: verify the inferred boundary where no clear inner edge is visible.\",\n    \"Lower-field transition from approximately (330, 925) to (1230, 750): check sparse linear dark features for continuity with the denser candidate region.\",\n    \"Right inner margin, approximately y=650–1370: check dark bands adjacent to bright strips.\",\n    \"Bottom center: verify the shallow cropped segment of the fitted ellipse.\"\n  ]\n}",
+  "analysis_dir": "results/zero-shot-augmented/020_02_augmented_contrast/gpt-6.2-sol",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 877.0,
+          "cy": 976.0,
+          "rx": 570.0,
+          "ry": 568.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                324.0,
+                1098.0
+              ],
+              [
+                418.0,
+                1110.0
+              ],
+              [
+                506.0,
+                1078.0
+              ],
+              [
+                591.0,
+                1091.0
+              ],
+              [
+                668.0,
+                1076.0
+              ],
+              [
+                720.0,
+                992.0
+              ],
+              [
+                793.0,
+                951.0
+              ],
+              [
+                885.0,
+                949.0
+              ],
+              [
+                964.0,
+                934.0
+              ],
+              [
+                1046.0,
+                943.0
+              ],
+              [
+                1142.0,
+                926.0
+              ],
+              [
+                1200.0,
+                959.0
+              ],
+              [
+                1225.0,
+                1024.0
+              ],
+              [
+                1312.0,
+                1029.0
+              ],
+              [
+                1384.0,
+                1006.0
+              ],
+              [
+                1415.0,
+                1027.0
+              ],
+              [
+                1420.0,
+                1114.0
+              ],
+              [
+                1386.0,
+                1228.0
+              ],
+              [
+                1329.0,
+                1324.0
+              ],
+              [
+                1242.0,
+                1409.0
+              ],
+              [
+                1125.0,
+                1485.0
+              ],
+              [
+                1012.0,
+                1529.0
+              ],
+              [
+                913.0,
+                1541.0
+              ],
+              [
+                777.0,
+                1544.0
+              ],
+              [
+                673.0,
+                1523.0
+              ],
+              [
+                586.0,
+                1484.0
+              ],
+              [
+                511.0,
+                1440.0
+              ],
+              [
+                449.0,
+                1382.0
+              ],
+              [
+                389.0,
+                1316.0
+              ],
+              [
+                349.0,
+                1250.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                325.0,
+                924.0
+              ],
+              [
+                433.0,
+                923.0
+              ],
+              [
+                531.0,
+                958.0
+              ],
+              [
+                614.0,
+                965.0
+              ],
+              [
+                687.0,
+                962.0
+              ],
+              [
+                755.0,
+                908.0
+              ],
+              [
+                857.0,
+                914.0
+              ],
+              [
+                945.0,
+                891.0
+              ],
+              [
+                1015.0,
+                858.0
+              ],
+              [
+                1080.0,
+                807.0
+              ],
+              [
+                1161.0,
+                761.0
+              ],
+              [
+                1227.0,
+                748.0
+              ],
+              [
+                1242.0,
+                807.0
+              ],
+              [
+                1217.0,
+                882.0
+              ],
+              [
+                1200.0,
+                959.0
+              ],
+              [
+                1142.0,
+                926.0
+              ],
+              [
+                1046.0,
+                943.0
+              ],
+              [
+                964.0,
+                934.0
+              ],
+              [
+                885.0,
+                949.0
+              ],
+              [
+                793.0,
+                951.0
+              ],
+              [
+                720.0,
+                992.0
+              ],
+              [
+                668.0,
+                1076.0
+              ],
+              [
+                591.0,
+                1091.0
+              ],
+              [
+                506.0,
+                1078.0
+              ],
+              [
+                418.0,
+                1110.0
+              ],
+              [
+                324.0,
+                1098.0
+              ]
+            ]
+          },
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                1342.0,
+                647.0
+              ],
+              [
+                1374.0,
+                630.0
+              ],
+              [
+                1410.0,
+                669.0
+              ],
+              [
+                1440.0,
+                756.0
+              ],
+              [
+                1451.0,
+                853.0
+              ],
+              [
+                1480.0,
+                933.0
+              ],
+              [
+                1476.0,
+                1083.0
+              ],
+              [
+                1430.0,
+                1229.0
+              ],
+              [
+                1350.0,
+                1358.0
+              ],
+              [
+                1283.0,
+                1409.0
+              ],
+              [
+                1291.0,
+                1356.0
+              ],
+              [
+                1355.0,
+                1261.0
+              ],
+              [
+                1391.0,
+                1157.0
+              ],
+              [
+                1408.0,
+                1066.0
+              ],
+              [
+                1408.0,
+                972.0
+              ],
+              [
+                1392.0,
+                886.0
+              ],
+              [
+                1376.0,
+                799.0
+              ],
+              [
+                1356.0,
+                727.0
+              ]
+            ]
+          }
+        ],
+        "boundary_note": "Fitted to the inner left and right arcs around (308,975) and (1445,980) and the lower-left and lower-right arcs around (499,1400) and (1300,1355). The irregular upper fracture outline and outer annulus were not used. Upper inner boundary inferred; fit extends slightly beyond bottom edge."
+      },
+      "result": {
+        "analysis_image": "020_02_augmented_contrast/gpt-6.2-sol/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1017045,
+        "visible_pixels": 1015944,
+        "missing_pixels": 1101,
+        "search_pixels": 462715,
+        "conflict_pixels": 123913,
+        "dark_pixels": 159500,
+        "dark_percent": 15.699684,
+        "cohesive_area_ratio_percent": 15.699684,
+        "label": 1,
+        "calculation_method": "estimated from visible-area ratio",
+        "occlusion_ratio_percent": 0.108255,
+        "reading_variation": {
+          "conservative_percent": 15.472408,
+          "expanded_percent": 16.642354
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

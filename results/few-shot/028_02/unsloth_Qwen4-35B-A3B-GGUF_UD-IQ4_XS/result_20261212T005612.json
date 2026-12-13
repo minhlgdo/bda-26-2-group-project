@@ -1,0 +1,155 @@
+{
+  "image": "028_02.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "few-shot",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-12T00:56:12",
+  "elapsed_s": 73.46567220800353,
+  "requests": 3,
+  "input_tokens": 58825,
+  "output_tokens": 3027,
+  "result": {
+    "sample": "028",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "028_02.png",
+    "analysis_image": "028_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1018677,
+    "visible_pixels": 1018677,
+    "dark_pixels": 98354,
+    "dark_percent": 9.655072,
+    "cohesive_area_ratio_percent": 9.655072,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": 8.524095,
+      "expanded_percent": 9.655072
+    },
+    "roi_rationale": "The whole button outline is visible, so B was fitted as an ellipse (cx=860, cy=850; rx=545, ry=595) to the observable button margin (top ~y255, bottom ~y1450, left ~x330, right ~x1400); no part of B was cropped, so N(V)=N(B). Two reference characteristics were compared: (1) the smooth, uniformly bright region in the upper-left of the button (around x 450-1000, y 350-850, grey mostly well above T) has a flat morphology consistent with an intact adhesive/resin-covered surface and was excluded from S; (2) the central, right and lower button area covered with fine dark speckles and short dark linear marks on a mid-grey matrix (grey of the speckles mostly below T=114, matching the residual-resin/exposed-ceramic mixed texture seen in the reference examples) was included in S as the residual-resin candidate region. S therefore spans the speckled zone from the diagonal texture boundary in the upper-left to the lower button margin. The smooth bright patch near (900, 1270) is ambiguous (bright but rimmed by dark speckles), so it was flagged as a conflict region: conservative mask excludes it (8.52%), expanded mask includes it (9.66%).",
+    "review_locations": [
+      "Bright smooth patch near (900, 1270) inside the lower central button: residual resin vs. intact adhesive surface (conservative 8.52% vs expanded 9.66%)",
+      "Diagonal texture boundary from about (450, 900) to (1100, 430) separating the smooth upper-left area from the speckled area",
+      "Dark debris cluster outside the button at about (150, 780) - confirmed excluded as it lies outside B"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"028\", \"cylinder\": \"02\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"028_02.png\", \"analysis_image\": \"028_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 1018677, \"visible_pixels\": 1018677, \"dark_pixels\": 98354, \"dark_percent\": 9.655072, \"cohesive_area_ratio_percent\": 9.655072, \"label\": 1, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": 8.524095, \"expanded_percent\": 9.655072}, \"roi_rationale\": \"The whole button outline is visible, so B was fitted as an ellipse (cx=860, cy=850; rx=545, ry=595) to the observable button margin (top ~y255, bottom ~y1450, left ~x330, right ~x1400); no part of B was cropped, so N(V)=N(B). Two reference characteristics were compared: (1) the smooth, uniformly bright region in the upper-left of the button (around x 450-1000, y 350-850, grey mostly well above T) has a flat morphology consistent with an intact adhesive/resin-covered surface and was excluded from S; (2) the central, right and lower button area covered with fine dark speckles and short dark linear marks on a mid-grey matrix (grey of the speckles mostly below T=114, matching the residual-resin/exposed-ceramic mixed texture seen in the reference examples) was included in S as the residual-resin candidate region. S therefore spans the speckled zone from the diagonal texture boundary in the upper-left to the lower button margin. The smooth bright patch near (900, 1270) is ambiguous (bright but rimmed by dark speckles), so it was flagged as a conflict region: conservative mask excludes it (8.52%), expanded mask includes it (9.66%).\", \"review_locations\": [\"Bright smooth patch near (900, 1270) inside the lower central button: residual resin vs. intact adhesive surface (conservative 8.52% vs expanded 9.66%)\", \"Diagonal texture boundary from about (450, 900) to (1100, 430) separating the smooth upper-left area from the speckled area\", \"Dark debris cluster outside the button at about (150, 780) - confirmed excluded as it lies outside B\"]}",
+  "analysis_dir": "results/few-shot/028_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 860.0,
+          "cy": 850.0,
+          "rx": 545.0,
+          "ry": 595.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                385.0,
+                900.0
+              ],
+              [
+                620.0,
+                780.0
+              ],
+              [
+                850.0,
+                600.0
+              ],
+              [
+                1100.0,
+                430.0
+              ],
+              [
+                1300.0,
+                470.0
+              ],
+              [
+                1390.0,
+                700.0
+              ],
+              [
+                1395.0,
+                1000.0
+              ],
+              [
+                1300.0,
+                1300.0
+              ],
+              [
+                1050.0,
+                1430.0
+              ],
+              [
+                750.0,
+                1440.0
+              ],
+              [
+                520.0,
+                1300.0
+              ],
+              [
+                400.0,
+                1100.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "circle",
+            "cx": 900.0,
+            "cy": 1270.0,
+            "r": 130.0
+          }
+        ],
+        "boundary_note": "Full button outline visible; ellipse fitted to visible button margin (top ~y255, bottom ~y1450, left ~x330 at y850, right ~x1400 at y800). No cropping of B."
+      },
+      "result": {
+        "analysis_image": "028_02/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1018677,
+        "visible_pixels": 1018677,
+        "missing_pixels": 0,
+        "search_pixels": 708206,
+        "conflict_pixels": 53077,
+        "dark_pixels": 98354,
+        "dark_percent": 9.655072,
+        "cohesive_area_ratio_percent": 9.655072,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 8.524095,
+          "expanded_percent": 9.655072
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

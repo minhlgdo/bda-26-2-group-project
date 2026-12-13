@@ -1,0 +1,100 @@
+{
+  "image": "012_03.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "few-shot",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-12T00:22:04",
+  "elapsed_s": 89.87836362499365,
+  "requests": 3,
+  "input_tokens": 58703,
+  "output_tokens": 3842,
+  "result": {
+    "sample": "012",
+    "cylinder": "03",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "012_03.png",
+    "analysis_image": "012_03/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 916021,
+    "visible_pixels": 916021,
+    "dark_pixels": 707526,
+    "dark_percent": 77.239059,
+    "cohesive_area_ratio_percent": 77.239059,
+    "label": 4,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "The button in 012_03.png shows two concentric circles: a large outer edge of the residual button (excluded) and an inner dark crack/crevice ring marking the inner bonding boundary. The inner boundary was fit as a circle (centre ~[760, 900], r ~540 px) using the observable arcs at the top (dark rough band ~y=370-400), right (crack line ~x=1290, y=600-1000), bottom (~y=1430-1450) and left (~x=220-240, y=850-950). The whole inner surface is covered by a uniform, fine-textured resin-residue layer of similar grey tone with no bright exposed-zirconia patches inside the boundary; reference-patch comparison shows this speckled residue is darker (median grey well below 114) than the smoother brighter margin ring outside it. Therefore the search area S was taken as the full interior of the bonded boundary, slightly inset (r ~505 px) to avoid the boundary crack artefact itself, and all pixels <=114 inside S were counted as cohesive failure. No region showed a basis for conflicting include/exclude decisions.",
+    "review_locations": [
+      "Top inner band (x~600-1000, y~370-430): rough dark texture band just inside the boundary, counted as cohesive failure",
+      "Bottom-left light-blue streaks inside S (x~400-900, y~1250-1350): brighter streaks excluded by the threshold; verify they are not exposed zirconia",
+      "Right-side boundary arc (x~1250-1310, y~600-1000): confirm the fitted inner boundary follows the crack ring rather than the outer button edge",
+      "Lower boundary arc (x~500-950, y~1400-1460): confirm fitted circle matches the visible debonding crack"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"012\", \"cylinder\": \"03\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"012_03.png\", \"analysis_image\": \"012_03/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 916021, \"visible_pixels\": 916021, \"dark_pixels\": 707526, \"dark_percent\": 77.239059, \"cohesive_area_ratio_percent\": 77.239059, \"label\": 4, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": null, \"expanded_percent\": null}, \"roi_rationale\": \"The button in 012_03.png shows two concentric circles: a large outer edge of the residual button (excluded) and an inner dark crack/crevice ring marking the inner bonding boundary. The inner boundary was fit as a circle (centre ~[760, 900], r ~540 px) using the observable arcs at the top (dark rough band ~y=370-400), right (crack line ~x=1290, y=600-1000), bottom (~y=1430-1450) and left (~x=220-240, y=850-950). The whole inner surface is covered by a uniform, fine-textured resin-residue layer of similar grey tone with no bright exposed-zirconia patches inside the boundary; reference-patch comparison shows this speckled residue is darker (median grey well below 114) than the smoother brighter margin ring outside it. Therefore the search area S was taken as the full interior of the bonded boundary, slightly inset (r ~505 px) to avoid the boundary crack artefact itself, and all pixels <=114 inside S were counted as cohesive failure. No region showed a basis for conflicting include/exclude decisions.\", \"review_locations\": [\"Top inner band (x~600-1000, y~370-430): rough dark texture band just inside the boundary, counted as cohesive failure\", \"Bottom-left light-blue streaks inside S (x~400-900, y~1250-1350): brighter streaks excluded by the threshold; verify they are not exposed zirconia\", \"Right-side boundary arc (x~1250-1310, y~600-1000): confirm the fitted inner boundary follows the crack ring rather than the outer button edge\", \"Lower boundary arc (x~500-950, y~1400-1460): confirm fitted circle matches the visible debonding crack\"]}",
+  "analysis_dir": "results/few-shot/012_03/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 760.0,
+          "cy": 900.0,
+          "r": 540.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 760.0,
+            "cy": 900.0,
+            "r": 505.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "012_03/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 916021,
+        "visible_pixels": 916021,
+        "missing_pixels": 0,
+        "search_pixels": 801129,
+        "conflict_pixels": 0,
+        "dark_pixels": 707526,
+        "dark_percent": 77.239059,
+        "cohesive_area_ratio_percent": 77.239059,
+        "label": 4,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "image": "027_01_augmented_rot90.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "zero-shot-augmented",
+  "example_images": [],
+  "started_at": "2026-12-13T01:09:14",
+  "elapsed_s": 144.12839824999992,
+  "requests": 3,
+  "input_tokens": 38346,
+  "output_tokens": 6928,
+  "result": {
+    "sample": "027",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "027_01_augmented_rot90.png",
+    "analysis_image": "027_01_augmented_rot90/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 834516,
+    "visible_pixels": 834516,
+    "dark_pixels": 131125,
+    "dark_percent": 15.712701,
+    "cohesive_area_ratio_percent": 15.712701,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": 12.255847,
+      "expanded_percent": 15.712701
+    },
+    "roi_rationale": "The inner bonding boundary was traced from the visible dark edge arcs (top arc y~320-440, right arcs x~1260-1300, bottom arc y~1270-1340, left arcs x~300-370); the large faint outer circle and the right-side lobe beyond x~1290 were excluded. Reference appearance inside B: the vertically striped bright plateau (centre-left, e.g. patch at ~(560,900), grey well above 114) reads as exposed zirconia (bright, high-Z), while the medium-grey speckled zones read as residual-resin candidates containing darker pores/debris (grey <=114 specks). Search area S was therefore placed over the three speckled medium-grey resin-candidate zones: upper-left patch (ellipse centre ~(555,530)), right patch (ellipse centre ~(1010,820)) and the lower-left dark speckled band adjacent to the bright zirconia (ellipse centre ~(440,1060)). The intermediate-grey vertical transition band between the striped zirconia and the right patch (ellipse centre ~(790,750)) is ambiguous between resin-covered and exposed zirconia, so it was marked as a conflict region: the conservative ratio excludes it, the expanded ratio includes its dark pixels.",
+    "review_locations": [
+      "Intermediate-grey vertical transition band at x~670-910, y~450-1050 (conflict region): verify by EDS whether it is residual resin or exposed zirconia",
+      "Upper resin candidate patch boundary near (350-750, 350-700): check that the grey level there is residual resin rather than shadowed zirconia",
+      "Lower-left dark speckled band near (300-580, 880-1240): many dark specks could be debris rather than resin; confirm its inclusion in S",
+      "Right-side lobe beyond x~1290, y~600-950, excluded from B: confirm it lies outside the bonding boundary",
+      "Bottom arc near (600-900, 1270-1340): boundary line is blurred here, confirm the traced edge"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"027\", \"cylinder\": \"01\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"027_01_augmented_rot90.png\", \"analysis_image\": \"027_01_augmented_rot90/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 834516, \"visible_pixels\": 834516, \"dark_pixels\": 131125, \"dark_percent\": 15.712701, \"cohesive_area_ratio_percent\": 15.712701, \"label\": 1, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": 12.255847, \"expanded_percent\": 15.712701}, \"roi_rationale\": \"The inner bonding boundary was traced from the visible dark edge arcs (top arc y~320-440, right arcs x~1260-1300, bottom arc y~1270-1340, left arcs x~300-370); the large faint outer circle and the right-side lobe beyond x~1290 were excluded. Reference appearance inside B: the vertically striped bright plateau (centre-left, e.g. patch at ~(560,900), grey well above 114) reads as exposed zirconia (bright, high-Z), while the medium-grey speckled zones read as residual-resin candidates containing darker pores/debris (grey <=114 specks). Search area S was therefore placed over the three speckled medium-grey resin-candidate zones: upper-left patch (ellipse centre ~(555,530)), right patch (ellipse centre ~(1010,820)) and the lower-left dark speckled band adjacent to the bright zirconia (ellipse centre ~(440,1060)). The intermediate-grey vertical transition band between the striped zirconia and the right patch (ellipse centre ~(790,750)) is ambiguous between resin-covered and exposed zirconia, so it was marked as a conflict region: the conservative ratio excludes it, the expanded ratio includes its dark pixels.\", \"review_locations\": [\"Intermediate-grey vertical transition band at x~670-910, y~450-1050 (conflict region): verify by EDS whether it is residual resin or exposed zirconia\", \"Upper resin candidate patch boundary near (350-750, 350-700): check that the grey level there is residual resin rather than shadowed zirconia\", \"Lower-left dark speckled band near (300-580, 880-1240): many dark specks could be debris rather than resin; confirm its inclusion in S\", \"Right-side lobe beyond x~1290, y~600-950, excluded from B: confirm it lies outside the bonding boundary\", \"Bottom arc near (600-900, 1270-1340): boundary line is blurred here, confirm the traced edge\"]}",
+  "analysis_dir": "results/zero-shot-augmented/027_01_augmented_rot90/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "polygon",
+          "points": [
+            [
+              300.0,
+              700.0
+            ],
+            [
+              350.0,
+              520.0
+            ],
+            [
+              480.0,
+              400.0
+            ],
+            [
+              660.0,
+              320.0
+            ],
+            [
+              880.0,
+              320.0
+            ],
+            [
+              1060.0,
+              380.0
+            ],
+            [
+              1190.0,
+              440.0
+            ],
+            [
+              1260.0,
+              560.0
+            ],
+            [
+              1290.0,
+              700.0
+            ],
+            [
+              1270.0,
+              850.0
+            ],
+            [
+              1300.0,
+              1000.0
+            ],
+            [
+              1270.0,
+              1150.0
+            ],
+            [
+              1180.0,
+              1270.0
+            ],
+            [
+              1050.0,
+              1330.0
+            ],
+            [
+              900.0,
+              1340.0
+            ],
+            [
+              750.0,
+              1320.0
+            ],
+            [
+              600.0,
+              1270.0
+            ],
+            [
+              470.0,
+              1180.0
+            ],
+            [
+              370.0,
+              1050.0
+            ],
+            [
+              310.0,
+              900.0
+            ]
+          ]
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 555.0,
+            "cy": 530.0,
+            "rx": 220.0,
+            "ry": 190.0,
+            "angle_deg": 0.0
+          },
+          {
+            "kind": "ellipse",
+            "cx": 1010.0,
+            "cy": 820.0,
+            "rx": 240.0,
+            "ry": 390.0,
+            "angle_deg": 0.0
+          },
+          {
+            "kind": "ellipse",
+            "cx": 790.0,
+            "cy": 750.0,
+            "rx": 120.0,
+            "ry": 300.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "ellipse",
+            "cx": 790.0,
+            "cy": 750.0,
+            "rx": 120.0,
+            "ry": 300.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "boundary_note": "Boundary traced from visible arcs: top arc through (660,320)-(880,320), right arcs near x~1270-1300 (y 560-1000), bottom arc through (1050,1330)-(750,1320), and left arc near x~300-370 (y 520-1050). The right-side lobe at x>1290 (y 600-950) was excluded as it lies outside the inner bonding boundary; the large faint outer circle was excluded."
+      },
+      "result": {
+        "analysis_image": "027_01_augmented_rot90/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 834516,
+        "visible_pixels": 834516,
+        "missing_pixels": 0,
+        "search_pixels": 460293,
+        "conflict_pixels": 113045,
+        "dark_pixels": 107833,
+        "dark_percent": 12.921622,
+        "cohesive_area_ratio_percent": 12.921622,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 9.464768,
+          "expanded_percent": 12.921622
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "polygon",
+          "points": [
+            [
+              300.0,
+              700.0
+            ],
+            [
+              350.0,
+              520.0
+            ],
+            [
+              480.0,
+              400.0
+            ],
+            [
+              660.0,
+              320.0
+            ],
+            [
+              880.0,
+              320.0
+            ],
+            [
+              1060.0,
+              380.0
+            ],
+            [
+              1190.0,
+              440.0
+            ],
+            [
+              1260.0,
+              560.0
+            ],
+            [
+              1290.0,
+              700.0
+            ],
+            [
+              1270.0,
+              850.0
+            ],
+            [
+              1300.0,
+              1000.0
+            ],
+            [
+              1270.0,
+              1150.0
+            ],
+            [
+              1180.0,
+              1270.0
+            ],
+            [
+              1050.0,
+              1330.0
+            ],
+            [
+              900.0,
+              1340.0
+            ],
+            [
+              750.0,
+              1320.0
+            ],
+            [
+              600.0,
+              1270.0
+            ],
+            [
+              470.0,
+              1180.0
+            ],
+            [
+              370.0,
+              1050.0
+            ],
+            [
+              310.0,
+              900.0
+            ]
+          ]
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 555.0,
+            "cy": 530.0,
+            "rx": 220.0,
+            "ry": 190.0,
+            "angle_deg": 0.0
+          },
+          {
+            "kind": "ellipse",
+            "cx": 1010.0,
+            "cy": 820.0,
+            "rx": 240.0,
+            "ry": 390.0,
+            "angle_deg": 0.0
+          },
+          {
+            "kind": "ellipse",
+            "cx": 790.0,
+            "cy": 750.0,
+            "rx": 120.0,
+            "ry": 300.0,
+            "angle_deg": 0.0
+          },
+          {
+            "kind": "ellipse",
+            "cx": 440.0,
+            "cy": 1060.0,
+            "rx": 140.0,
+            "ry": 180.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "ellipse",
+            "cx": 790.0,
+            "cy": 750.0,
+            "rx": 120.0,
+            "ry": 300.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "boundary_note": "Boundary traced from visible arcs: top arc through (660,320)-(880,320), right arcs near x~1270-1300 (y 560-1000), bottom arc through (1050,1330)-(750,1320), left arc near x~300-370 (y 520-1050). The right-side lobe at x>1290 (y 600-950) lies outside the inner bonding boundary and was excluded, as was the large faint outer circle. Added lower-left dark speckled band as part of S in this second pass."
+      },
+      "result": {
+        "analysis_image": "027_01_augmented_rot90/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 834516,
+        "visible_pixels": 834516,
+        "missing_pixels": 0,
+        "search_pixels": 513881,
+        "conflict_pixels": 113045,
+        "dark_pixels": 131125,
+        "dark_percent": 15.712701,
+        "cohesive_area_ratio_percent": 15.712701,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 12.255847,
+          "expanded_percent": 15.712701
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

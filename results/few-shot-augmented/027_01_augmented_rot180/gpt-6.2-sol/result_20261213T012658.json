@@ -1,0 +1,579 @@
+{
+  "image": "027_01_augmented_rot180.png",
+  "model": "gpt-6.2-sol",
+  "variant": "few-shot-augmented",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-13T01:26:58",
+  "elapsed_s": 80.7887939580005,
+  "requests": 2,
+  "input_tokens": 43329,
+  "output_tokens": 1860,
+  "result": {
+    "sample": "027",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "027_01_augmented_rot180.png",
+    "analysis_image": "027_01_augmented_rot180/gpt-6.2-sol/overlay.png",
+    "circle_pixels": 737431,
+    "visible_pixels": 737431,
+    "dark_pixels": 180018,
+    "dark_percent": 24.411504,
+    "cohesive_area_ratio_percent": 24.411504,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": 20.286508,
+      "expanded_percent": 25.025935
+    },
+    "roi_rationale": "The inner bonding ellipse was fitted to the upper-left arc from about (395,450) to (650,280), the faint upper-right arc near (1100,365), and the lower and lower-right arcs near (555,1160), (790,1223), and (1217,960). The outer ring was excluded, and the full fitted footprint is visible. The residual-resin reference patch near (540,1010) has a darker, coarsely mottled background with many pixels at or below 114. The exposed-zirconia reference patch near (850,420) is visibly brighter and finely speckled, with a background predominantly above 114 by visual assessment. The representative search area follows the darker left and lower field, the narrow upper-left inner rim, and the recurring dark bands that extend from the darker field into the bright lower-right striated zone. The bright upper field was excluded. Within the search area, only original PNG pixels at or below 114 were counted. The mottled middle transition and the lower-right dark lines adjacent to bright bands were treated as interpretation conflicts, without inferring surface height or the cause of the contrast.",
+    "review_locations": [
+      "Middle mottled transition, approximately (375,485) to (1260,650): check where to draw the search boundary as the darker field grades into the bright upper field.",
+      "Lower-central and lower-right striated zone, approximately x=570–1235 and y=770–1175: check whether the narrow dark lines beside bright bands should be included. The expanded reading crosses the 25% class boundary."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\n  \"sample\": \"027\",\n  \"cylinder\": \"01\",\n  \"diameter_mm\": null,\n  \"maximum_load_N\": null,\n  \"bonded_area_mm2\": null,\n  \"SBS_MPa\": null,\n  \"cohesive_area_mm2\": null,\n  \"SEM_image\": \"027_01_augmented_rot180.png\",\n  \"analysis_image\": \"027_01_augmented_rot180/gpt-6.2-sol/overlay.png\",\n  \"circle_pixels\": 737431,\n  \"visible_pixels\": 737431,\n  \"dark_pixels\": 180018,\n  \"dark_percent\": 24.411504,\n  \"cohesive_area_ratio_percent\": 24.411504,\n  \"label\": 1,\n  \"calculation_method\": \"whole surface measured\",\n  \"threshold_T\": 114,\n  \"occlusion_ratio_percent\": null,\n  \"occlusion_location\": null,\n  \"reading_variation\": {\n    \"conservative_percent\": 20.286508,\n    \"expanded_percent\": 25.025935\n  },\n  \"roi_rationale\": \"The inner bonding ellipse was fitted to the upper-left arc from about (395,450) to (650,280), the faint upper-right arc near (1100,365), and the lower and lower-right arcs near (555,1160), (790,1223), and (1217,960). The outer ring was excluded, and the full fitted footprint is visible. The residual-resin reference patch near (540,1010) has a darker, coarsely mottled background with many pixels at or below 114. The exposed-zirconia reference patch near (850,420) is visibly brighter and finely speckled, with a background predominantly above 114 by visual assessment. The representative search area follows the darker left and lower field, the narrow upper-left inner rim, and the recurring dark bands that extend from the darker field into the bright lower-right striated zone. The bright upper field was excluded. Within the search area, only original PNG pixels at or below 114 were counted. The mottled middle transition and the lower-right dark lines adjacent to bright bands were treated as interpretation conflicts, without inferring surface height or the cause of the contrast.\",\n  \"review_locations\": [\n    \"Middle mottled transition, approximately (375,485) to (1260,650): check where to draw the search boundary as the darker field grades into the bright upper field.\",\n    \"Lower-central and lower-right striated zone, approximately x=570–1235 and y=770–1175: check whether the narrow dark lines beside bright bands should be included. The expanded reading crosses the 25% class boundary.\"\n  ]\n}",
+  "analysis_dir": "results/few-shot-augmented/027_01_augmented_rot180/gpt-6.2-sol",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 792.0,
+          "cy": 739.0,
+          "rx": 485.0,
+          "ry": 484.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                284.0,
+                490.0
+              ],
+              [
+                371.0,
+                486.0
+              ],
+              [
+                390.0,
+                516.0
+              ],
+              [
+                423.0,
+                544.0
+              ],
+              [
+                475.0,
+                558.0
+              ],
+              [
+                525.0,
+                580.0
+              ],
+              [
+                581.0,
+                608.0
+              ],
+              [
+                636.0,
+                620.0
+              ],
+              [
+                696.0,
+                645.0
+              ],
+              [
+                754.0,
+                642.0
+              ],
+              [
+                814.0,
+                631.0
+              ],
+              [
+                886.0,
+                645.0
+              ],
+              [
+                957.0,
+                659.0
+              ],
+              [
+                1029.0,
+                674.0
+              ],
+              [
+                1096.0,
+                687.0
+              ],
+              [
+                1168.0,
+                683.0
+              ],
+              [
+                1226.0,
+                665.0
+              ],
+              [
+                1301.0,
+                627.0
+              ],
+              [
+                1312.0,
+                840.0
+              ],
+              [
+                1308.0,
+                1086.0
+              ],
+              [
+                1075.0,
+                1270.0
+              ],
+              [
+                550.0,
+                1297.0
+              ],
+              [
+                280.0,
+                1110.0
+              ],
+              [
+                263.0,
+                739.0
+              ],
+              [
+                300.0,
+                585.0
+              ]
+            ]
+          },
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                332.0,
+                535.0
+              ],
+              [
+                348.0,
+                495.0
+              ],
+              [
+                380.0,
+                445.0
+              ],
+              [
+                416.0,
+                402.0
+              ],
+              [
+                465.0,
+                359.0
+              ],
+              [
+                520.0,
+                324.0
+              ],
+              [
+                570.0,
+                301.0
+              ],
+              [
+                623.0,
+                281.0
+              ],
+              [
+                663.0,
+                268.0
+              ],
+              [
+                697.0,
+                252.0
+              ],
+              [
+                699.0,
+                285.0
+              ],
+              [
+                658.0,
+                311.0
+              ],
+              [
+                621.0,
+                310.0
+              ],
+              [
+                580.0,
+                323.0
+              ],
+              [
+                540.0,
+                342.0
+              ],
+              [
+                495.0,
+                365.0
+              ],
+              [
+                461.0,
+                391.0
+              ],
+              [
+                423.0,
+                431.0
+              ],
+              [
+                394.0,
+                472.0
+              ],
+              [
+                371.0,
+                517.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                373.0,
+                482.0
+              ],
+              [
+                422.0,
+                502.0
+              ],
+              [
+                485.0,
+                532.0
+              ],
+              [
+                540.0,
+                555.0
+              ],
+              [
+                595.0,
+                577.0
+              ],
+              [
+                652.0,
+                596.0
+              ],
+              [
+                706.0,
+                618.0
+              ],
+              [
+                761.0,
+                613.0
+              ],
+              [
+                828.0,
+                600.0
+              ],
+              [
+                901.0,
+                617.0
+              ],
+              [
+                973.0,
+                631.0
+              ],
+              [
+                1039.0,
+                640.0
+              ],
+              [
+                1110.0,
+                659.0
+              ],
+              [
+                1169.0,
+                654.0
+              ],
+              [
+                1220.0,
+                637.0
+              ],
+              [
+                1301.0,
+                613.0
+              ],
+              [
+                1295.0,
+                645.0
+              ],
+              [
+                1240.0,
+                685.0
+              ],
+              [
+                1174.0,
+                706.0
+              ],
+              [
+                1099.0,
+                712.0
+              ],
+              [
+                1028.0,
+                699.0
+              ],
+              [
+                958.0,
+                683.0
+              ],
+              [
+                889.0,
+                671.0
+              ],
+              [
+                820.0,
+                658.0
+              ],
+              [
+                755.0,
+                672.0
+              ],
+              [
+                690.0,
+                677.0
+              ],
+              [
+                625.0,
+                645.0
+              ],
+              [
+                575.0,
+                635.0
+              ],
+              [
+                521.0,
+                607.0
+              ],
+              [
+                464.0,
+                583.0
+              ],
+              [
+                405.0,
+                560.0
+              ],
+              [
+                376.0,
+                532.0
+              ]
+            ]
+          },
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                574.0,
+                816.0
+              ],
+              [
+                618.0,
+                803.0
+              ],
+              [
+                661.0,
+                805.0
+              ],
+              [
+                713.0,
+                816.0
+              ],
+              [
+                756.0,
+                810.0
+              ],
+              [
+                817.0,
+                817.0
+              ],
+              [
+                880.0,
+                804.0
+              ],
+              [
+                945.0,
+                807.0
+              ],
+              [
+                1007.0,
+                792.0
+              ],
+              [
+                1074.0,
+                785.0
+              ],
+              [
+                1148.0,
+                780.0
+              ],
+              [
+                1215.0,
+                771.0
+              ],
+              [
+                1234.0,
+                766.0
+              ],
+              [
+                1230.0,
+                807.0
+              ],
+              [
+                1223.0,
+                856.0
+              ],
+              [
+                1203.0,
+                902.0
+              ],
+              [
+                1178.0,
+                932.0
+              ],
+              [
+                1165.0,
+                971.0
+              ],
+              [
+                1139.0,
+                1005.0
+              ],
+              [
+                1090.0,
+                1035.0
+              ],
+              [
+                1040.0,
+                1063.0
+              ],
+              [
+                1009.0,
+                1096.0
+              ],
+              [
+                971.0,
+                1119.0
+              ],
+              [
+                924.0,
+                1136.0
+              ],
+              [
+                878.0,
+                1153.0
+              ],
+              [
+                825.0,
+                1157.0
+              ],
+              [
+                794.0,
+                1174.0
+              ],
+              [
+                754.0,
+                1151.0
+              ],
+              [
+                728.0,
+                1132.0
+              ],
+              [
+                689.0,
+                1101.0
+              ],
+              [
+                673.0,
+                1065.0
+              ],
+              [
+                668.0,
+                1026.0
+              ],
+              [
+                643.0,
+                995.0
+              ],
+              [
+                626.0,
+                972.0
+              ],
+              [
+                657.0,
+                934.0
+              ],
+              [
+                678.0,
+                896.0
+              ],
+              [
+                647.0,
+                870.0
+              ],
+              [
+                600.0,
+                858.0
+              ],
+              [
+                570.0,
+                842.0
+              ]
+            ]
+          }
+        ],
+        "boundary_note": "Fit to the inner upper-left arc from about (395,450) to (650,280), the faint upper-right arc through about (1100,365), and the lower and lower-right inner arcs through about (555,1160), (790,1223), and (1217,960). The fitted footprint lies entirely within the PNG."
+      },
+      "result": {
+        "analysis_image": "027_01_augmented_rot180/gpt-6.2-sol/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 737431,
+        "visible_pixels": 737431,
+        "missing_pixels": 0,
+        "search_pixels": 481988,
+        "conflict_pixels": 219433,
+        "dark_pixels": 180018,
+        "dark_percent": 24.411504,
+        "cohesive_area_ratio_percent": 24.411504,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 20.286508,
+          "expanded_percent": 25.025935
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

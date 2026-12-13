@@ -1,0 +1,201 @@
+{
+  "image": "014_03.png",
+  "model": "claude-opus-5-5",
+  "variant": "few-shot",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-12T11:17:34",
+  "elapsed_s": 118.28178687499894,
+  "requests": 2,
+  "input_tokens": 52944,
+  "output_tokens": 2926,
+  "result": {
+    "sample": "014",
+    "cylinder": "03",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "014_03.png",
+    "analysis_image": "014_03/claude-opus-5-5/overlay.png",
+    "circle_pixels": 1002833,
+    "visible_pixels": 1002833,
+    "dark_pixels": 311123,
+    "dark_percent": 31.024408,
+    "cohesive_area_ratio_percent": 31.024408,
+    "label": 2,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "B is a circle centred at (700,710) with radius 565 px. I fitted it to the inner bonding arcs: the top edge near y≈150 (x 570–870), the left edge near x≈130 (y 550–900), the lower-right arc near x≈1265 (y 700–1000) and the bottom arc near y≈1265 (x 600–950). The large outer circle (right edge near x≈1360, bottom near y≈1420) is left out. The residual-resin reference patch is the dark speckled, rough textured band in the lower centre around (750,950). Its background grey is about 110–125, with many dark pits and flakes below 114. The exposed-zirconia reference patches are the smooth, plain, brighter areas. One is in the left and upper-left half around (350,600) and one is in the lower-right zone around (1100,850). Both are about 125–135 grey with few dark pits. S is one polygon covering three parts: the speckled crescent in the lower centre, the rough band along the right edge (x 1080–1265, y 500–1000), and the rough flaky area at the lower left near (250–450, 950–1100). The smooth bright areas are left out of S. T=114 was applied without changes. No regions were marked as conflicting, so there is no conservative or expanded value. If S included the smooth background, the ratio would rise sharply, because this background sits close to the threshold (about 110–125 inside S).",
+    "review_locations": [
+      "Bright uniform square tile at x 440–665, y 445–665 inside B. It looks like a mosaic tile that was not imaged or was imaged at different brightness, and the tool counted it as visible. If it is really hidden, record it as occlusion (about 4.9% of B) and recompute 100×N(C)/N(V).",
+      "Brighter mosaic tiles at the top near x 875–945, y 150–230, where the edge of B may touch a tile with a different brightness level.",
+      "Smooth zone in the lower right (x 950–1180, y 700–980), left out of S. Check whether it is exposed zirconia or a thin resin layer.",
+      "Edge of S along the boundary between the speckled band and the smooth area, running from (420,880) through (800,700) to (1050,960).",
+      "Fragments at the left and bottom edge (x 200–450, y 950–1150) and the dark fragment at (1180,1050) next to the bonding boundary.",
+      "Detached resin fragments near the top edge at (500,205), (790,175), (715,305) and (300,400), which are left out of S."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"014\",\"cylinder\":\"03\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"014_03.png\",\"analysis_image\":\"014_03/claude-opus-5-5/overlay.png\",\"circle_pixels\":1002833,\"visible_pixels\":1002833,\"dark_pixels\":311123,\"dark_percent\":31.024408,\"cohesive_area_ratio_percent\":31.024408,\"label\":2,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":null,\"expanded_percent\":null},\"roi_rationale\":\"B is a circle centred at (700,710) with radius 565 px. I fitted it to the inner bonding arcs: the top edge near y≈150 (x 570–870), the left edge near x≈130 (y 550–900), the lower-right arc near x≈1265 (y 700–1000) and the bottom arc near y≈1265 (x 600–950). The large outer circle (right edge near x≈1360, bottom near y≈1420) is left out. The residual-resin reference patch is the dark speckled, rough textured band in the lower centre around (750,950). Its background grey is about 110–125, with many dark pits and flakes below 114. The exposed-zirconia reference patches are the smooth, plain, brighter areas. One is in the left and upper-left half around (350,600) and one is in the lower-right zone around (1100,850). Both are about 125–135 grey with few dark pits. S is one polygon covering three parts: the speckled crescent in the lower centre, the rough band along the right edge (x 1080–1265, y 500–1000), and the rough flaky area at the lower left near (250–450, 950–1100). The smooth bright areas are left out of S. T=114 was applied without changes. No regions were marked as conflicting, so there is no conservative or expanded value. If S included the smooth background, the ratio would rise sharply, because this background sits close to the threshold (about 110–125 inside S).\",\"review_locations\":[\"Bright uniform square tile at x 440–665, y 445–665 inside B. It looks like a mosaic tile that was not imaged or was imaged at different brightness, and the tool counted it as visible. If it is really hidden, record it as occlusion (about 4.9% of B) and recompute 100×N(C)/N(V).\",\"Brighter mosaic tiles at the top near x 875–945, y 150–230, where the edge of B may touch a tile with a different brightness level.\",\"Smooth zone in the lower right (x 950–1180, y 700–980), left out of S. Check whether it is exposed zirconia or a thin resin layer.\",\"Edge of S along the boundary between the speckled band and the smooth area, running from (420,880) through (800,700) to (1050,960).\",\"Fragments at the left and bottom edge (x 200–450, y 950–1150) and the dark fragment at (1180,1050) next to the bonding boundary.\",\"Detached resin fragments near the top edge at (500,205), (790,175), (715,305) and (300,400), which are left out of S.\"]}",
+  "analysis_dir": "results/few-shot/014_03/claude-opus-5-5",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 700.0,
+          "cy": 710.0,
+          "r": 565.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                250.0,
+                960.0
+              ],
+              [
+                420.0,
+                880.0
+              ],
+              [
+                560.0,
+                800.0
+              ],
+              [
+                700.0,
+                720.0
+              ],
+              [
+                800.0,
+                700.0
+              ],
+              [
+                900.0,
+                760.0
+              ],
+              [
+                980.0,
+                860.0
+              ],
+              [
+                1050.0,
+                960.0
+              ],
+              [
+                1150.0,
+                1000.0
+              ],
+              [
+                1200.0,
+                900.0
+              ],
+              [
+                1180.0,
+                750.0
+              ],
+              [
+                1150.0,
+                620.0
+              ],
+              [
+                1080.0,
+                500.0
+              ],
+              [
+                1180.0,
+                520.0
+              ],
+              [
+                1250.0,
+                620.0
+              ],
+              [
+                1265.0,
+                800.0
+              ],
+              [
+                1250.0,
+                1000.0
+              ],
+              [
+                1180.0,
+                1120.0
+              ],
+              [
+                1050.0,
+                1200.0
+              ],
+              [
+                900.0,
+                1262.0
+              ],
+              [
+                700.0,
+                1268.0
+              ],
+              [
+                560.0,
+                1240.0
+              ],
+              [
+                450.0,
+                1150.0
+              ],
+              [
+                300.0,
+                1070.0
+              ],
+              [
+                220.0,
+                1040.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Circle fitted to the inner bonding arcs: top edge (~y150, x570-870), left edge (~x130, y550-900), lower-right arc (~x1265, y700-1000) and bottom arc (~y1265, x600-950). Outer large circle excluded."
+      },
+      "result": {
+        "analysis_image": "014_03/claude-opus-5-5/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1002833,
+        "visible_pixels": 1002833,
+        "missing_pixels": 0,
+        "search_pixels": 356004,
+        "conflict_pixels": 0,
+        "dark_pixels": 311123,
+        "dark_percent": 31.024408,
+        "cohesive_area_ratio_percent": 31.024408,
+        "label": 2,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

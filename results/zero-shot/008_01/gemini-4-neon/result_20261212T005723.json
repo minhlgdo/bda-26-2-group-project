@@ -1,0 +1,708 @@
+{
+  "image": "008_01.png",
+  "model": "gemini-4-neon",
+  "variant": "zero-shot",
+  "example_images": [],
+  "started_at": "2026-12-12T00:57:23",
+  "elapsed_s": 365.0661726250037,
+  "requests": 5,
+  "input_tokens": 143299,
+  "output_tokens": 38890,
+  "result": {
+    "sample": "008",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "008_01.png",
+    "analysis_image": "008_01/gemini-4-neon/overlay.png",
+    "circle_pixels": 855919,
+    "visible_pixels": 855919,
+    "dark_pixels": 222385,
+    "dark_percent": 25.982015,
+    "cohesive_area_ratio_percent": 25.982015,
+    "label": 2,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": 20.45322,
+      "expanded_percent": 25.982015
+    },
+    "roi_rationale": "The inner bonding boundary B was fitted as an ellipse (center 882, 830; semi-axes 490 and 556 px; clockwise rotation 11 deg) along the dark cracked inner boundary of the resin button while excluding the faint outer halo arc and smoothly spanning the small jagged indentation at the bottom-right; the entire bonded surface is visible with no occlusion. Reference patches inside B were taken in the rough, pitted dark upper-right region around (1180, 620) and top rim around (850, 320) as residual-resin candidates (dark BSE contrast, predominantly <= 114) and in the smooth, featureless lower-right/lower-center region around (1000, 1120) and (780, 1080) as exposed-zirconia candidates (brighter BSE contrast, predominantly > 114, matching exposed zirconia outside B in the same AIM tiles). Search area S includes the rough dark residual-resin zone across the top, upper-left, upper-right, and lower-right rim (down to y ~ 1065), the chipped dark fragment at middle-left (405-515, 828-912), and the central upper-middle speckled transition and horizontal linear striated band (435-985, 440-860), applying T = 114 consistently to linear dark areas and dark specks contiguous with the rough resin mass. The smooth featureless lower half (y ~ 860-1386, excluding the lower-right rim fragments and middle-left chipped flake) was excluded from S to avoid counting diffuse SEM noise on gently shaded exposed zirconia and the thin black perimeter crack line. Because the central horizontal linear striated and sparse speckled zone (435-985, 440-860) is morphologically distinct from the thick granular resin mass and its inclusion/exclusion crosses the 25% class boundary, it is recorded as a conflict region (20.45% conservative vs 25.98% expanded).",
+    "review_locations": [
+      "Central horizontal linear striated band and upper-center speckled transition (435-985, 440-860): conflict region crossing the 25% label boundary (20.45% excluded vs 25.98% included); verify whether linear dark streaks represent residual resin.",
+      "Smooth lower-left-center region (500-950, 1050-1330): excluded from S as smooth exposed zirconia where gentle BSE shading causes scattered noise pixels <= 114.",
+      "Bottom-right jagged boundary notch (1120-1280, 1060-1320) and small middle-left rim protrusion (350-400, 740-800): verify elliptical bonding boundary B fit.",
+      "Middle-left chipped fragment (405-515, 828-912) and lower-right rim debris (1230-1350, 950-1065): confirm inclusion in S as residual-resin candidates."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"008\", \"cylinder\": \"01\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"008_01.png\", \"analysis_image\": \"008_01/gemini-4-neon/overlay.png\", \"circle_pixels\": 855919, \"visible_pixels\": 855919, \"dark_pixels\": 222385, \"dark_percent\": 25.982015, \"cohesive_area_ratio_percent\": 25.982015, \"label\": 2, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": 20.45322, \"expanded_percent\": 25.982015}, \"roi_rationale\": \"The inner bonding boundary B was fitted as an ellipse (center 882, 830; semi-axes 490 and 556 px; clockwise rotation 11 deg) along the dark cracked inner boundary of the resin button while excluding the faint outer halo arc and smoothly spanning the small jagged indentation at the bottom-right; the entire bonded surface is visible with no occlusion. Reference patches inside B were taken in the rough, pitted dark upper-right region around (1180, 620) and top rim around (850, 320) as residual-resin candidates (dark BSE contrast, predominantly <= 114) and in the smooth, featureless lower-right/lower-center region around (1000, 1120) and (780, 1080) as exposed-zirconia candidates (brighter BSE contrast, predominantly > 114, matching exposed zirconia outside B in the same AIM tiles). Search area S includes the rough dark residual-resin zone across the top, upper-left, upper-right, and lower-right rim (down to y ~ 1065), the chipped dark fragment at middle-left (405-515, 828-912), and the central upper-middle speckled transition and horizontal linear striated band (435-985, 440-860), applying T = 114 consistently to linear dark areas and dark specks contiguous with the rough resin mass. The smooth featureless lower half (y ~ 860-1386, excluding the lower-right rim fragments and middle-left chipped flake) was excluded from S to avoid counting diffuse SEM noise on gently shaded exposed zirconia and the thin black perimeter crack line. Because the central horizontal linear striated and sparse speckled zone (435-985, 440-860) is morphologically distinct from the thick granular resin mass and its inclusion/exclusion crosses the 25% class boundary, it is recorded as a conflict region (20.45% conservative vs 25.98% expanded).\", \"review_locations\": [\"Central horizontal linear striated band and upper-center speckled transition (435-985, 440-860): conflict region crossing the 25% label boundary (20.45% excluded vs 25.98% included); verify whether linear dark streaks represent residual resin.\", \"Smooth lower-left-center region (500-950, 1050-1330): excluded from S as smooth exposed zirconia where gentle BSE shading causes scattered noise pixels <= 114.\", \"Bottom-right jagged boundary notch (1120-1280, 1060-1320) and small middle-left rim protrusion (350-400, 740-800): verify elliptical bonding boundary B fit.\", \"Middle-left chipped fragment (405-515, 828-912) and lower-right rim debris (1230-1350, 950-1065): confirm inclusion in S as residual-resin candidates.\"]}",
+  "analysis_dir": "results/zero-shot/008_01/gemini-4-neon",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 880.0,
+          "cy": 830.0,
+          "rx": 495.0,
+          "ry": 555.0,
+          "angle_deg": -4.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 880.0,
+            "cy": 830.0,
+            "rx": 495.0,
+            "ry": 555.0,
+            "angle_deg": -4.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "008_01/gemini-4-neon/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 863095,
+        "visible_pixels": 863095,
+        "missing_pixels": 0,
+        "search_pixels": 863095,
+        "conflict_pixels": 0,
+        "dark_pixels": 270783,
+        "dark_percent": 31.373487,
+        "cohesive_area_ratio_percent": 31.373487,
+        "label": 2,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 882.0,
+          "cy": 828.0,
+          "rx": 502.0,
+          "ry": 558.0,
+          "angle_deg": 14.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                380.0,
+                740.0
+              ],
+              [
+                400.0,
+                600.0
+              ],
+              [
+                460.0,
+                480.0
+              ],
+              [
+                560.0,
+                370.0
+              ],
+              [
+                700.0,
+                295.0
+              ],
+              [
+                880.0,
+                260.0
+              ],
+              [
+                1080.0,
+                285.0
+              ],
+              [
+                1240.0,
+                375.0
+              ],
+              [
+                1350.0,
+                515.0
+              ],
+              [
+                1390.0,
+                680.0
+              ],
+              [
+                1380.0,
+                850.0
+              ],
+              [
+                1335.0,
+                985.0
+              ],
+              [
+                1285.0,
+                1070.0
+              ],
+              [
+                1225.0,
+                1065.0
+              ],
+              [
+                1220.0,
+                975.0
+              ],
+              [
+                1150.0,
+                925.0
+              ],
+              [
+                1050.0,
+                885.0
+              ],
+              [
+                960.0,
+                845.0
+              ],
+              [
+                985.0,
+                740.0
+              ],
+              [
+                990.0,
+                620.0
+              ],
+              [
+                960.0,
+                500.0
+              ],
+              [
+                750.0,
+                430.0
+              ],
+              [
+                580.0,
+                455.0
+              ],
+              [
+                490.0,
+                560.0
+              ],
+              [
+                425.0,
+                730.0
+              ]
+            ]
+          },
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                400.0,
+                820.0
+              ],
+              [
+                520.0,
+                825.0
+              ],
+              [
+                520.0,
+                915.0
+              ],
+              [
+                415.0,
+                915.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                425.0,
+                730.0
+              ],
+              [
+                490.0,
+                560.0
+              ],
+              [
+                580.0,
+                455.0
+              ],
+              [
+                750.0,
+                430.0
+              ],
+              [
+                960.0,
+                500.0
+              ],
+              [
+                990.0,
+                620.0
+              ],
+              [
+                985.0,
+                740.0
+              ],
+              [
+                960.0,
+                845.0
+              ],
+              [
+                530.0,
+                860.0
+              ],
+              [
+                425.0,
+                815.0
+              ]
+            ]
+          }
+        ],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "008_01/gemini-4-neon/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 879995,
+        "visible_pixels": 879995,
+        "missing_pixels": 0,
+        "search_pixels": 306791,
+        "conflict_pixels": 200861,
+        "dark_pixels": 178554,
+        "dark_percent": 20.290343,
+        "cohesive_area_ratio_percent": 20.290343,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 20.25807,
+          "expanded_percent": 25.86242
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 3,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 875.0,
+          "cy": 830.0,
+          "rx": 494.0,
+          "ry": 558.0,
+          "angle_deg": 16.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                380.0,
+                745.0
+              ],
+              [
+                395.0,
+                600.0
+              ],
+              [
+                455.0,
+                480.0
+              ],
+              [
+                555.0,
+                370.0
+              ],
+              [
+                695.0,
+                295.0
+              ],
+              [
+                875.0,
+                260.0
+              ],
+              [
+                1075.0,
+                285.0
+              ],
+              [
+                1235.0,
+                375.0
+              ],
+              [
+                1345.0,
+                515.0
+              ],
+              [
+                1385.0,
+                680.0
+              ],
+              [
+                1375.0,
+                850.0
+              ],
+              [
+                1330.0,
+                985.0
+              ],
+              [
+                1280.0,
+                1070.0
+              ],
+              [
+                1225.0,
+                1065.0
+              ],
+              [
+                1215.0,
+                975.0
+              ],
+              [
+                1145.0,
+                925.0
+              ],
+              [
+                1045.0,
+                885.0
+              ],
+              [
+                955.0,
+                845.0
+              ],
+              [
+                535.0,
+                860.0
+              ],
+              [
+                430.0,
+                815.0
+              ]
+            ]
+          },
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                395.0,
+                820.0
+              ],
+              [
+                520.0,
+                825.0
+              ],
+              [
+                520.0,
+                915.0
+              ],
+              [
+                415.0,
+                915.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                430.0,
+                730.0
+              ],
+              [
+                490.0,
+                560.0
+              ],
+              [
+                580.0,
+                460.0
+              ],
+              [
+                750.0,
+                435.0
+              ],
+              [
+                955.0,
+                500.0
+              ],
+              [
+                985.0,
+                620.0
+              ],
+              [
+                980.0,
+                740.0
+              ],
+              [
+                955.0,
+                845.0
+              ],
+              [
+                535.0,
+                860.0
+              ],
+              [
+                430.0,
+                815.0
+              ]
+            ]
+          }
+        ],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "008_01/gemini-4-neon/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 865999,
+        "visible_pixels": 865999,
+        "missing_pixels": 0,
+        "search_pixels": 498505,
+        "conflict_pixels": 196291,
+        "dark_pixels": 224470,
+        "dark_percent": 25.920353,
+        "cohesive_area_ratio_percent": 25.920353,
+        "label": 2,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 20.385243,
+          "expanded_percent": 25.920353
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 4,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 882.0,
+          "cy": 830.0,
+          "rx": 490.0,
+          "ry": 556.0,
+          "angle_deg": 11.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                385.0,
+                745.0
+              ],
+              [
+                400.0,
+                600.0
+              ],
+              [
+                455.0,
+                480.0
+              ],
+              [
+                555.0,
+                370.0
+              ],
+              [
+                695.0,
+                295.0
+              ],
+              [
+                875.0,
+                260.0
+              ],
+              [
+                1075.0,
+                285.0
+              ],
+              [
+                1235.0,
+                375.0
+              ],
+              [
+                1345.0,
+                515.0
+              ],
+              [
+                1385.0,
+                680.0
+              ],
+              [
+                1375.0,
+                850.0
+              ],
+              [
+                1330.0,
+                985.0
+              ],
+              [
+                1285.0,
+                1070.0
+              ],
+              [
+                1240.0,
+                1065.0
+              ],
+              [
+                1230.0,
+                975.0
+              ],
+              [
+                1145.0,
+                925.0
+              ],
+              [
+                1045.0,
+                885.0
+              ],
+              [
+                955.0,
+                845.0
+              ],
+              [
+                535.0,
+                860.0
+              ],
+              [
+                435.0,
+                815.0
+              ]
+            ]
+          },
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                405.0,
+                828.0
+              ],
+              [
+                515.0,
+                830.0
+              ],
+              [
+                515.0,
+                912.0
+              ],
+              [
+                418.0,
+                912.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                435.0,
+                730.0
+              ],
+              [
+                490.0,
+                560.0
+              ],
+              [
+                580.0,
+                460.0
+              ],
+              [
+                750.0,
+                440.0
+              ],
+              [
+                955.0,
+                500.0
+              ],
+              [
+                985.0,
+                620.0
+              ],
+              [
+                980.0,
+                740.0
+              ],
+              [
+                955.0,
+                845.0
+              ],
+              [
+                535.0,
+                860.0
+              ],
+              [
+                435.0,
+                815.0
+              ]
+            ]
+          }
+        ],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "008_01/gemini-4-neon/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 855919,
+        "visible_pixels": 855919,
+        "missing_pixels": 0,
+        "search_pixels": 490946,
+        "conflict_pixels": 194376,
+        "dark_pixels": 222385,
+        "dark_percent": 25.982015,
+        "cohesive_area_ratio_percent": 25.982015,
+        "label": 2,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 20.45322,
+          "expanded_percent": 25.982015
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

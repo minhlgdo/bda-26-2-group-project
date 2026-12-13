@@ -1,0 +1,110 @@
+{
+  "image": "010_02_augmented_contrast.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "few-shot-augmented",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-13T01:48:46",
+  "elapsed_s": 96.51146545899974,
+  "requests": 3,
+  "input_tokens": 59971,
+  "output_tokens": 4329,
+  "result": {
+    "sample": "010",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "010_02_augmented_contrast.png",
+    "analysis_image": "010_02_augmented_contrast/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1130913,
+    "visible_pixels": 1130913,
+    "dark_pixels": 447126,
+    "dark_percent": 39.536728,
+    "cohesive_area_ratio_percent": 39.536728,
+    "label": 2,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": 36.395107,
+      "expanded_percent": 39.761237
+    },
+    "roi_rationale": "The whole inner button surface is a resin-covered fracture surface: reference brightness was read from a smooth, uniform grey patch near (750, 950) (grey ~120-135, sparse dark speckles, exposed-zirconia candidate texture) and from a dark mottled patch near (550, 570) (dense dark elongated speckles, residual-resin candidate texture). Because the dense dark-speckle (resin-candidate) texture is distributed across nearly the entire button rather than confined to one lobe, the search area S was set to a circle concentric with B (centre 790, 850; r = 585), i.e. B shrunk 15 px to stay inside the dark edge-crack ring, so that all linear/band dark features adjacent to bright areas were evaluated with the fixed threshold T = 114. The dark arc band along the upper boundary (ellipse centred 850, 330, rx 320, ry 80) is ambiguous between a debonding gap/shadow at the boundary and true residual resin, so it was flagged as a conflicting region; conservative and expanded ratios are reported alongside the representative value.",
+    "review_locations": [
+      "Dark arc band along the upper bonding boundary (approx. x 530-1170, y 270-410): gap/shadow at the interface vs residual resin - conflict region, orange outline",
+      "Dense dark mottled cluster in the upper left (approx. x 350-750, y 480-720)",
+      "Dark irregular patch along the left edge (approx. x 220-330, y 850-1150), adjacent to the boundary crack",
+      "Dark speckle cluster at the lower right inside the button (approx. x 1250-1500, y 1100-1250)",
+      "Right-side bulge of resin fragments outside the fitted circle (approx. x 1390-1500, y 900-1400): excluded from B as a debonded fragment, confirm"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"010\", \"cylinder\": \"02\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"010_02_augmented_contrast.png\", \"analysis_image\": \"010_02_augmented_contrast/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 1130913, \"visible_pixels\": 1130913, \"dark_pixels\": 447126, \"dark_percent\": 39.536728, \"cohesive_area_ratio_percent\": 39.536728, \"label\": 2, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": 36.395107, \"expanded_percent\": 39.761237}, \"roi_rationale\": \"The whole inner button surface is a resin-covered fracture surface: reference brightness was read from a smooth, uniform grey patch near (750, 950) (grey ~120-135, sparse dark speckles, exposed-zirconia candidate texture) and from a dark mottled patch near (550, 570) (dense dark elongated speckles, residual-resin candidate texture). Because the dense dark-speckle (resin-candidate) texture is distributed across nearly the entire button rather than confined to one lobe, the search area S was set to a circle concentric with B (centre 790, 850; r = 585), i.e. B shrunk 15 px to stay inside the dark edge-crack ring, so that all linear/band dark features adjacent to bright areas were evaluated with the fixed threshold T = 114. The dark arc band along the upper boundary (ellipse centred 850, 330, rx 320, ry 80) is ambiguous between a debonding gap/shadow at the boundary and true residual resin, so it was flagged as a conflicting region; conservative and expanded ratios are reported alongside the representative value.\", \"review_locations\": [\"Dark arc band along the upper bonding boundary (approx. x 530-1170, y 270-410): gap/shadow at the interface vs residual resin - conflict region, orange outline\", \"Dense dark mottled cluster in the upper left (approx. x 350-750, y 480-720)\", \"Dark irregular patch along the left edge (approx. x 220-330, y 850-1150), adjacent to the boundary crack\", \"Dark speckle cluster at the lower right inside the button (approx. x 1250-1500, y 1100-1250)\", \"Right-side bulge of resin fragments outside the fitted circle (approx. x 1390-1500, y 900-1400): excluded from B as a debonded fragment, confirm\"]}",
+  "analysis_dir": "results/few-shot-augmented/010_02_augmented_contrast/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 790.0,
+          "cy": 850.0,
+          "r": 600.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 790.0,
+            "cy": 850.0,
+            "r": 585.0
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "ellipse",
+            "cx": 850.0,
+            "cy": 330.0,
+            "rx": 320.0,
+            "ry": 80.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "boundary_note": "Circle fitted to the visible button-edge arcs: upper arc near (700,270)-(1100,300), left edge near (200,900), right edge near (1390,650), lower edge near (600,1440)-(1050,1450). No part of the bonded area appears cropped by the image edge."
+      },
+      "result": {
+        "analysis_image": "010_02_augmented_contrast/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1130913,
+        "visible_pixels": 1130913,
+        "missing_pixels": 0,
+        "search_pixels": 1075105,
+        "conflict_pixels": 70173,
+        "dark_pixels": 447126,
+        "dark_percent": 39.536728,
+        "cohesive_area_ratio_percent": 39.536728,
+        "label": 2,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 36.395107,
+          "expanded_percent": 39.761237
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "image": "020_02.png",
+  "model": "claude-opus-5-5",
+  "variant": "few-shot",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-12T11:26:37",
+  "elapsed_s": 150.97261649998836,
+  "requests": 2,
+  "input_tokens": 52702,
+  "output_tokens": 2587,
+  "result": {
+    "sample": "020",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "020_02.png",
+    "analysis_image": "020_02/claude-opus-5-5/overlay.png",
+    "circle_pixels": 1020677,
+    "visible_pixels": 997766,
+    "dark_pixels": 142814,
+    "dark_percent": 14.313376,
+    "cohesive_area_ratio_percent": 14.313376,
+    "label": 1,
+    "calculation_method": "estimated from visible-area ratio",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": 2.244687,
+    "occlusion_location": "A thin strip at the bottom of the bonded circle (about x 610–1150) runs below the image edge (y > 1535) because the image was centre-cropped. This strip is the missing area M.",
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "B is a circle fitted to the visible inner bonding-boundary arcs: centre (880, 1030), radius 570 px. The arcs used were the left arc at x≈320 (y 880–1250), the lower-left arc (around (420,1400) to (560,1490)), the right arc at x≈1440 (y 880–1100) and the lower-right arc (around (1300,1370) to (1230,1440)). The broad outer resin rim and the large outer circle were excluded. Brightness basis for the two candidates: the residual-resin candidate is the darker, rough, pitted texture in the lower half of the button, with many dark patches; the patch used was around (900–1100, 1100–1250). The exposed-zirconia candidate is the brighter, smooth surface with fine streaks in the upper half; the patch used was around (800–1000, 600–750). Patch grey values were judged by eye only and were not measured. Search area S is a polygon covering the dark rough lower region, from y≈915–1000 down to the bonding boundary and the image edge. C is the pixels in S with grey value ≤114. Because part of B lies outside the image, the reported ratio is N(C)/N(V), an estimate of the whole-surface value. No bonded area was provided, so cohesive_area_mm2 is null.",
+    "review_locations": [
+      "Upper edge of S at y≈915–1000: the boundary between the rough dark area and the smooth bright streaked surface is gradual.",
+      "Paler smooth band around x 600–1050, y 1340–1460, kept inside S. Its pixels are mostly above the threshold, but whether this band is residual resin or exposed zirconia should be confirmed.",
+      "Dark linear areas next to bright lines along the lower-left and lower-right bonding boundary (around (450–700, 1420–1530) and (1250–1420, 1180–1450)). Fractured-edge shading here may add to C.",
+      "Upper part of the bonding boundary (y≈460): it is hidden under resin that stayed in place, so the circle fit here should be checked.",
+      "Missing strip at the bottom edge (y > 1535)."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"020\",\"cylinder\":\"02\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"020_02.png\",\"analysis_image\":\"020_02/claude-opus-5-5/overlay.png\",\"circle_pixels\":1020677,\"visible_pixels\":997766,\"dark_pixels\":142814,\"dark_percent\":14.313376,\"cohesive_area_ratio_percent\":14.313376,\"label\":1,\"calculation_method\":\"estimated from visible-area ratio\",\"threshold_T\":114,\"occlusion_ratio_percent\":2.244687,\"occlusion_location\":\"A thin strip at the bottom of the bonded circle (about x 610–1150) runs below the image edge (y > 1535) because the image was centre-cropped. This strip is the missing area M.\",\"reading_variation\":{\"conservative_percent\":null,\"expanded_percent\":null},\"roi_rationale\":\"B is a circle fitted to the visible inner bonding-boundary arcs: centre (880, 1030), radius 570 px. The arcs used were the left arc at x≈320 (y 880–1250), the lower-left arc (around (420,1400) to (560,1490)), the right arc at x≈1440 (y 880–1100) and the lower-right arc (around (1300,1370) to (1230,1440)). The broad outer resin rim and the large outer circle were excluded. Brightness basis for the two candidates: the residual-resin candidate is the darker, rough, pitted texture in the lower half of the button, with many dark patches; the patch used was around (900–1100, 1100–1250). The exposed-zirconia candidate is the brighter, smooth surface with fine streaks in the upper half; the patch used was around (800–1000, 600–750). Patch grey values were judged by eye only and were not measured. Search area S is a polygon covering the dark rough lower region, from y≈915–1000 down to the bonding boundary and the image edge. C is the pixels in S with grey value ≤114. Because part of B lies outside the image, the reported ratio is N(C)/N(V), an estimate of the whole-surface value. No bonded area was provided, so cohesive_area_mm2 is null.\",\"review_locations\":[\"Upper edge of S at y≈915–1000: the boundary between the rough dark area and the smooth bright streaked surface is gradual.\",\"Paler smooth band around x 600–1050, y 1340–1460, kept inside S. Its pixels are mostly above the threshold, but whether this band is residual resin or exposed zirconia should be confirmed.\",\"Dark linear areas next to bright lines along the lower-left and lower-right bonding boundary (around (450–700, 1420–1530) and (1250–1420, 1180–1450)). Fractured-edge shading here may add to C.\",\"Upper part of the bonding boundary (y≈460): it is hidden under resin that stayed in place, so the circle fit here should be checked.\",\"Missing strip at the bottom edge (y > 1535).\"]}",
+  "analysis_dir": "results/few-shot/020_02/claude-opus-5-5",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 880.0,
+          "cy": 1030.0,
+          "r": 570.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                330.0,
+                1000.0
+              ],
+              [
+                500.0,
+                960.0
+              ],
+              [
+                700.0,
+                930.0
+              ],
+              [
+                900.0,
+                915.0
+              ],
+              [
+                1100.0,
+                930.0
+              ],
+              [
+                1300.0,
+                980.0
+              ],
+              [
+                1445.0,
+                1030.0
+              ],
+              [
+                1440.0,
+                1150.0
+              ],
+              [
+                1400.0,
+                1270.0
+              ],
+              [
+                1320.0,
+                1380.0
+              ],
+              [
+                1200.0,
+                1480.0
+              ],
+              [
+                1050.0,
+                1536.0
+              ],
+              [
+                700.0,
+                1536.0
+              ],
+              [
+                560.0,
+                1480.0
+              ],
+              [
+                440.0,
+                1390.0
+              ],
+              [
+                360.0,
+                1280.0
+              ],
+              [
+                320.0,
+                1150.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Circle fitted to the inner arcs on the left (x≈320, y 880–1250), lower left (y≈1400–1490), right (x≈1440, y 880–1100) and lower right (y≈1250–1440). The top boundary is hidden under the resin that was left in place, and the bottom edge runs below the image."
+      },
+      "result": {
+        "analysis_image": "020_02/claude-opus-5-5/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1020677,
+        "visible_pixels": 997766,
+        "missing_pixels": 22911,
+        "search_pixels": 561592,
+        "conflict_pixels": 0,
+        "dark_pixels": 142814,
+        "dark_percent": 14.313376,
+        "cohesive_area_ratio_percent": 14.313376,
+        "label": 1,
+        "calculation_method": "estimated from visible-area ratio",
+        "occlusion_ratio_percent": 2.244687,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

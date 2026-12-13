@@ -1,0 +1,344 @@
+{
+  "image": "008_01_augmented_rot180.png",
+  "model": "gpt-6.2-sol",
+  "variant": "few-shot-augmented",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-13T00:44:24",
+  "elapsed_s": 73.7440354170003,
+  "requests": 2,
+  "input_tokens": 42929,
+  "output_tokens": 1214,
+  "result": {
+    "sample": "008",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "008_01_augmented_rot180.png",
+    "analysis_image": "008_01_augmented_rot180/gpt-6.2-sol/overlay.png",
+    "circle_pixels": 779081,
+    "visible_pixels": 779081,
+    "dark_pixels": 224566,
+    "dark_percent": 28.824474,
+    "cohesive_area_ratio_percent": 28.824474,
+    "label": 2,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": 28.815489,
+      "expanded_percent": 29.59474
+    },
+    "roi_rationale": "The inner bonding circle was fitted to the lower-left, bottom, and lower-right arcs, with the lateral segments used as a check. The faint outer ring and irregular upper outline were not used for the fit. The inferred upper arc lies inside the PNG, so no bonded area is missing. A rough, relatively dark patch centered near (375, 905), with many pixels at or below 114 in the verified mask, served as a residual-resin reference. A smoother, relatively brighter patch near (690, 450) served as an exposed-zirconia reference; its brightness was assessed visually, not by a measured patch mean. The representative search area follows the rough lower field and its central subhorizontal dark lines, stopping where that texture becomes sparse toward the upper field. The narrow transition strip was tested separately because some dark markings continue into it without a clear boundary.",
+    "review_locations": [
+      "Check the diffuse transition from rough to smoother texture across x ≈ 210–1110, y ≈ 565–690.",
+      "Check the dark lines adjacent to bright edges near the right-hand fragment at x ≈ 1020–1130, y ≈ 620–700.",
+      "Check the extrapolated upper arc and the lower-left fit near x ≈ 180–450, y ≈ 900–1220, where several nearby outlines are visible."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\n  \"sample\": \"008\",\n  \"cylinder\": \"01\",\n  \"diameter_mm\": null,\n  \"maximum_load_N\": null,\n  \"bonded_area_mm2\": null,\n  \"SBS_MPa\": null,\n  \"cohesive_area_mm2\": null,\n  \"SEM_image\": \"008_01_augmented_rot180.png\",\n  \"analysis_image\": \"008_01_augmented_rot180/gpt-6.2-sol/overlay.png\",\n  \"circle_pixels\": 779081,\n  \"visible_pixels\": 779081,\n  \"dark_pixels\": 224566,\n  \"dark_percent\": 28.824474,\n  \"cohesive_area_ratio_percent\": 28.824474,\n  \"label\": 2,\n  \"calculation_method\": \"whole surface measured\",\n  \"threshold_T\": 114,\n  \"occlusion_ratio_percent\": null,\n  \"occlusion_location\": null,\n  \"reading_variation\": {\n    \"conservative_percent\": 28.815489,\n    \"expanded_percent\": 29.59474\n  },\n  \"roi_rationale\": \"The inner bonding circle was fitted to the lower-left, bottom, and lower-right arcs, with the lateral segments used as a check. The faint outer ring and irregular upper outline were not used for the fit. The inferred upper arc lies inside the PNG, so no bonded area is missing. A rough, relatively dark patch centered near (375, 905), with many pixels at or below 114 in the verified mask, served as a residual-resin reference. A smoother, relatively brighter patch near (690, 450) served as an exposed-zirconia reference; its brightness was assessed visually, not by a measured patch mean. The representative search area follows the rough lower field and its central subhorizontal dark lines, stopping where that texture becomes sparse toward the upper field. The narrow transition strip was tested separately because some dark markings continue into it without a clear boundary.\",\n  \"review_locations\": [\n    \"Check the diffuse transition from rough to smoother texture across x ≈ 210–1110, y ≈ 565–690.\",\n    \"Check the dark lines adjacent to bright edges near the right-hand fragment at x ≈ 1020–1130, y ≈ 620–700.\",\n    \"Check the extrapolated upper arc and the lower-left fit near x ≈ 180–450, y ≈ 900–1220, where several nearby outlines are visible.\"\n  ]\n}",
+  "analysis_dir": "results/few-shot-augmented/008_01_augmented_rot180/gpt-6.2-sol",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 667.0,
+          "cy": 763.0,
+          "r": 498.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                146.0,
+                634.0
+              ],
+              [
+                220.0,
+                608.0
+              ],
+              [
+                279.0,
+                602.0
+              ],
+              [
+                342.0,
+                620.0
+              ],
+              [
+                402.0,
+                643.0
+              ],
+              [
+                459.0,
+                664.0
+              ],
+              [
+                528.0,
+                677.0
+              ],
+              [
+                590.0,
+                688.0
+              ],
+              [
+                650.0,
+                683.0
+              ],
+              [
+                719.0,
+                691.0
+              ],
+              [
+                786.0,
+                685.0
+              ],
+              [
+                850.0,
+                675.0
+              ],
+              [
+                912.0,
+                661.0
+              ],
+              [
+                972.0,
+                648.0
+              ],
+              [
+                1018.0,
+                627.0
+              ],
+              [
+                1057.0,
+                625.0
+              ],
+              [
+                1098.0,
+                643.0
+              ],
+              [
+                1141.0,
+                680.0
+              ],
+              [
+                1186.0,
+                740.0
+              ],
+              [
+                1205.0,
+                1014.0
+              ],
+              [
+                1066.0,
+                1226.0
+              ],
+              [
+                798.0,
+                1304.0
+              ],
+              [
+                458.0,
+                1317.0
+              ],
+              [
+                186.0,
+                1150.0
+              ],
+              [
+                127.0,
+                853.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                180.0,
+                587.0
+              ],
+              [
+                225.0,
+                565.0
+              ],
+              [
+                285.0,
+                569.0
+              ],
+              [
+                338.0,
+                580.0
+              ],
+              [
+                406.0,
+                607.0
+              ],
+              [
+                471.0,
+                635.0
+              ],
+              [
+                536.0,
+                651.0
+              ],
+              [
+                593.0,
+                662.0
+              ],
+              [
+                651.0,
+                660.0
+              ],
+              [
+                721.0,
+                673.0
+              ],
+              [
+                782.0,
+                666.0
+              ],
+              [
+                848.0,
+                652.0
+              ],
+              [
+                909.0,
+                640.0
+              ],
+              [
+                971.0,
+                620.0
+              ],
+              [
+                1015.0,
+                604.0
+              ],
+              [
+                1055.0,
+                604.0
+              ],
+              [
+                1096.0,
+                619.0
+              ],
+              [
+                1120.0,
+                645.0
+              ],
+              [
+                1098.0,
+                643.0
+              ],
+              [
+                1057.0,
+                625.0
+              ],
+              [
+                1018.0,
+                627.0
+              ],
+              [
+                972.0,
+                648.0
+              ],
+              [
+                912.0,
+                661.0
+              ],
+              [
+                850.0,
+                675.0
+              ],
+              [
+                786.0,
+                685.0
+              ],
+              [
+                719.0,
+                691.0
+              ],
+              [
+                650.0,
+                683.0
+              ],
+              [
+                590.0,
+                688.0
+              ],
+              [
+                528.0,
+                677.0
+              ],
+              [
+                459.0,
+                664.0
+              ],
+              [
+                402.0,
+                643.0
+              ],
+              [
+                342.0,
+                620.0
+              ],
+              [
+                279.0,
+                602.0
+              ],
+              [
+                220.0,
+                608.0
+              ],
+              [
+                163.0,
+                629.0
+              ]
+            ]
+          }
+        ],
+        "boundary_note": "Fitted the inner circular footprint primarily to the lower-left and bottom inner arcs and the lower-right curvature, checking the visible lateral edge segments. The irregular upper outline and faint larger outer ring were not used as the bonded boundary. The inferred upper arc and all of B are within the PNG."
+      },
+      "result": {
+        "analysis_image": "008_01_augmented_rot180/gpt-6.2-sol/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 779081,
+        "visible_pixels": 779081,
+        "missing_pixels": 0,
+        "search_pixels": 495518,
+        "conflict_pixels": 25383,
+        "dark_pixels": 224566,
+        "dark_percent": 28.824474,
+        "cohesive_area_ratio_percent": 28.824474,
+        "label": 2,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 28.815489,
+          "expanded_percent": 29.59474
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

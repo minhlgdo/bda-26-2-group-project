@@ -1,0 +1,386 @@
+{
+  "image": "011_02_augmented_contrast.png",
+  "model": "gpt-6.2-sol",
+  "variant": "few-shot-augmented",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-13T00:54:10",
+  "elapsed_s": 68.20547925000028,
+  "requests": 2,
+  "input_tokens": 43061,
+  "output_tokens": 1311,
+  "result": {
+    "sample": "011",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "011_02_augmented_contrast.png",
+    "analysis_image": "011_02_augmented_contrast/gpt-6.2-sol/overlay.png",
+    "circle_pixels": 986771,
+    "visible_pixels": 986771,
+    "dark_pixels": 299903,
+    "dark_percent": 30.392361,
+    "cohesive_area_ratio_percent": 30.392361,
+    "label": 2,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": 30.379896,
+      "expanded_percent": 33.35019
+    },
+    "roi_rationale": "The inner bonding ellipse was fitted to the left, bottom, and lower-right rim arcs, excluding the larger outer contour. The upper arc was inferred where the inner rim is indistinct, but the surface inside it is visible. A residual-resin reference patch near (1120, 1140) has clustered dark, coarse texture with many pixels at or below 114. An exposed-zirconia candidate patch near (1030, 440) is relatively brighter and more uniform, with sparse dark marks. The representative search area follows the textured lower region and retains its lighter striated bands for thresholding. The transition above it has scattered dark marks but less continuous coarse texture, so it was tested as a conflict region rather than included in the representative search area. The threshold was applied to the supplied PNG values without further contrast adjustment.",
+    "review_locations": [
+      "Upper inner rim near (870, 312): check the inferred arc against the irregular outer outline.",
+      "Transition band from approximately (430, 560) through (880, 640) to (1390, 740): check whether the scattered dark marks are continuous with the lower textured region.",
+      "Lower-right inner rim near (1335, 1180): check the narrow dark band adjacent to the bright rim line."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\n  \"sample\": \"011\",\n  \"cylinder\": \"02\",\n  \"diameter_mm\": null,\n  \"maximum_load_N\": null,\n  \"bonded_area_mm2\": null,\n  \"SBS_MPa\": null,\n  \"cohesive_area_mm2\": null,\n  \"SEM_image\": \"011_02_augmented_contrast.png\",\n  \"analysis_image\": \"011_02_augmented_contrast/gpt-6.2-sol/overlay.png\",\n  \"circle_pixels\": 986771,\n  \"visible_pixels\": 986771,\n  \"dark_pixels\": 299903,\n  \"dark_percent\": 30.392361,\n  \"cohesive_area_ratio_percent\": 30.392361,\n  \"label\": 2,\n  \"calculation_method\": \"whole surface measured\",\n  \"threshold_T\": 114,\n  \"occlusion_ratio_percent\": null,\n  \"occlusion_location\": null,\n  \"reading_variation\": {\n    \"conservative_percent\": 30.379896,\n    \"expanded_percent\": 33.35019\n  },\n  \"roi_rationale\": \"The inner bonding ellipse was fitted to the left, bottom, and lower-right rim arcs, excluding the larger outer contour. The upper arc was inferred where the inner rim is indistinct, but the surface inside it is visible. A residual-resin reference patch near (1120, 1140) has clustered dark, coarse texture with many pixels at or below 114. An exposed-zirconia candidate patch near (1030, 440) is relatively brighter and more uniform, with sparse dark marks. The representative search area follows the textured lower region and retains its lighter striated bands for thresholding. The transition above it has scattered dark marks but less continuous coarse texture, so it was tested as a conflict region rather than included in the representative search area. The threshold was applied to the supplied PNG values without further contrast adjustment.\",\n  \"review_locations\": [\n    \"Upper inner rim near (870, 312): check the inferred arc against the irregular outer outline.\",\n    \"Transition band from approximately (430, 560) through (880, 640) to (1390, 740): check whether the scattered dark marks are continuous with the lower textured region.\",\n    \"Lower-right inner rim near (1335, 1180): check the narrow dark band adjacent to the bright rim line.\"\n  ]\n}",
+  "analysis_dir": "results/few-shot-augmented/011_02_augmented_contrast/gpt-6.2-sol",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 872.0,
+          "cy": 878.0,
+          "rx": 553.0,
+          "ry": 568.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                306.0,
+                774.0
+              ],
+              [
+                359.0,
+                736.0
+              ],
+              [
+                422.0,
+                754.0
+              ],
+              [
+                479.0,
+                727.0
+              ],
+              [
+                538.0,
+                725.0
+              ],
+              [
+                588.0,
+                695.0
+              ],
+              [
+                656.0,
+                668.0
+              ],
+              [
+                721.0,
+                678.0
+              ],
+              [
+                780.0,
+                695.0
+              ],
+              [
+                833.0,
+                683.0
+              ],
+              [
+                880.0,
+                657.0
+              ],
+              [
+                936.0,
+                668.0
+              ],
+              [
+                981.0,
+                699.0
+              ],
+              [
+                1035.0,
+                735.0
+              ],
+              [
+                1099.0,
+                754.0
+              ],
+              [
+                1156.0,
+                779.0
+              ],
+              [
+                1211.0,
+                786.0
+              ],
+              [
+                1279.0,
+                803.0
+              ],
+              [
+                1332.0,
+                790.0
+              ],
+              [
+                1401.0,
+                764.0
+              ],
+              [
+                1448.0,
+                788.0
+              ],
+              [
+                1508.0,
+                1006.0
+              ],
+              [
+                1438.0,
+                1232.0
+              ],
+              [
+                1262.0,
+                1412.0
+              ],
+              [
+                1051.0,
+                1480.0
+              ],
+              [
+                698.0,
+                1490.0
+              ],
+              [
+                443.0,
+                1380.0
+              ],
+              [
+                286.0,
+                1156.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                334.0,
+                752.0
+              ],
+              [
+                373.0,
+                655.0
+              ],
+              [
+                428.0,
+                562.0
+              ],
+              [
+                477.0,
+                520.0
+              ],
+              [
+                518.0,
+                556.0
+              ],
+              [
+                572.0,
+                567.0
+              ],
+              [
+                623.0,
+                606.0
+              ],
+              [
+                672.0,
+                604.0
+              ],
+              [
+                728.0,
+                631.0
+              ],
+              [
+                790.0,
+                641.0
+              ],
+              [
+                845.0,
+                626.0
+              ],
+              [
+                893.0,
+                605.0
+              ],
+              [
+                950.0,
+                616.0
+              ],
+              [
+                1013.0,
+                643.0
+              ],
+              [
+                1066.0,
+                669.0
+              ],
+              [
+                1119.0,
+                687.0
+              ],
+              [
+                1188.0,
+                706.0
+              ],
+              [
+                1257.0,
+                726.0
+              ],
+              [
+                1328.0,
+                735.0
+              ],
+              [
+                1397.0,
+                715.0
+              ],
+              [
+                1440.0,
+                705.0
+              ],
+              [
+                1448.0,
+                788.0
+              ],
+              [
+                1401.0,
+                764.0
+              ],
+              [
+                1332.0,
+                790.0
+              ],
+              [
+                1279.0,
+                803.0
+              ],
+              [
+                1211.0,
+                786.0
+              ],
+              [
+                1156.0,
+                779.0
+              ],
+              [
+                1099.0,
+                754.0
+              ],
+              [
+                1035.0,
+                735.0
+              ],
+              [
+                981.0,
+                699.0
+              ],
+              [
+                936.0,
+                668.0
+              ],
+              [
+                880.0,
+                657.0
+              ],
+              [
+                833.0,
+                683.0
+              ],
+              [
+                780.0,
+                695.0
+              ],
+              [
+                721.0,
+                678.0
+              ],
+              [
+                656.0,
+                668.0
+              ],
+              [
+                588.0,
+                695.0
+              ],
+              [
+                538.0,
+                725.0
+              ],
+              [
+                479.0,
+                727.0
+              ],
+              [
+                422.0,
+                754.0
+              ],
+              [
+                359.0,
+                736.0
+              ],
+              [
+                306.0,
+                774.0
+              ]
+            ]
+          }
+        ],
+        "boundary_note": "Fitted the inner rim primarily to the left arc bordering the outer crescent, the lower arc, and the returning lower-right and right arcs. The upper arc is inferred beneath the irregular upper outline; the larger outer contour was not used."
+      },
+      "result": {
+        "analysis_image": "011_02_augmented_contrast/gpt-6.2-sol/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 986771,
+        "visible_pixels": 986771,
+        "missing_pixels": 0,
+        "search_pixels": 658448,
+        "conflict_pixels": 91221,
+        "dark_pixels": 299903,
+        "dark_percent": 30.392361,
+        "cohesive_area_ratio_percent": 30.392361,
+        "label": 2,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 30.379896,
+          "expanded_percent": 33.35019
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

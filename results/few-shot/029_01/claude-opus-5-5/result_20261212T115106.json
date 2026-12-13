@@ -1,0 +1,282 @@
+{
+  "image": "029_01.png",
+  "model": "claude-opus-5-5",
+  "variant": "few-shot",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-12T11:51:06",
+  "elapsed_s": 105.81851916700543,
+  "requests": 2,
+  "input_tokens": 52901,
+  "output_tokens": 2686,
+  "result": {
+    "sample": "029",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "029_01.png",
+    "analysis_image": "029_01/claude-opus-5-5/overlay.png",
+    "circle_pixels": 754241,
+    "visible_pixels": 754241,
+    "dark_pixels": 52153,
+    "dark_percent": 6.914633,
+    "cohesive_area_ratio_percent": 6.914633,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": 6.898591,
+      "expanded_percent": 9.143364
+    },
+    "roi_rationale": "B is a circle (centre 790,900; r 490 px) fitted to the inner button arcs I could see: the top arc (y≈410), the left arc (x≈300, y 700–950) and the right arc (x≈1280, y 800–1000). The large outer circle (x 225–1365, top y≈300) is excluded. The bottom arc is not clear because resin has spread over it, but the surface inside it is fully visible, so the whole-surface formula was used. Residual-resin reference patch: the darker, uneven upper-left zone (around x 450–750, y 480–760). Exposed-zirconia reference patch: the smooth, brighter, striated area in the upper centre-right (around x 860–1170, y 500–640) and the lower half of B. I did not measure the brightness of either patch numerically; the only brightness criterion applied is grey value ≤114 inside S. S is the darker upper-left zone plus the dark band along the top and right edge (x≈1200–1280, y 450–1080), leaving out the bright central patch. Middle-right zone with dense dark dots, grooves and striations (around x 720–1215, y 630–1050): it is unclear whether this is resin, so it was marked as a conflict region. Including it gives the expanded value (9.14%); leaving it out gives the conservative value (6.90%). The representative value (6.91%) uses S as drawn. Both readings fall in label 1.",
+    "review_locations": [
+      "Middle-right zone with dense dark dots and striations (x 720–1215, y 630–1050): is it residual resin or zirconia with grooves?",
+      "Bottom half of the boundary B (y 1100–1390): it is hidden under spread resin and was estimated from the circle fit.",
+      "Narrow dark band along the top/right edge of B (x 1150–1280, y 450–1080): check where it ends and whether linear dark areas next to bright lines should count.",
+      "Edge of the dark upper-left zone along y≈780–800: the line between darker and lighter texture is blurred.",
+      "Diagonal linear dark feature near x 680–750, y 470–640 inside S: a linear dark area next to a lighter streak."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"029\",\"cylinder\":\"01\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"029_01.png\",\"analysis_image\":\"029_01/claude-opus-5-5/overlay.png\",\"circle_pixels\":754241,\"visible_pixels\":754241,\"dark_pixels\":52153,\"dark_percent\":6.914633,\"cohesive_area_ratio_percent\":6.914633,\"label\":1,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":6.898591,\"expanded_percent\":9.143364},\"roi_rationale\":\"B is a circle (centre 790,900; r 490 px) fitted to the inner button arcs I could see: the top arc (y≈410), the left arc (x≈300, y 700–950) and the right arc (x≈1280, y 800–1000). The large outer circle (x 225–1365, top y≈300) is excluded. The bottom arc is not clear because resin has spread over it, but the surface inside it is fully visible, so the whole-surface formula was used. Residual-resin reference patch: the darker, uneven upper-left zone (around x 450–750, y 480–760). Exposed-zirconia reference patch: the smooth, brighter, striated area in the upper centre-right (around x 860–1170, y 500–640) and the lower half of B. I did not measure the brightness of either patch numerically; the only brightness criterion applied is grey value ≤114 inside S. S is the darker upper-left zone plus the dark band along the top and right edge (x≈1200–1280, y 450–1080), leaving out the bright central patch. Middle-right zone with dense dark dots, grooves and striations (around x 720–1215, y 630–1050): it is unclear whether this is resin, so it was marked as a conflict region. Including it gives the expanded value (9.14%); leaving it out gives the conservative value (6.90%). The representative value (6.91%) uses S as drawn. Both readings fall in label 1.\",\"review_locations\":[\"Middle-right zone with dense dark dots and striations (x 720–1215, y 630–1050): is it residual resin or zirconia with grooves?\",\"Bottom half of the boundary B (y 1100–1390): it is hidden under spread resin and was estimated from the circle fit.\",\"Narrow dark band along the top/right edge of B (x 1150–1280, y 450–1080): check where it ends and whether linear dark areas next to bright lines should count.\",\"Edge of the dark upper-left zone along y≈780–800: the line between darker and lighter texture is blurred.\",\"Diagonal linear dark feature near x 680–750, y 470–640 inside S: a linear dark area next to a lighter streak.\"]}",
+  "analysis_dir": "results/few-shot/029_01/claude-opus-5-5",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 790.0,
+          "cy": 900.0,
+          "r": 490.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                330.0,
+                780.0
+              ],
+              [
+                360.0,
+                680.0
+              ],
+              [
+                420.0,
+                590.0
+              ],
+              [
+                500.0,
+                510.0
+              ],
+              [
+                580.0,
+                460.0
+              ],
+              [
+                700.0,
+                425.0
+              ],
+              [
+                830.0,
+                410.0
+              ],
+              [
+                900.0,
+                418.0
+              ],
+              [
+                1000.0,
+                450.0
+              ],
+              [
+                1100.0,
+                510.0
+              ],
+              [
+                1180.0,
+                590.0
+              ],
+              [
+                1240.0,
+                680.0
+              ],
+              [
+                1270.0,
+                800.0
+              ],
+              [
+                1280.0,
+                900.0
+              ],
+              [
+                1270.0,
+                1000.0
+              ],
+              [
+                1240.0,
+                1080.0
+              ],
+              [
+                1205.0,
+                1050.0
+              ],
+              [
+                1215.0,
+                950.0
+              ],
+              [
+                1210.0,
+                850.0
+              ],
+              [
+                1190.0,
+                760.0
+              ],
+              [
+                1175.0,
+                680.0
+              ],
+              [
+                1130.0,
+                600.0
+              ],
+              [
+                1060.0,
+                530.0
+              ],
+              [
+                960.0,
+                495.0
+              ],
+              [
+                860.0,
+                495.0
+              ],
+              [
+                830.0,
+                560.0
+              ],
+              [
+                810.0,
+                630.0
+              ],
+              [
+                770.0,
+                665.0
+              ],
+              [
+                720.0,
+                720.0
+              ],
+              [
+                650.0,
+                790.0
+              ],
+              [
+                560.0,
+                805.0
+              ],
+              [
+                450.0,
+                790.0
+              ],
+              [
+                380.0,
+                780.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                770.0,
+                665.0
+              ],
+              [
+                810.0,
+                630.0
+              ],
+              [
+                1175.0,
+                680.0
+              ],
+              [
+                1190.0,
+                760.0
+              ],
+              [
+                1210.0,
+                850.0
+              ],
+              [
+                1215.0,
+                950.0
+              ],
+              [
+                1205.0,
+                1050.0
+              ],
+              [
+                1000.0,
+                1000.0
+              ],
+              [
+                850.0,
+                900.0
+              ],
+              [
+                760.0,
+                800.0
+              ],
+              [
+                720.0,
+                720.0
+              ]
+            ]
+          }
+        ],
+        "boundary_note": "Inner button circle fitted to the visible top arc (y≈410), left arc (x≈300, y 700–950) and right arc (x≈1280, y 800–1000); bottom arc hidden under spread resin and estimated from the fit."
+      },
+      "result": {
+        "analysis_image": "029_01/claude-opus-5-5/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 754241,
+        "visible_pixels": 754241,
+        "missing_pixels": 0,
+        "search_pixels": 177488,
+        "conflict_pixels": 138881,
+        "dark_pixels": 52153,
+        "dark_percent": 6.914633,
+        "cohesive_area_ratio_percent": 6.914633,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 6.898591,
+          "expanded_percent": 9.143364
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

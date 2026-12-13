@@ -1,0 +1,299 @@
+{
+  "image": "028_01.png",
+  "model": "mlx-community/Inkling-2-Mini-4bit",
+  "variant": "few-shot",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-12T15:22:01",
+  "elapsed_s": 976.7518771670002,
+  "requests": 3,
+  "input_tokens": 74658,
+  "output_tokens": 29595,
+  "result": {
+    "sample": "028",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "028_01.png",
+    "analysis_image": "028_01/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+    "circle_pixels": 985093,
+    "visible_pixels": 985093,
+    "dark_pixels": 36773,
+    "dark_percent": 3.732947,
+    "cohesive_area_ratio_percent": 3.732947,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": 3.693154,
+      "expanded_percent": 4.164277
+    },
+    "roi_rationale": "Reference patches: residual-resin candidate = the dark, densely speckled/matte region in the upper-right quadrant of the inner disc (patch ~(1150,560), low grey ~130-150 with many dark specks); exposed-zirconia candidate = the flat, smooth lower-half of the inner disc (patch ~(800,1180), medium grey ~155-165 with only sparse tiny specks). The centrally-bright band of fine parallel streaks (~(700,550), lighter, ~185-200) is still a textured/rough-milled surface (like the striations used to define S in the reference examples), so it is treated as inside S rather than as the smooth exposed zirconia. S is therefore set to the rougher, textured upper ~55-60% of the inner disc (below the crack rim, above the flat lower half). The exact lower transition from textured to smooth is ambiguous, so the strip roughly y=895-1030 (x~330-1350) is flagged as a conflict region rather than forced in/out.",
+    "review_locations": [
+      "Lower edge of S at the conflict strip (~(800,920)): confirm whether the sparse-speckle transition band is genuinely inside or outside S (conservative 3.69% vs expanded 4.16%).",
+      "Upper edge of S against the inner crack rim (~(700,370)): confirm the beveled/rim strip just under the crack is excluded and the speckled inner surface just below it is included.",
+      "Right edge of S inside the crack (~(1370,720)): confirm the dark speckled area up against the crack (right of the streaky band) is inside S."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"028\",\"cylinder\":\"01\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"028_01.png\",\"analysis_image\":\"028_01/mlx-community_Inkling-2-Mini-4bit/overlay.png\",\"circle_pixels\":985093,\"visible_pixels\":985093,\"dark_pixels\":36773,\"dark_percent\":3.732947,\"cohesive_area_ratio_percent\":3.732947,\"label\":1,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":3.693154,\"expanded_percent\":4.164277},\"roi_rationale\":\"Reference patches: residual-resin candidate = the dark, densely speckled/matte region in the upper-right quadrant of the inner disc (patch ~(1150,560), low grey ~130-150 with many dark specks); exposed-zirconia candidate = the flat, smooth lower-half of the inner disc (patch ~(800,1180), medium grey ~155-165 with only sparse tiny specks). The centrally-bright band of fine parallel streaks (~(700,550), lighter, ~185-200) is still a textured/rough-milled surface (like the striations used to define S in the reference examples), so it is treated as inside S rather than as the smooth exposed zirconia. S is therefore set to the rougher, textured upper ~55-60% of the inner disc (below the crack rim, above the flat lower half). The exact lower transition from textured to smooth is ambiguous, so the strip roughly y=895-1030 (x~330-1350) is flagged as a conflict region rather than forced in/out.\",\"review_locations\":[\"Lower edge of S at the conflict strip (~(800,920)): confirm whether the sparse-speckle transition band is genuinely inside or outside S (conservative 3.69% vs expanded 4.16%).\",\"Upper edge of S against the inner crack rim (~(700,370)): confirm the beveled/rim strip just under the crack is excluded and the speckled inner surface just below it is included.\",\"Right edge of S inside the crack (~(1370,720)): confirm the dark speckled area up against the crack (right of the streaky band) is inside S.\"]}",
+  "analysis_dir": "results/few-shot/028_01/mlx-community_Inkling-2-Mini-4bit",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 845.0,
+          "cy": 900.0,
+          "r": 565.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                290.0,
+                900.0
+              ],
+              [
+                320.0,
+                620.0
+              ],
+              [
+                430.0,
+                480.0
+              ],
+              [
+                600.0,
+                420.0
+              ],
+              [
+                850.0,
+                390.0
+              ],
+              [
+                1150.0,
+                400.0
+              ],
+              [
+                1330.0,
+                480.0
+              ],
+              [
+                1400.0,
+                640.0
+              ],
+              [
+                1390.0,
+                900.0
+              ],
+              [
+                1250.0,
+                940.0
+              ],
+              [
+                1000.0,
+                955.0
+              ],
+              [
+                700.0,
+                955.0
+              ],
+              [
+                450.0,
+                965.0
+              ],
+              [
+                290.0,
+                950.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "028_01/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1002833,
+        "visible_pixels": 1002833,
+        "missing_pixels": 0,
+        "search_pixels": 529173,
+        "conflict_pixels": 0,
+        "dark_pixels": 44789,
+        "dark_percent": 4.466247,
+        "cohesive_area_ratio_percent": 4.466247,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 835.0,
+          "cy": 895.0,
+          "r": 560.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                300.0,
+                860.0
+              ],
+              [
+                400.0,
+                545.0
+              ],
+              [
+                600.0,
+                425.0
+              ],
+              [
+                850.0,
+                380.0
+              ],
+              [
+                1150.0,
+                475.0
+              ],
+              [
+                1330.0,
+                675.0
+              ],
+              [
+                1350.0,
+                790.0
+              ],
+              [
+                1350.0,
+                900.0
+              ],
+              [
+                1250.0,
+                905.0
+              ],
+              [
+                1000.0,
+                915.0
+              ],
+              [
+                700.0,
+                920.0
+              ],
+              [
+                450.0,
+                925.0
+              ],
+              [
+                330.0,
+                905.0
+              ],
+              [
+                295.0,
+                870.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                330.0,
+                900.0
+              ],
+              [
+                700.0,
+                915.0
+              ],
+              [
+                1000.0,
+                920.0
+              ],
+              [
+                1350.0,
+                895.0
+              ],
+              [
+                1350.0,
+                1015.0
+              ],
+              [
+                1000.0,
+                1030.0
+              ],
+              [
+                700.0,
+                1030.0
+              ],
+              [
+                450.0,
+                1030.0
+              ],
+              [
+                330.0,
+                1000.0
+              ]
+            ]
+          }
+        ],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "028_01/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 985093,
+        "visible_pixels": 985093,
+        "missing_pixels": 0,
+        "search_pixels": 446421,
+        "conflict_pixels": 117956,
+        "dark_pixels": 36773,
+        "dark_percent": 3.732947,
+        "cohesive_area_ratio_percent": 3.732947,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 3.693154,
+          "expanded_percent": 4.164277
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

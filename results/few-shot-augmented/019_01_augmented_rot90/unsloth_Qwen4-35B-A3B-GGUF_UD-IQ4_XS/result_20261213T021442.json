@@ -1,0 +1,151 @@
+{
+  "image": "019_01_augmented_rot90.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "few-shot-augmented",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-13T02:14:42",
+  "elapsed_s": 114.10680441699878,
+  "requests": 4,
+  "input_tokens": 84918,
+  "output_tokens": 4641,
+  "result": {
+    "sample": "019",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "019_01_augmented_rot90.png",
+    "analysis_image": "019_01_augmented_rot90/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1112181,
+    "visible_pixels": 1112181,
+    "dark_pixels": 86522,
+    "dark_percent": 7.779489,
+    "cohesive_area_ratio_percent": 7.779489,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "The whole resin button sits on a uniformly bright surrounding surface, so the inner bonding boundary was fitted as a circle to the four visible dark-rim arcs (top ~(900,170), left ~(325,755), right ~(1500,760), bottom ~(850,1345)); the deformed flap at the upper right lies outside this fitted circle and was excluded from B. Within B, the right half of the button is a smooth, uniformly bright fine-textured surface (bright = exposed-zirconia candidate, not searched for residual resin), whereas the left-central zone shows a mottled surface densely populated with dark linear/patchy features (dark = residual-resin candidates). The search area S is an ellipse (cx 700, cy 740, rx 410, ry 510) covering this mottled dark-feature zone from ~(290,230) to ~(1110,1250). All pixels of S with original grey value <= 114 were counted as the cohesive-failure mask C. No reference-patch conflict remained: the dense dark cluster at (430-720, 480-820) and the dark band along the lower left rim are unambiguously dark (well below T), and the smooth bright right half is unambiguously bright (well above T).",
+    "review_locations": [
+      "Upper-right deformed resin flap (~1250-1470, 180-450): lies outside the fitted circular boundary of B and is excluded from the denominator; a person may check whether it should count as bonded area.",
+      "Right edge of the search-area ellipse (~x 1050-1110, y 400-650): sparse dark pits transition gradually into the smooth bright zone there; if residual-resin candidates extend farther right, the ratio would rise slightly.",
+      "Smooth bright patch near (750-900, 550-750) inside S: bright, fine-textured region counted as non-cohesive; low ambiguity."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"019\", \"cylinder\": \"01\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"019_01_augmented_rot90.png\", \"analysis_image\": \"019_01_augmented_rot90/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 1112181, \"visible_pixels\": 1112181, \"dark_pixels\": 86522, \"dark_percent\": 7.779489, \"cohesive_area_ratio_percent\": 7.779489, \"label\": 1, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": null, \"expanded_percent\": null}, \"roi_rationale\": \"The whole resin button sits on a uniformly bright surrounding surface, so the inner bonding boundary was fitted as a circle to the four visible dark-rim arcs (top ~(900,170), left ~(325,755), right ~(1500,760), bottom ~(850,1345)); the deformed flap at the upper right lies outside this fitted circle and was excluded from B. Within B, the right half of the button is a smooth, uniformly bright fine-textured surface (bright = exposed-zirconia candidate, not searched for residual resin), whereas the left-central zone shows a mottled surface densely populated with dark linear/patchy features (dark = residual-resin candidates). The search area S is an ellipse (cx 700, cy 740, rx 410, ry 510) covering this mottled dark-feature zone from ~(290,230) to ~(1110,1250). All pixels of S with original grey value <= 114 were counted as the cohesive-failure mask C. No reference-patch conflict remained: the dense dark cluster at (430-720, 480-820) and the dark band along the lower left rim are unambiguously dark (well below T), and the smooth bright right half is unambiguously bright (well above T).\", \"review_locations\": [\"Upper-right deformed resin flap (~1250-1470, 180-450): lies outside the fitted circular boundary of B and is excluded from the denominator; a person may check whether it should count as bonded area.\", \"Right edge of the search-area ellipse (~x 1050-1110, y 400-650): sparse dark pits transition gradually into the smooth bright zone there; if residual-resin candidates extend farther right, the ratio would rise slightly.\", \"Smooth bright patch near (750-900, 550-750) inside S: bright, fine-textured region counted as non-cohesive; low ambiguity.\"]}",
+  "analysis_dir": "results/few-shot-augmented/019_01_augmented_rot90/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 900.0,
+          "cy": 752.0,
+          "r": 580.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 670.0,
+            "cy": 760.0,
+            "rx": 360.0,
+            "ry": 490.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "019_01_augmented_rot90/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1056801,
+        "visible_pixels": 1056801,
+        "missing_pixels": 0,
+        "search_pixels": 540806,
+        "conflict_pixels": 0,
+        "dark_pixels": 82050,
+        "dark_percent": 7.763997,
+        "cohesive_area_ratio_percent": 7.763997,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 910.0,
+          "cy": 755.0,
+          "r": 595.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 700.0,
+            "cy": 740.0,
+            "rx": 410.0,
+            "ry": 510.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Circle fitted to visible arcs: top edge near (900,170), left edge near (325,755), right edge near (1500,760), bottom edge near (850,1345); the deformed resin flap at upper right (~1250-1470, 180-450) lies outside the fitted circle and is not included in B."
+      },
+      "result": {
+        "analysis_image": "019_01_augmented_rot90/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1112181,
+        "visible_pixels": 1112181,
+        "missing_pixels": 0,
+        "search_pixels": 632610,
+        "conflict_pixels": 0,
+        "dark_pixels": 86522,
+        "dark_percent": 7.779489,
+        "cohesive_area_ratio_percent": 7.779489,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

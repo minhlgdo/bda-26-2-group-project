@@ -1,0 +1,294 @@
+{
+  "image": "027_01_augmented_fliph.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "zero-shot-augmented",
+  "example_images": [],
+  "started_at": "2026-12-13T01:04:39",
+  "elapsed_s": 127.06030558399925,
+  "requests": 2,
+  "input_tokens": 21157,
+  "output_tokens": 6117,
+  "result": {
+    "sample": "027",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "027_01_augmented_fliph.png",
+    "analysis_image": "027_01_augmented_fliph/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 895676,
+    "visible_pixels": 895676,
+    "dark_pixels": 213411,
+    "dark_percent": 23.826808,
+    "cohesive_area_ratio_percent": 23.826808,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "The large outer circle (button perimeter/side wall) was excluded; B was traced from the visible inner bonding-boundary arcs: the upper-left arc (~390,560)-(560,320), the upper arc (740,285)-(940,295), the right arc (1230,450)-(1315,730), and the lower/right arcs around the resin protrusion (1345,960)-(960,1420)-(480,1150). The search area S is the inset of B covering the whole fracture surface, because both candidate morphologies occur inside the button: a dark, speckled, low-grey region in the upper left and along the rim (residual-resin candidate, grey mostly < 114) and a bright horizontally striped region in the centre plus the bright uniform lower region (exposed-zirconia candidate, grey mostly > 114). T = 114 was applied unchanged to the uncorrected PNG grey values, so dark speckles, the dark rim band, dark crack lines and the dark stripes adjacent to bright lines are all counted; no region gave conflicting readings, so no conflict mask was set.",
+    "review_locations": [
+      "Upper-left dark textured resin region (approx. x 420-700, y 300-750): confirm by EDS that it is residual resin rather than shading",
+      "Dark horizontal stripes within the bright striped central region (approx. x 650-1250, y 380-950): stripes are counted where their grey value is <= 114",
+      "Left and right rim bands just inside the yellow boundary (approx. x 390-470 and x 1230-1310): boundary fit and rim darkness",
+      "Lower protrusion boundary around (600-960, y 1330-1450): polygon inset may exclude a thin resin rim"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"027\", \"cylinder\": \"01\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"027_01_augmented_fliph.png\", \"analysis_image\": \"027_01_augmented_fliph/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 895676, \"visible_pixels\": 895676, \"dark_pixels\": 213411, \"dark_percent\": 23.826808, \"cohesive_area_ratio_percent\": 23.826808, \"label\": 1, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": null, \"expanded_percent\": null}, \"roi_rationale\": \"The large outer circle (button perimeter/side wall) was excluded; B was traced from the visible inner bonding-boundary arcs: the upper-left arc (~390,560)-(560,320), the upper arc (740,285)-(940,295), the right arc (1230,450)-(1315,730), and the lower/right arcs around the resin protrusion (1345,960)-(960,1420)-(480,1150). The search area S is the inset of B covering the whole fracture surface, because both candidate morphologies occur inside the button: a dark, speckled, low-grey region in the upper left and along the rim (residual-resin candidate, grey mostly < 114) and a bright horizontally striped region in the centre plus the bright uniform lower region (exposed-zirconia candidate, grey mostly > 114). T = 114 was applied unchanged to the uncorrected PNG grey values, so dark speckles, the dark rim band, dark crack lines and the dark stripes adjacent to bright lines are all counted; no region gave conflicting readings, so no conflict mask was set.\", \"review_locations\": [\"Upper-left dark textured resin region (approx. x 420-700, y 300-750): confirm by EDS that it is residual resin rather than shading\", \"Dark horizontal stripes within the bright striped central region (approx. x 650-1250, y 380-950): stripes are counted where their grey value is <= 114\", \"Left and right rim bands just inside the yellow boundary (approx. x 390-470 and x 1230-1310): boundary fit and rim darkness\", \"Lower protrusion boundary around (600-960, y 1330-1450): polygon inset may exclude a thin resin rim\"]}",
+  "analysis_dir": "results/zero-shot-augmented/027_01_augmented_fliph/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "polygon",
+          "points": [
+            [
+              390.0,
+              560.0
+            ],
+            [
+              430.0,
+              430.0
+            ],
+            [
+              560.0,
+              320.0
+            ],
+            [
+              740.0,
+              285.0
+            ],
+            [
+              940.0,
+              295.0
+            ],
+            [
+              1100.0,
+              350.0
+            ],
+            [
+              1230.0,
+              450.0
+            ],
+            [
+              1295.0,
+              580.0
+            ],
+            [
+              1315.0,
+              730.0
+            ],
+            [
+              1305.0,
+              880.0
+            ],
+            [
+              1345.0,
+              960.0
+            ],
+            [
+              1330.0,
+              1050.0
+            ],
+            [
+              1290.0,
+              1140.0
+            ],
+            [
+              1240.0,
+              1250.0
+            ],
+            [
+              1100.0,
+              1330.0
+            ],
+            [
+              960.0,
+              1420.0
+            ],
+            [
+              780.0,
+              1445.0
+            ],
+            [
+              650.0,
+              1420.0
+            ],
+            [
+              605.0,
+              1330.0
+            ],
+            [
+              545.0,
+              1240.0
+            ],
+            [
+              480.0,
+              1150.0
+            ],
+            [
+              420.0,
+              1030.0
+            ],
+            [
+              375.0,
+              900.0
+            ],
+            [
+              360.0,
+              760.0
+            ],
+            [
+              370.0,
+              650.0
+            ]
+          ]
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                410.0,
+                570.0
+              ],
+              [
+                450.0,
+                450.0
+              ],
+              [
+                570.0,
+                340.0
+              ],
+              [
+                740.0,
+                305.0
+              ],
+              [
+                935.0,
+                315.0
+              ],
+              [
+                1090.0,
+                368.0
+              ],
+              [
+                1215.0,
+                462.0
+              ],
+              [
+                1278.0,
+                588.0
+              ],
+              [
+                1298.0,
+                730.0
+              ],
+              [
+                1288.0,
+                875.0
+              ],
+              [
+                1325.0,
+                960.0
+              ],
+              [
+                1312.0,
+                1045.0
+              ],
+              [
+                1275.0,
+                1132.0
+              ],
+              [
+                1226.0,
+                1238.0
+              ],
+              [
+                1092.0,
+                1315.0
+              ],
+              [
+                955.0,
+                1400.0
+              ],
+              [
+                782.0,
+                1425.0
+              ],
+              [
+                662.0,
+                1402.0
+              ],
+              [
+                622.0,
+                1322.0
+              ],
+              [
+                562.0,
+                1235.0
+              ],
+              [
+                498.0,
+                1145.0
+              ],
+              [
+                438.0,
+                1025.0
+              ],
+              [
+                393.0,
+                898.0
+              ],
+              [
+                378.0,
+                760.0
+              ],
+              [
+                388.0,
+                655.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Inner bonding boundary traced from the visible arcs: upper-left arc near (390,560)-(560,320), upper arc (740,285)-(940,295), right arc (1230,450)-(1315,730), lower-right arc through the protrusion (1345,960)-(960,1420), and lower-left arc (480,1150)-(370,650). The large outer circle was excluded."
+      },
+      "result": {
+        "analysis_image": "027_01_augmented_fliph/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 895676,
+        "visible_pixels": 895676,
+        "missing_pixels": 0,
+        "search_pixels": 830960,
+        "conflict_pixels": 0,
+        "dark_pixels": 213411,
+        "dark_percent": 23.826808,
+        "cohesive_area_ratio_percent": 23.826808,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

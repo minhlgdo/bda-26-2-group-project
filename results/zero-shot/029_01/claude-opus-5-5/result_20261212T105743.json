@@ -1,0 +1,208 @@
+{
+  "image": "029_01.png",
+  "model": "claude-opus-5-5",
+  "variant": "zero-shot",
+  "example_images": [],
+  "started_at": "2026-12-12T10:57:43",
+  "elapsed_s": 35.118961915999535,
+  "requests": 2,
+  "input_tokens": 24365,
+  "output_tokens": 1975,
+  "result": {
+    "sample": "029",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "029_01.png",
+    "analysis_image": "029_01/claude-opus-5-5/overlay.png",
+    "circle_pixels": 754241,
+    "visible_pixels": 754241,
+    "dark_pixels": 54549,
+    "dark_percent": 7.232304,
+    "cohesive_area_ratio_percent": 7.232304,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "The bonded boundary B is a circle (centre 790,900; radius 490 px). I fitted it to the top arc (y≈405), left arc (x≈300) and right arc (x≈1280) of the textured inner button. The large outer circle and the smeared resin that extends below the circle toward y≈1520 are left out. I visually compared two reference areas; their grey values were not measured. The residual-resin candidate is the darker, rougher area in the upper left (around x 450–750, y 500–700). The exposed-zirconia candidate is the brighter, smoother, striated area in the centre right (around x 850–1100, y 550–750). The search area S is the darker area: the upper-left wedge, bounded below by the line from (340,770) through (560,800) to (760,670), and the border to the upper right (x≈860, y≈495). S also includes the dark band along the top and right edge, which runs down to y≈1050. S covers 185,971 px. Only pixels in S with grey value ≤114 were counted as C, which is 29% of S. That share includes the line-shaped dark features near (690,500–600) and the dark band along the right edge. No part of the surface inside B is hidden or cropped, so the whole-surface formula was used. No bonded area or load values were provided, so cohesive_area_mm2 is null.",
+    "review_locations": [
+      "Lower part of the bonding boundary (y≈1300–1390): it is hidden under smeared resin, so B there is estimated from the circle fit only",
+      "Border between the dark upper-left area and the bright centre (from x 340, y 770 to x 860, y 495): the edge is gradual",
+      "Narrow strip at the far left between x 300 and 340, y 700–800, inside B: it is darker but was left out of S",
+      "Dark band along the right edge (x 1180–1280, y 700–1050), where dark lines run alongside bright lines",
+      "Line-shaped dark feature near x 680–720, y 480–620, next to a bright line"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"029\",\"cylinder\":\"01\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"029_01.png\",\"analysis_image\":\"029_01/claude-opus-5-5/overlay.png\",\"circle_pixels\":754241,\"visible_pixels\":754241,\"dark_pixels\":54549,\"dark_percent\":7.232304,\"cohesive_area_ratio_percent\":7.232304,\"label\":1,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":null,\"expanded_percent\":null},\"roi_rationale\":\"The bonded boundary B is a circle (centre 790,900; radius 490 px). I fitted it to the top arc (y≈405), left arc (x≈300) and right arc (x≈1280) of the textured inner button. The large outer circle and the smeared resin that extends below the circle toward y≈1520 are left out. I visually compared two reference areas; their grey values were not measured. The residual-resin candidate is the darker, rougher area in the upper left (around x 450–750, y 500–700). The exposed-zirconia candidate is the brighter, smoother, striated area in the centre right (around x 850–1100, y 550–750). The search area S is the darker area: the upper-left wedge, bounded below by the line from (340,770) through (560,800) to (760,670), and the border to the upper right (x≈860, y≈495). S also includes the dark band along the top and right edge, which runs down to y≈1050. S covers 185,971 px. Only pixels in S with grey value ≤114 were counted as C, which is 29% of S. That share includes the line-shaped dark features near (690,500–600) and the dark band along the right edge. No part of the surface inside B is hidden or cropped, so the whole-surface formula was used. No bonded area or load values were provided, so cohesive_area_mm2 is null.\",\"review_locations\":[\"Lower part of the bonding boundary (y≈1300–1390): it is hidden under smeared resin, so B there is estimated from the circle fit only\",\"Border between the dark upper-left area and the bright centre (from x 340, y 770 to x 860, y 495): the edge is gradual\",\"Narrow strip at the far left between x 300 and 340, y 700–800, inside B: it is darker but was left out of S\",\"Dark band along the right edge (x 1180–1280, y 700–1050), where dark lines run alongside bright lines\",\"Line-shaped dark feature near x 680–720, y 480–620, next to a bright line\"]}",
+  "analysis_dir": "results/zero-shot/029_01/claude-opus-5-5",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 790.0,
+          "cy": 900.0,
+          "r": 490.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                540.0,
+                470.0
+              ],
+              [
+                680.0,
+                425.0
+              ],
+              [
+                830.0,
+                410.0
+              ],
+              [
+                900.0,
+                420.0
+              ],
+              [
+                1000.0,
+                450.0
+              ],
+              [
+                1100.0,
+                500.0
+              ],
+              [
+                1180.0,
+                580.0
+              ],
+              [
+                1240.0,
+                680.0
+              ],
+              [
+                1270.0,
+                800.0
+              ],
+              [
+                1280.0,
+                900.0
+              ],
+              [
+                1260.0,
+                1000.0
+              ],
+              [
+                1230.0,
+                1050.0
+              ],
+              [
+                1200.0,
+                1000.0
+              ],
+              [
+                1180.0,
+                850.0
+              ],
+              [
+                1170.0,
+                720.0
+              ],
+              [
+                1120.0,
+                620.0
+              ],
+              [
+                1060.0,
+                560.0
+              ],
+              [
+                950.0,
+                510.0
+              ],
+              [
+                860.0,
+                495.0
+              ],
+              [
+                820.0,
+                580.0
+              ],
+              [
+                800.0,
+                650.0
+              ],
+              [
+                760.0,
+                670.0
+              ],
+              [
+                640.0,
+                760.0
+              ],
+              [
+                560.0,
+                800.0
+              ],
+              [
+                450.0,
+                790.0
+              ],
+              [
+                340.0,
+                770.0
+              ],
+              [
+                370.0,
+                640.0
+              ],
+              [
+                430.0,
+                560.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Circle fitted to the top (y~405), left (x~300) and right (x~1280) arcs of the textured inner button; lower boundary obscured by smeared resin extending toward y~1520."
+      },
+      "result": {
+        "analysis_image": "029_01/claude-opus-5-5/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 754241,
+        "visible_pixels": 754241,
+        "missing_pixels": 0,
+        "search_pixels": 185971,
+        "conflict_pixels": 0,
+        "dark_pixels": 54549,
+        "dark_percent": 7.232304,
+        "cohesive_area_ratio_percent": 7.232304,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

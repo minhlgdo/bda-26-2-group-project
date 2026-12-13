@@ -1,0 +1,276 @@
+{
+  "image": "027_02.png",
+  "model": "mlx-community/Inkling-2-Mini-4bit",
+  "variant": "few-shot",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-12T15:15:10",
+  "elapsed_s": 410.423340207999,
+  "requests": 5,
+  "input_tokens": 109883,
+  "output_tokens": 11266,
+  "result": {
+    "sample": "027",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "027_02.png",
+    "analysis_image": "027_02/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+    "circle_pixels": 1038597,
+    "visible_pixels": 1038597,
+    "dark_pixels": 76168,
+    "dark_percent": 7.33,
+    "cohesive_area_ratio_percent": 7.33,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "The specimen is a single disc with a thin rim outside and a torn inner button edge. In this BSE image the broad left/top smooth region is bright (low residual-resin, exposed zirconia candidates) and carries only sparse speckles, whereas the right-hand crescent ribbon and the speckled bottom rim carry dense fine texture. Reference patches: bright smooth left face vs. dark speckled right crescent (fine black dots). Search area S was limited to those speckled/residual-resin-candidate bands (rotated ellipse over the right crescent plus an ellipse over the bottom rim), excluding the smooth bright left face and the bright striated bands. threshold T=114 (median) applied to all pixels in S; only pixels with uncorrected grey value <=114 count toward C. Nothing is cropped off, so no missing area.",
+    "review_locations": [
+      "Right crescent edge (x~1200-1330, y~650-1150): the dense red jagged ridge at the rim — confirm this is speckled residual resin rather than the torn boundary/debris.",
+      "Bottom rim (x~400-520, y~1150-1260): the dark jagged cluster at the lower-left edge — confirm whether it belongs inside B or at the torn edge.",
+      "Bottom S ellipse right edge (x~1000, y~1200-1330): boundary of the bottom-rim exclusion vs. the bright striated bands — confirm the striated bands are bright zirconia, not residual resin.",
+      "Verify full disc (incl. thin outer rim) is outside B and no rim/edge is cut off the image (bottom-right shell corner ~(1400,1490) must remain outside B)."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"027\",\"cylinder\":\"02\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"027_02.png\",\"analysis_image\":\"027_02/mlx-community_Inkling-2-Mini-4bit/overlay.png\",\"circle_pixels\":1038597,\"visible_pixels\":1038597,\"dark_pixels\":76168,\"dark_percent\":7.33,\"cohesive_area_ratio_percent\":7.33,\"label\":1,\"calculation_method\":\"whole surface measured\",\"threshold_T\":114,\"occlusion_ratio_percent\":null,\"occlusion_location\":null,\"reading_variation\":{\"conservative_percent\":null,\"expanded_percent\":null},\"roi_rationale\":\"The specimen is a single disc with a thin rim outside and a torn inner button edge. In this BSE image the broad left/top smooth region is bright (low residual-resin, exposed zirconia candidates) and carries only sparse speckles, whereas the right-hand crescent ribbon and the speckled bottom rim carry dense fine texture. Reference patches: bright smooth left face vs. dark speckled right crescent (fine black dots). Search area S was limited to those speckled/residual-resin-candidate bands (rotated ellipse over the right crescent plus an ellipse over the bottom rim), excluding the smooth bright left face and the bright striated bands. threshold T=114 (median) applied to all pixels in S; only pixels with uncorrected grey value <=114 count toward C. Nothing is cropped off, so no missing area.\",\"review_locations\":[\"Right crescent edge (x~1200-1330, y~650-1150): the dense red jagged ridge at the rim — confirm this is speckled residual resin rather than the torn boundary/debris.\",\"Bottom rim (x~400-520, y~1150-1260): the dark jagged cluster at the lower-left edge — confirm whether it belongs inside B or at the torn edge.\",\"Bottom S ellipse right edge (x~1000, y~1200-1330): boundary of the bottom-rim exclusion vs. the bright striated bands — confirm the striated bands are bright zirconia, not residual resin.\",\"Verify full disc (incl. thin outer rim) is outside B and no rim/edge is cut off the image (bottom-right shell corner ~(1400,1490) must remain outside B).\"]}",
+  "analysis_dir": "results/few-shot/027_02/mlx-community_Inkling-2-Mini-4bit",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 740.0,
+          "cy": 860.0,
+          "rx": 600.0,
+          "ry": 600.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 960.0,
+            "cy": 880.0,
+            "rx": 360.0,
+            "ry": 430.0,
+            "angle_deg": -20.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "027_02/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1130913,
+        "visible_pixels": 1130913,
+        "missing_pixels": 0,
+        "search_pixels": 485734,
+        "conflict_pixels": 0,
+        "dark_pixels": 56890,
+        "dark_percent": 5.030449,
+        "cohesive_area_ratio_percent": 5.030449,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 755.0,
+          "cy": 815.0,
+          "rx": 575.0,
+          "ry": 575.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 1105.0,
+            "cy": 850.0,
+            "rx": 195.0,
+            "ry": 460.0,
+            "angle_deg": -8.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "027_02/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1038597,
+        "visible_pixels": 1038597,
+        "missing_pixels": 0,
+        "search_pixels": 261549,
+        "conflict_pixels": 0,
+        "dark_pixels": 52513,
+        "dark_percent": 5.056148,
+        "cohesive_area_ratio_percent": 5.056148,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 3,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 755.0,
+          "cy": 815.0,
+          "rx": 575.0,
+          "ry": 575.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 1110.0,
+            "cy": 840.0,
+            "rx": 180.0,
+            "ry": 470.0,
+            "angle_deg": -8.0
+          },
+          {
+            "kind": "ellipse",
+            "cx": 740.0,
+            "cy": 1270.0,
+            "rx": 300.0,
+            "ry": 150.0,
+            "angle_deg": 8.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "027_02/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1038597,
+        "visible_pixels": 1038597,
+        "missing_pixels": 0,
+        "search_pixels": 372434,
+        "conflict_pixels": 0,
+        "dark_pixels": 78865,
+        "dark_percent": 7.593417,
+        "cohesive_area_ratio_percent": 7.593417,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 4,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 755.0,
+          "cy": 815.0,
+          "rx": 575.0,
+          "ry": 575.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 1130.0,
+            "cy": 830.0,
+            "rx": 160.0,
+            "ry": 460.0,
+            "angle_deg": -8.0
+          },
+          {
+            "kind": "ellipse",
+            "cx": 700.0,
+            "cy": 1290.0,
+            "rx": 300.0,
+            "ry": 130.0,
+            "angle_deg": 6.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "027_02/mlx-community_Inkling-2-Mini-4bit/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1038597,
+        "visible_pixels": 1038597,
+        "missing_pixels": 0,
+        "search_pixels": 317911,
+        "conflict_pixels": 0,
+        "dark_pixels": 76168,
+        "dark_percent": 7.33374,
+        "cohesive_area_ratio_percent": 7.33374,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

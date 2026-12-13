@@ -1,0 +1,247 @@
+{
+  "image": "029_01_augmented_rot90.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "few-shot-augmented",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-13T02:56:39",
+  "elapsed_s": 90.8817234170001,
+  "requests": 4,
+  "input_tokens": 84644,
+  "output_tokens": 3444,
+  "result": {
+    "sample": "029",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "029_01_augmented_rot90.png",
+    "analysis_image": "029_01_augmented_rot90/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 916021,
+    "visible_pixels": 916021,
+    "dark_pixels": 39408,
+    "dark_percent": 4.302085,
+    "cohesive_area_ratio_percent": 4.302085,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "The bonded button (inner boundary, outer circle excluded) was fitted as a circle from the visible upper-left, lower-left/central and lower-right arcs of the resin outline. Within B, a bright reference patch on the smooth grey plateau at ~(700, 470) (bright, low-texture, grey ~150-180) represents the resin-covered / flat surface, and dark mottled reference patches along the left rim at ~(600, 750)-(650, 900) (rough, speckled, many pixels well below T) represent the residual-resin/exposed-zirconia mixed zone. The search area S (polygon) therefore covers the crescent-shaped dark speckled band running from the upper rim (~x 820-1150, y 270-400) down the left side to the lower-left (~x 540-820, y 400-1080), where dark linear/band-shaped zones adjacent to bright areas occur, per the criterion. The large uniform grey plateau in the centre-right of the button, which contains only sparse isolated dark dots similar to the excluded right-hand side of reference example 1, was kept out of S. Within S, cohesive-failure pixels C = grey value <= 114 (unoriginal 8-bit PNG), giving N(C) = 39408.",
+    "review_locations": [
+      "Uniform grey central-right plateau (~x 850-1350, y 450-1050): confirm it is smooth resin-covered surface and not exposed zirconia with only sparse contrast",
+      "Isolated dark speck dots scattered inside the plateau (e.g. ~(1050, 620), ~(1140, 700), ~(1130, 950)): borderline whether they belong to a cohesive-failure region",
+      "Dark rim fragments along the bottom edge (~(880, 1220), ~(960, 1235)) and top-right lip (~(1150, 330)-(1250, 350)): debonded/debris areas just outside S",
+      "Boundary between the bright plateau (~x 550-800, y 380-720) and the dark left crescent: placement of the S edge is interpretive"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"029\", \"cylinder\": \"01\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"029_01_augmented_rot90.png\", \"analysis_image\": \"029_01_augmented_rot90/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 916021, \"visible_pixels\": 916021, \"dark_pixels\": 39408, \"dark_percent\": 4.302085, \"cohesive_area_ratio_percent\": 4.302085, \"label\": 1, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": null, \"expanded_percent\": null}, \"roi_rationale\": \"The bonded button (inner boundary, outer circle excluded) was fitted as a circle from the visible upper-left, lower-left/central and lower-right arcs of the resin outline. Within B, a bright reference patch on the smooth grey plateau at ~(700, 470) (bright, low-texture, grey ~150-180) represents the resin-covered / flat surface, and dark mottled reference patches along the left rim at ~(600, 750)-(650, 900) (rough, speckled, many pixels well below T) represent the residual-resin/exposed-zirconia mixed zone. The search area S (polygon) therefore covers the crescent-shaped dark speckled band running from the upper rim (~x 820-1150, y 270-400) down the left side to the lower-left (~x 540-820, y 400-1080), where dark linear/band-shaped zones adjacent to bright areas occur, per the criterion. The large uniform grey plateau in the centre-right of the button, which contains only sparse isolated dark dots similar to the excluded right-hand side of reference example 1, was kept out of S. Within S, cohesive-failure pixels C = grey value <= 114 (unoriginal 8-bit PNG), giving N(C) = 39408.\", \"review_locations\": [\"Uniform grey central-right plateau (~x 850-1350, y 450-1050): confirm it is smooth resin-covered surface and not exposed zirconia with only sparse contrast\", \"Isolated dark speck dots scattered inside the plateau (e.g. ~(1050, 620), ~(1140, 700), ~(1130, 950)): borderline whether they belong to a cohesive-failure region\", \"Dark rim fragments along the bottom edge (~(880, 1220), ~(960, 1235)) and top-right lip (~(1150, 330)-(1250, 350)): debonded/debris areas just outside S\", \"Boundary between the bright plateau (~x 550-800, y 380-720) and the dark left crescent: placement of the S edge is interpretive\"]}",
+  "analysis_dir": "results/few-shot-augmented/029_01_augmented_rot90/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 890.0,
+          "cy": 810.0,
+          "r": 540.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 690.0,
+            "cy": 490.0,
+            "r": 100.0
+          },
+          {
+            "kind": "circle",
+            "cx": 760.0,
+            "cy": 700.0,
+            "r": 120.0
+          },
+          {
+            "kind": "circle",
+            "cx": 610.0,
+            "cy": 820.0,
+            "r": 100.0
+          },
+          {
+            "kind": "circle",
+            "cx": 735.0,
+            "cy": 925.0,
+            "r": 115.0
+          },
+          {
+            "kind": "circle",
+            "cx": 870.0,
+            "cy": 1005.0,
+            "r": 105.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Full boundary fitted from the visible upper-left arc (x~430–790, y~310–900), lower-left/central arc (x~800–1010, y~1190–1330), and lower-right arc (x~1050–1430, y~1000–1250). The right arc is blurred by a resin sheet but its trace is continuous. No part of B reaches the image edge."
+      },
+      "result": {
+        "analysis_image": "029_01_augmented_rot90/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 916021,
+        "visible_pixels": 916021,
+        "missing_pixels": 0,
+        "search_pixels": 170228,
+        "conflict_pixels": 0,
+        "dark_pixels": 24379,
+        "dark_percent": 2.661402,
+        "cohesive_area_ratio_percent": 2.661402,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 890.0,
+          "cy": 810.0,
+          "r": 540.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                600.0,
+                550.0
+              ],
+              [
+                640.0,
+                430.0
+              ],
+              [
+                720.0,
+                330.0
+              ],
+              [
+                820.0,
+                270.0
+              ],
+              [
+                950.0,
+                265.0
+              ],
+              [
+                1080.0,
+                300.0
+              ],
+              [
+                1150.0,
+                380.0
+              ],
+              [
+                1120.0,
+                480.0
+              ],
+              [
+                980.0,
+                560.0
+              ],
+              [
+                860.0,
+                590.0
+              ],
+              [
+                800.0,
+                640.0
+              ],
+              [
+                820.0,
+                760.0
+              ],
+              [
+                790.0,
+                900.0
+              ],
+              [
+                760.0,
+                1010.0
+              ],
+              [
+                700.0,
+                1080.0
+              ],
+              [
+                620.0,
+                1040.0
+              ],
+              [
+                560.0,
+                950.0
+              ],
+              [
+                540.0,
+                800.0
+              ],
+              [
+                550.0,
+                660.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Full boundary fitted from the visible upper-left arc (x~430-790, y~310-900), lower-left/central arc (x~800-1010, y~1190-1330), and lower-right arc (x~1050-1430, y~1000-1250). The right arc is blurred by a resin sheet but its trace is continuous. No part of B reaches the image edge."
+      },
+      "result": {
+        "analysis_image": "029_01_augmented_rot90/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 916021,
+        "visible_pixels": 916021,
+        "missing_pixels": 0,
+        "search_pixels": 242737,
+        "conflict_pixels": 0,
+        "dark_pixels": 39408,
+        "dark_percent": 4.302085,
+        "cohesive_area_ratio_percent": 4.302085,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

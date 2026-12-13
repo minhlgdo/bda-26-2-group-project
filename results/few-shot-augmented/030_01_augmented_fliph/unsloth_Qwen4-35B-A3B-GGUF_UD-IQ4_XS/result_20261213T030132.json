@@ -1,0 +1,100 @@
+{
+  "image": "030_01_augmented_fliph.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "few-shot-augmented",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-13T03:01:32",
+  "elapsed_s": 108.88128579099975,
+  "requests": 3,
+  "input_tokens": 62130,
+  "output_tokens": 5085,
+  "result": {
+    "sample": "030",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "030_01_augmented_fliph.png",
+    "analysis_image": "030_01_augmented_fliph/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1002833,
+    "visible_pixels": 1002833,
+    "dark_pixels": 50173,
+    "dark_percent": 5.003126,
+    "cohesive_area_ratio_percent": 5.003126,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "B was fitted as a circle to the dark inner boundary arcs: the dark edge band along the top (approx. x 450-900, y 350-390), the right-side edge (approx. x 1230-1260, y 700-1050), the jagged lower-right edge (approx. x 1150-1250, y 1050-1450) and the lower-left edge segments (approx. x 60-250, y 1150-1400); the large outer circle (top arc near y 230) was excluded. The whole bonded surface shows a striated residual-resin texture with scattered dark features, so S was taken as the full inner disc (r = 550 px, 15 px inside B) and thresholded at T = 114. The mottled darker band at the upper right (approx. x 950-1230, y 480-780) was kept inside S because its morphology (mottled resin with dark linear features) matches resin candidates rather than smooth bright zirconia.",
+    "review_locations": [
+      "Upper mottled boundary band, approx. x 400-900, y 350-460 (dark crack and mottled texture at the button edge)",
+      "Upper-right mottled darker band, approx. x 950-1230, y 480-780 (resin fragments vs exposed substrate)",
+      "Lower-right jagged dark edge, approx. x 1150-1250, y 1050-1450 (boundary fit quality)",
+      "Fitted-circle top at y ~ 325 runs slightly above the visible dark boundary arc near x 450-900; a thin non-button strip may be included in B"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"030\", \"cylinder\": \"01\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"030_01_augmented_fliph.png\", \"analysis_image\": \"030_01_augmented_fliph/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 1002833, \"visible_pixels\": 1002833, \"dark_pixels\": 50173, \"dark_percent\": 5.003126, \"cohesive_area_ratio_percent\": 5.003126, \"label\": 1, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": null, \"expanded_percent\": null}, \"roi_rationale\": \"B was fitted as a circle to the dark inner boundary arcs: the dark edge band along the top (approx. x 450-900, y 350-390), the right-side edge (approx. x 1230-1260, y 700-1050), the jagged lower-right edge (approx. x 1150-1250, y 1050-1450) and the lower-left edge segments (approx. x 60-250, y 1150-1400); the large outer circle (top arc near y 230) was excluded. The whole bonded surface shows a striated residual-resin texture with scattered dark features, so S was taken as the full inner disc (r = 550 px, 15 px inside B) and thresholded at T = 114. The mottled darker band at the upper right (approx. x 950-1230, y 480-780) was kept inside S because its morphology (mottled resin with dark linear features) matches resin candidates rather than smooth bright zirconia.\", \"review_locations\": [\"Upper mottled boundary band, approx. x 400-900, y 350-460 (dark crack and mottled texture at the button edge)\", \"Upper-right mottled darker band, approx. x 950-1230, y 480-780 (resin fragments vs exposed substrate)\", \"Lower-right jagged dark edge, approx. x 1150-1250, y 1050-1450 (boundary fit quality)\", \"Fitted-circle top at y ~ 325 runs slightly above the visible dark boundary arc near x 450-900; a thin non-button strip may be included in B\"]}",
+  "analysis_dir": "results/few-shot-augmented/030_01_augmented_fliph/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 710.0,
+          "cy": 890.0,
+          "r": 565.0
+        },
+        "search_area": [
+          {
+            "kind": "circle",
+            "cx": 710.0,
+            "cy": 890.0,
+            "r": 550.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Fitted circle using the dark inner boundary arc along the top (approx. x 450-900, y 350-390), the right-side edge (approx. x 1230-1260, y 700-1050), the lower-right jagged dark edge (approx. x 1150-1250, y 1050-1450) and the lower-left boundary segments (approx. x 60-250, y 1150-1400). The large outer circle (top arc near y 230) was excluded."
+      },
+      "result": {
+        "analysis_image": "030_01_augmented_fliph/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1002833,
+        "visible_pixels": 1002833,
+        "missing_pixels": 0,
+        "search_pixels": 950257,
+        "conflict_pixels": 0,
+        "dark_pixels": 50173,
+        "dark_percent": 5.003126,
+        "cohesive_area_ratio_percent": 5.003126,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

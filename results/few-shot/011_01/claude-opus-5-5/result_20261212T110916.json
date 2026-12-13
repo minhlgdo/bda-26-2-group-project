@@ -1,0 +1,139 @@
+{
+  "image": "011_01.png",
+  "model": "claude-opus-5-5",
+  "variant": "few-shot",
+  "example_images": [
+    "007_01.png",
+    "012_01.png",
+    "014_02.png"
+  ],
+  "started_at": "2026-12-12T11:09:16",
+  "elapsed_s": 54.8092455839942,
+  "requests": 2,
+  "input_tokens": 52111,
+  "output_tokens": 1702,
+  "result": {
+    "sample": "011",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "011_01.png",
+    "analysis_image": "011_01/claude-opus-5-5/overlay.png",
+    "circle_pixels": 967597,
+    "visible_pixels": 930925,
+    "dark_pixels": 62262,
+    "dark_percent": 6.688186,
+    "cohesive_area_ratio_percent": 6.688186,
+    "label": 1,
+    "calculation_method": "estimated from visible-area ratio",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": 3.790008,
+    "occlusion_location": "Right edge of the bonded circle (x > 1536, y about 480–1100). The center crop cut it off.",
+    "reading_variation": {
+      "conservative_percent": null,
+      "expanded_percent": null
+    },
+    "roi_rationale": "B is a circle with centre (1070, 790) and radius 555 px. It was fitted to the visible inner bonding arcs: the upper arc (x about 880–1500, y about 220–480) and the lower-right arc (x about 1180–1500, y about 1100–1340). The outer resin flash outline was left out. The residual-resin reference patch is the upper-right textured area with dense dark elongated pits, around (1000–1150, 300–500); its local dark pixels are well below 114. The exposed-zirconia reference patch is the bright, uniform fine-grained surface in the lower-left and centre of B, around (700–900, 900–1100); it reads about 150–190 grey. So S is the band-shaped textured region running from the top arc down to the lower-right edge, bounded on its lower-left side by where the texture changes. The threshold T = 114 was applied unchanged.",
+    "review_locations": [
+      "Lower-left edge of S, along the diagonal from about (700, 450) to (1350, 1150). Here the texture fades into the bright surface, so the edge of S is uncertain.",
+      "Upper-right rim near (1340–1500, 320–480). Linear dark areas next to bright lines lie along the boundary arc.",
+      "Two long straight linear features near (1190–1260, 260–490). These are dark lines next to bright lines, and they were counted under the same threshold.",
+      "Fitted boundary on the left side (x about 515). No clear inner arc is visible there, so the size of B depends on the fit."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\":\"011\",\"cylinder\":\"01\",\"diameter_mm\":null,\"maximum_load_N\":null,\"bonded_area_mm2\":null,\"SBS_MPa\":null,\"cohesive_area_mm2\":null,\"SEM_image\":\"011_01.png\",\"analysis_image\":\"011_01/claude-opus-5-5/overlay.png\",\"circle_pixels\":967597,\"visible_pixels\":930925,\"dark_pixels\":62262,\"dark_percent\":6.688186,\"cohesive_area_ratio_percent\":6.688186,\"label\":1,\"calculation_method\":\"estimated from visible-area ratio\",\"threshold_T\":114,\"occlusion_ratio_percent\":3.790008,\"occlusion_location\":\"Right edge of the bonded circle (x > 1536, y about 480–1100). The center crop cut it off.\",\"reading_variation\":{\"conservative_percent\":null,\"expanded_percent\":null},\"roi_rationale\":\"B is a circle with centre (1070, 790) and radius 555 px. It was fitted to the visible inner bonding arcs: the upper arc (x about 880–1500, y about 220–480) and the lower-right arc (x about 1180–1500, y about 1100–1340). The outer resin flash outline was left out. The residual-resin reference patch is the upper-right textured area with dense dark elongated pits, around (1000–1150, 300–500); its local dark pixels are well below 114. The exposed-zirconia reference patch is the bright, uniform fine-grained surface in the lower-left and centre of B, around (700–900, 900–1100); it reads about 150–190 grey. So S is the band-shaped textured region running from the top arc down to the lower-right edge, bounded on its lower-left side by where the texture changes. The threshold T = 114 was applied unchanged.\",\"review_locations\":[\"Lower-left edge of S, along the diagonal from about (700, 450) to (1350, 1150). Here the texture fades into the bright surface, so the edge of S is uncertain.\",\"Upper-right rim near (1340–1500, 320–480). Linear dark areas next to bright lines lie along the boundary arc.\",\"Two long straight linear features near (1190–1260, 260–490). These are dark lines next to bright lines, and they were counted under the same threshold.\",\"Fitted boundary on the left side (x about 515). No clear inner arc is visible there, so the size of B depends on the fit.\"]}",
+  "analysis_dir": "results/few-shot/011_01/claude-opus-5-5",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 1070.0,
+          "cy": 790.0,
+          "r": 555.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                720.0,
+                300.0
+              ],
+              [
+                900.0,
+                232.0
+              ],
+              [
+                1340.0,
+                315.0
+              ],
+              [
+                1536.0,
+                500.0
+              ],
+              [
+                1536.0,
+                1150.0
+              ],
+              [
+                1400.0,
+                1200.0
+              ],
+              [
+                1250.0,
+                1000.0
+              ],
+              [
+                1050.0,
+                800.0
+              ],
+              [
+                850.0,
+                650.0
+              ],
+              [
+                700.0,
+                450.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": "Circle fitted to the visible upper inner arc (x≈880–1500, y≈220–480) and the lower-right inner arc (x≈1180–1500, y≈1100–1340); the right part runs past the image edge at x=1536."
+      },
+      "result": {
+        "analysis_image": "011_01/claude-opus-5-5/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 967597,
+        "visible_pixels": 930925,
+        "missing_pixels": 36672,
+        "search_pixels": 467272,
+        "conflict_pixels": 0,
+        "dark_pixels": 62262,
+        "dark_percent": 6.688186,
+        "cohesive_area_ratio_percent": 6.688186,
+        "label": 1,
+        "calculation_method": "estimated from visible-area ratio",
+        "occlusion_ratio_percent": 3.790008,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,488 @@
+{
+  "image": "035_02_no pt.png",
+  "model": "gpt-6.2-sol",
+  "variant": "zero-shot",
+  "example_images": [],
+  "started_at": "2026-12-12T01:18:43",
+  "elapsed_s": 35.29317408299539,
+  "requests": 2,
+  "input_tokens": 17534,
+  "output_tokens": 1089,
+  "result": {
+    "sample": "035",
+    "cylinder": "02",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "035_02_no pt.png",
+    "analysis_image": "035_02_no pt/gpt-6.2-sol/overlay.png",
+    "circle_pixels": 380413,
+    "visible_pixels": 380413,
+    "dark_pixels": 78994,
+    "dark_percent": 20.765326,
+    "cohesive_area_ratio_percent": 20.765326,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": 20.50298,
+      "expanded_percent": 22.986333
+    },
+    "roi_rationale": "The filename indicates no Pt coating, so the original PNG contrast was used without correction. A reference patch near (670, 490) in the relatively smooth upper cap was predominantly at or below grey level 114. A patch near (780, 800) in the granular interior was predominantly above 114, with scattered dark speckles. The representative search area follows the contiguous upper cap and excludes the bright granular interior rather than counting its isolated dark pixels. The fully visible inner boundary was fit along the upper and side arcs and the inner edge of the lower peripheral band, excluding the large outer circle.",
+    "review_locations": [
+      "Upper-left cap transition, approximately x=455–585, y=628–839: narrow dark strip adjacent to a brighter linear feature.",
+      "Upper-right cap transition, approximately x=961–1115, y=528–688: irregular dark band adjoining the bright granular interior.",
+      "Lower and right inner perimeter: check the narrow dark segments near the fitted boundary, especially around (800, 1078) and (1100, 880), against the peripheral band outside the bond."
+    ]
+  },
+  "error": null,
+  "raw_text": "{\n  \"sample\": \"035\",\n  \"cylinder\": \"02\",\n  \"diameter_mm\": null,\n  \"maximum_load_N\": null,\n  \"bonded_area_mm2\": null,\n  \"SBS_MPa\": null,\n  \"cohesive_area_mm2\": null,\n  \"SEM_image\": \"035_02_no pt.png\",\n  \"analysis_image\": \"035_02_no pt/gpt-6.2-sol/overlay.png\",\n  \"circle_pixels\": 380413,\n  \"visible_pixels\": 380413,\n  \"dark_pixels\": 78994,\n  \"dark_percent\": 20.765326,\n  \"cohesive_area_ratio_percent\": 20.765326,\n  \"label\": 1,\n  \"calculation_method\": \"whole surface measured\",\n  \"threshold_T\": 114,\n  \"occlusion_ratio_percent\": null,\n  \"occlusion_location\": null,\n  \"reading_variation\": {\n    \"conservative_percent\": 20.50298,\n    \"expanded_percent\": 22.986333\n  },\n  \"roi_rationale\": \"The filename indicates no Pt coating, so the original PNG contrast was used without correction. A reference patch near (670, 490) in the relatively smooth upper cap was predominantly at or below grey level 114. A patch near (780, 800) in the granular interior was predominantly above 114, with scattered dark speckles. The representative search area follows the contiguous upper cap and excludes the bright granular interior rather than counting its isolated dark pixels. The fully visible inner boundary was fit along the upper and side arcs and the inner edge of the lower peripheral band, excluding the large outer circle.\",\n  \"review_locations\": [\n    \"Upper-left cap transition, approximately x=455–585, y=628–839: narrow dark strip adjacent to a brighter linear feature.\",\n    \"Upper-right cap transition, approximately x=961–1115, y=528–688: irregular dark band adjoining the bright granular interior.\",\n    \"Lower and right inner perimeter: check the narrow dark segments near the fitted boundary, especially around (800, 1078) and (1100, 880), against the peripheral band outside the bond.\"\n  ]\n}",
+  "analysis_dir": "results/zero-shot/035_02_no pt/gpt-6.2-sol",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 791.0,
+          "cy": 734.0,
+          "rx": 346.0,
+          "ry": 350.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                433.0,
+                811.0
+              ],
+              [
+                430.0,
+                661.0
+              ],
+              [
+                448.0,
+                537.0
+              ],
+              [
+                520.0,
+                445.0
+              ],
+              [
+                633.0,
+                380.0
+              ],
+              [
+                790.0,
+                368.0
+              ],
+              [
+                910.0,
+                388.0
+              ],
+              [
+                1017.0,
+                438.0
+              ],
+              [
+                1100.0,
+                517.0
+              ],
+              [
+                1142.0,
+                621.0
+              ],
+              [
+                1138.0,
+                678.0
+              ],
+              [
+                1111.0,
+                671.0
+              ],
+              [
+                1088.0,
+                659.0
+              ],
+              [
+                1062.0,
+                641.0
+              ],
+              [
+                1038.0,
+                620.0
+              ],
+              [
+                1012.0,
+                595.0
+              ],
+              [
+                990.0,
+                562.0
+              ],
+              [
+                971.0,
+                530.0
+              ],
+              [
+                949.0,
+                494.0
+              ],
+              [
+                924.0,
+                463.0
+              ],
+              [
+                895.0,
+                438.0
+              ],
+              [
+                868.0,
+                422.0
+              ],
+              [
+                845.0,
+                415.0
+              ],
+              [
+                833.0,
+                419.0
+              ],
+              [
+                828.0,
+                439.0
+              ],
+              [
+                824.0,
+                457.0
+              ],
+              [
+                812.0,
+                476.0
+              ],
+              [
+                791.0,
+                496.0
+              ],
+              [
+                763.0,
+                512.0
+              ],
+              [
+                730.0,
+                527.0
+              ],
+              [
+                695.0,
+                544.0
+              ],
+              [
+                656.0,
+                565.0
+              ],
+              [
+                621.0,
+                589.0
+              ],
+              [
+                587.0,
+                619.0
+              ],
+              [
+                561.0,
+                647.0
+              ],
+              [
+                538.0,
+                677.0
+              ],
+              [
+                517.0,
+                713.0
+              ],
+              [
+                499.0,
+                752.0
+              ],
+              [
+                482.0,
+                792.0
+              ],
+              [
+                466.0,
+                820.0
+              ],
+              [
+                448.0,
+                824.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                455.0,
+                817.0
+              ],
+              [
+                474.0,
+                790.0
+              ],
+              [
+                494.0,
+                750.0
+              ],
+              [
+                515.0,
+                708.0
+              ],
+              [
+                539.0,
+                674.0
+              ],
+              [
+                566.0,
+                647.0
+              ],
+              [
+                585.0,
+                628.0
+              ],
+              [
+                576.0,
+                650.0
+              ],
+              [
+                553.0,
+                681.0
+              ],
+              [
+                535.0,
+                715.0
+              ],
+              [
+                518.0,
+                753.0
+              ],
+              [
+                499.0,
+                787.0
+              ],
+              [
+                479.0,
+                822.0
+              ],
+              [
+                466.0,
+                839.0
+              ]
+            ]
+          },
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                971.0,
+                528.0
+              ],
+              [
+                991.0,
+                558.0
+              ],
+              [
+                1013.0,
+                595.0
+              ],
+              [
+                1040.0,
+                622.0
+              ],
+              [
+                1065.0,
+                643.0
+              ],
+              [
+                1089.0,
+                659.0
+              ],
+              [
+                1115.0,
+                674.0
+              ],
+              [
+                1097.0,
+                688.0
+              ],
+              [
+                1065.0,
+                674.0
+              ],
+              [
+                1036.0,
+                661.0
+              ],
+              [
+                1007.0,
+                644.0
+              ],
+              [
+                987.0,
+                615.0
+              ],
+              [
+                973.0,
+                580.0
+              ],
+              [
+                961.0,
+                553.0
+              ]
+            ]
+          },
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                430.0,
+                832.0
+              ],
+              [
+                464.0,
+                855.0
+              ],
+              [
+                482.0,
+                926.0
+              ],
+              [
+                529.0,
+                983.0
+              ],
+              [
+                589.0,
+                1027.0
+              ],
+              [
+                659.0,
+                1056.0
+              ],
+              [
+                729.0,
+                1072.0
+              ],
+              [
+                807.0,
+                1078.0
+              ],
+              [
+                884.0,
+                1067.0
+              ],
+              [
+                940.0,
+                1048.0
+              ],
+              [
+                996.0,
+                1011.0
+              ],
+              [
+                1048.0,
+                958.0
+              ],
+              [
+                1092.0,
+                895.0
+              ],
+              [
+                1122.0,
+                827.0
+              ],
+              [
+                1130.0,
+                764.0
+              ],
+              [
+                1148.0,
+                756.0
+              ],
+              [
+                1153.0,
+                867.0
+              ],
+              [
+                1083.0,
+                989.0
+              ],
+              [
+                1012.0,
+                1057.0
+              ],
+              [
+                927.0,
+                1100.0
+              ],
+              [
+                805.0,
+                1121.0
+              ],
+              [
+                686.0,
+                1102.0
+              ],
+              [
+                574.0,
+                1072.0
+              ],
+              [
+                493.0,
+                1012.0
+              ],
+              [
+                448.0,
+                932.0
+              ]
+            ]
+          }
+        ],
+        "boundary_note": "Fully visible. Inner interface traced using the upper arc along the smooth dark cap, side arcs and lower arc at the inner edge of the peripheral band; the band’s outer edge and the large substrate circle are not the bonded boundary."
+      },
+      "result": {
+        "analysis_image": "035_02_no pt/gpt-6.2-sol/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 380413,
+        "visible_pixels": 380413,
+        "missing_pixels": 0,
+        "search_pixels": 83484,
+        "conflict_pixels": 14441,
+        "dark_pixels": 78994,
+        "dark_percent": 20.765326,
+        "cohesive_area_ratio_percent": 20.765326,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 20.50298,
+          "expanded_percent": 22.986333
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

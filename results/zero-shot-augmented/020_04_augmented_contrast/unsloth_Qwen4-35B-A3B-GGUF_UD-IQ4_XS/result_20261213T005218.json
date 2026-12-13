@@ -1,0 +1,107 @@
+{
+  "image": "020_04_augmented_contrast.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "zero-shot-augmented",
+  "example_images": [],
+  "started_at": "2026-12-13T00:52:18",
+  "elapsed_s": 70.03816229200038,
+  "requests": 2,
+  "input_tokens": 17690,
+  "output_tokens": 2801,
+  "result": {
+    "sample": "020",
+    "cylinder": "04",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "020_04_augmented_contrast.png",
+    "analysis_image": "020_04_augmented_contrast/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1130913,
+    "visible_pixels": 1130913,
+    "dark_pixels": 97228,
+    "dark_percent": 8.597301,
+    "cohesive_area_ratio_percent": 8.597301,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": 6.664438,
+      "expanded_percent": 8.798643
+    },
+    "roi_rationale": "The whole inner resin-button surface is visible, so B was fitted as a circle to the left, right, top and bottom arcs of the button edge (large surrounding background and the outer bright ring excluded). Reference reading: the smooth central-lower and right portions of the button are uniformly bright (mean grey well above T), consistent with exposed zirconia / bright fracture surface, whereas the broad upper band (approx. x 380-1180, y 280-660) is a mottled dark region with linear and flake-shaped dark debris (grey values mostly below T=114), consistent with residual resin from cohesive failure. The search area S was therefore set to an ellipse covering this dark upper band; within S all pixels with original grey value <= 114 were counted as cohesive failure (red). The remaining bright mottled surface below the band was left outside S because its brightness distribution is dominated by values above T and shows no resin-like dark banding. The lower fringe of the dark band, where it grades gradually into the bright surface, was treated as a conflicting region: excluding it gives the conservative ratio, including it (only pixels meeting T) gives the expanded ratio.",
+    "review_locations": [
+      "Fringe of the dark cohesive band at approx. x 560-1140, y 540-680 where the dark region blends into the brighter central surface (conflicting region, orange outline)",
+      "Upper-right part of search ellipse (approx. x 1050-1200, y 300-450) where the boundary between residual resin and bright background/debris is ambiguous",
+      "Bright flake-like debris at approx. (1200-1350, 500-700) at the right edge of the button, outside S; confirm it is detached debris and not in-contact residual resin",
+      "Dark speckle patches scattered in the central-lower button (approx. (600-900, 750-950)) excluded from S; confirm they are shadows/pores rather than thin residual resin"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"020\", \"cylinder\": \"04\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"020_04_augmented_contrast.png\", \"analysis_image\": \"020_04_augmented_contrast/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 1130913, \"visible_pixels\": 1130913, \"dark_pixels\": 97228, \"dark_percent\": 8.597301, \"cohesive_area_ratio_percent\": 8.597301, \"label\": 1, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": 6.664438, \"expanded_percent\": 8.798643}, \"roi_rationale\": \"The whole inner resin-button surface is visible, so B was fitted as a circle to the left, right, top and bottom arcs of the button edge (large surrounding background and the outer bright ring excluded). Reference reading: the smooth central-lower and right portions of the button are uniformly bright (mean grey well above T), consistent with exposed zirconia / bright fracture surface, whereas the broad upper band (approx. x 380-1180, y 280-660) is a mottled dark region with linear and flake-shaped dark debris (grey values mostly below T=114), consistent with residual resin from cohesive failure. The search area S was therefore set to an ellipse covering this dark upper band; within S all pixels with original grey value <= 114 were counted as cohesive failure (red). The remaining bright mottled surface below the band was left outside S because its brightness distribution is dominated by values above T and shows no resin-like dark banding. The lower fringe of the dark band, where it grades gradually into the bright surface, was treated as a conflicting region: excluding it gives the conservative ratio, including it (only pixels meeting T) gives the expanded ratio.\", \"review_locations\": [\"Fringe of the dark cohesive band at approx. x 560-1140, y 540-680 where the dark region blends into the brighter central surface (conflicting region, orange outline)\", \"Upper-right part of search ellipse (approx. x 1050-1200, y 300-450) where the boundary between residual resin and bright background/debris is ambiguous\", \"Bright flake-like debris at approx. (1200-1350, 500-700) at the right edge of the button, outside S; confirm it is detached debris and not in-contact residual resin\", \"Dark speckle patches scattered in the central-lower button (approx. (600-900, 750-950)) excluded from S; confirm they are shadows/pores rather than thin residual resin\"]}",
+  "analysis_dir": "results/zero-shot-augmented/020_04_augmented_contrast/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "circle",
+          "cx": 825.0,
+          "cy": 870.0,
+          "r": 600.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 780.0,
+            "cy": 470.0,
+            "rx": 420.0,
+            "ry": 200.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "ellipse",
+            "cx": 850.0,
+            "cy": 610.0,
+            "rx": 290.0,
+            "ry": 75.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "boundary_note": "Full inner resin-button boundary visible; circle fitted to left, right, top and bottom arcs of the button edge."
+      },
+      "result": {
+        "analysis_image": "020_04_augmented_contrast/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1130913,
+        "visible_pixels": 1130913,
+        "missing_pixels": 0,
+        "search_pixels": 250687,
+        "conflict_pixels": 68307,
+        "dark_pixels": 97228,
+        "dark_percent": 8.597301,
+        "cohesive_area_ratio_percent": 8.597301,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 6.664438,
+          "expanded_percent": 8.798643
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

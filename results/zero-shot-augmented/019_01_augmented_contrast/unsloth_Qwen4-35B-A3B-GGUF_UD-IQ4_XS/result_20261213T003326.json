@@ -1,0 +1,214 @@
+{
+  "image": "019_01_augmented_contrast.png",
+  "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-IQ4_XS",
+  "variant": "zero-shot-augmented",
+  "example_images": [],
+  "started_at": "2026-12-13T00:33:26",
+  "elapsed_s": 139.6213742079999,
+  "requests": 4,
+  "input_tokens": 44986,
+  "output_tokens": 6439,
+  "result": {
+    "sample": "019",
+    "cylinder": "01",
+    "diameter_mm": null,
+    "maximum_load_N": null,
+    "bonded_area_mm2": null,
+    "SBS_MPa": null,
+    "cohesive_area_mm2": null,
+    "SEM_image": "019_01_augmented_contrast.png",
+    "analysis_image": "019_01_augmented_contrast/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+    "circle_pixels": 1087959,
+    "visible_pixels": 1087959,
+    "dark_pixels": 93571,
+    "dark_percent": 8.6006,
+    "cohesive_area_ratio_percent": 8.6006,
+    "label": 1,
+    "calculation_method": "whole surface measured",
+    "threshold_T": 114,
+    "occlusion_ratio_percent": null,
+    "occlusion_location": null,
+    "reading_variation": {
+      "conservative_percent": 7.9458,
+      "expanded_percent": 8.6006
+    },
+    "roi_rationale": "The bonded button is the large inner disc; its full perimeter is visible, so an ellipse (cx=780, cy=900, rx=585, ry=592) was fitted to the observed rim and used as B. Within B, the upper half of the surface shows a darker, speckled, streak-textured zone (grey values mostly below the bright lower half) interpreted as residual-resin candidates, while the lower half is uniformly bright with only sparse fine specks and was read as exposed zirconia / non-resin surface. Reference patches: the bright lower-half background (uniform light grey, exposed-zirconia candidate) and the dark speckled upper zone (darker mottled grey with black linear streaks, residual-resin candidate). The search area S was therefore set to the polygon enclosing the entire dark speckled zone (x≈320–1230, y≈320–840), including its rightward extension toward the rim; threshold T=114 was applied inside S. The whole bonded surface is visible, so the whole-surface formula was used.",
+    "review_locations": [
+      "Bright wedge with radiating dark streaks at the centre of the dark zone (approx. x 760–970, y 545–675): predominantly bright (zirconia-like) but contains dark streaks; treated as a conflicting region (conservative 7.95% vs expanded 8.60%)",
+      "Transition band along the lower edge of the dark speckled zone (approx. y 780–860) where the resin-candidate texture fades into the bright surface",
+      "Right-side dark speckles approaching the rim (approx. x 1150–1300, y 450–700) just outside the fitted boundary ellipse",
+      "Lower-left jagged extension of the button (approx. x 250–450, y 1100–1350) where the fitted ellipse cuts slightly inside the visible specimen"
+    ]
+  },
+  "error": null,
+  "raw_text": "{\"sample\": \"019\", \"cylinder\": \"01\", \"diameter_mm\": null, \"maximum_load_N\": null, \"bonded_area_mm2\": null, \"SBS_MPa\": null, \"cohesive_area_mm2\": null, \"SEM_image\": \"019_01_augmented_contrast.png\", \"analysis_image\": \"019_01_augmented_contrast/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png\", \"circle_pixels\": 1087959, \"visible_pixels\": 1087959, \"dark_pixels\": 93571, \"dark_percent\": 8.6006, \"cohesive_area_ratio_percent\": 8.6006, \"label\": 1, \"calculation_method\": \"whole surface measured\", \"threshold_T\": 114, \"occlusion_ratio_percent\": null, \"occlusion_location\": null, \"reading_variation\": {\"conservative_percent\": 7.9458, \"expanded_percent\": 8.6006}, \"roi_rationale\": \"The bonded button is the large inner disc; its full perimeter is visible, so an ellipse (cx=780, cy=900, rx=585, ry=592) was fitted to the observed rim and used as B. Within B, the upper half of the surface shows a darker, speckled, streak-textured zone (grey values mostly below the bright lower half) interpreted as residual-resin candidates, while the lower half is uniformly bright with only sparse fine specks and was read as exposed zirconia / non-resin surface. Reference patches: the bright lower-half background (uniform light grey, exposed-zirconia candidate) and the dark speckled upper zone (darker mottled grey with black linear streaks, residual-resin candidate). The search area S was therefore set to the polygon enclosing the entire dark speckled zone (x≈320–1230, y≈320–840), including its rightward extension toward the rim; threshold T=114 was applied inside S. The whole bonded surface is visible, so the whole-surface formula was used.\", \"review_locations\": [\"Bright wedge with radiating dark streaks at the centre of the dark zone (approx. x 760–970, y 545–675): predominantly bright (zirconia-like) but contains dark streaks; treated as a conflicting region (conservative 7.95% vs expanded 8.60%)\", \"Transition band along the lower edge of the dark speckled zone (approx. y 780–860) where the resin-candidate texture fades into the bright surface\", \"Right-side dark speckles approaching the rim (approx. x 1150–1300, y 450–700) just outside the fitted boundary ellipse\", \"Lower-left jagged extension of the button (approx. x 250–450, y 1100–1350) where the fitted ellipse cuts slightly inside the visible specimen\"]}",
+  "analysis_dir": "results/zero-shot-augmented/019_01_augmented_contrast/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS",
+  "analysis_calls": [
+    {
+      "call": 1,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 780.0,
+          "cy": 900.0,
+          "rx": 585.0,
+          "ry": 592.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "ellipse",
+            "cx": 750.0,
+            "cy": 530.0,
+            "rx": 490.0,
+            "ry": 280.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "conflict_regions": [],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "019_01_augmented_contrast/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1087959,
+        "visible_pixels": 1087959,
+        "missing_pixels": 0,
+        "search_pixels": 354387,
+        "conflict_pixels": 0,
+        "dark_pixels": 93317,
+        "dark_percent": 8.577253,
+        "cohesive_area_ratio_percent": 8.577253,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": null,
+          "expanded_percent": null
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    },
+    {
+      "call": 2,
+      "args": {
+        "bonded_boundary": {
+          "kind": "ellipse",
+          "cx": 780.0,
+          "cy": 900.0,
+          "rx": 585.0,
+          "ry": 592.0,
+          "angle_deg": 0.0
+        },
+        "search_area": [
+          {
+            "kind": "polygon",
+            "points": [
+              [
+                320.0,
+                580.0
+              ],
+              [
+                380.0,
+                440.0
+              ],
+              [
+                460.0,
+                390.0
+              ],
+              [
+                600.0,
+                340.0
+              ],
+              [
+                780.0,
+                320.0
+              ],
+              [
+                940.0,
+                335.0
+              ],
+              [
+                1020.0,
+                380.0
+              ],
+              [
+                1180.0,
+                470.0
+              ],
+              [
+                1230.0,
+                600.0
+              ],
+              [
+                1170.0,
+                720.0
+              ],
+              [
+                950.0,
+                820.0
+              ],
+              [
+                680.0,
+                840.0
+              ],
+              [
+                450.0,
+                770.0
+              ],
+              [
+                340.0,
+                670.0
+              ]
+            ]
+          }
+        ],
+        "conflict_regions": [
+          {
+            "kind": "ellipse",
+            "cx": 865.0,
+            "cy": 610.0,
+            "rx": 105.0,
+            "ry": 65.0,
+            "angle_deg": 0.0
+          }
+        ],
+        "boundary_note": null
+      },
+      "result": {
+        "analysis_image": "019_01_augmented_contrast/unsloth_Qwen4-35B-A3B-GGUF_UD-IQ4_XS/overlay.png",
+        "threshold_T": 114,
+        "circle_pixels": 1087959,
+        "visible_pixels": 1087959,
+        "missing_pixels": 0,
+        "search_pixels": 358066,
+        "conflict_pixels": 21425,
+        "dark_pixels": 93571,
+        "dark_percent": 8.6006,
+        "cohesive_area_ratio_percent": 8.6006,
+        "label": 1,
+        "calculation_method": "whole surface measured",
+        "occlusion_ratio_percent": null,
+        "reading_variation": {
+          "conservative_percent": 7.945796,
+          "expanded_percent": 8.6006
+        },
+        "verified": true,
+        "checks": {
+          "C_in_S": true,
+          "S_in_V": true,
+          "V_in_B": true,
+          "C_all_dark": true,
+          "counts_match": true
+        }
+      }
+    }
+  ]
+}

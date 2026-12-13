@@ -1,0 +1,3 @@
+image,variant,status,elapsed_s,requests,input_tokens,output_tokens,cohesive_area_ratio_percent,label,dark_percent,calculation_method,error,result_path
+008_01_augmented_bright.png,zero-shot-augmented,ok,38.04,2,18161,1715,8.375603,1,8.375603,whole surface measured,,results/zero-shot-augmented/008_01_augmented_bright/gpt-6.2-sol/result_20261212T122845.json
+008_01_augmented_contrast.png,zero-shot-augmented,ok,39.59,2,18204,1799,23.712635,1,23.712635,whole surface measured,,results/zero-shot-augmented/008_01_augmented_contrast/gpt-6.2-sol/result_20261212T122923.json
