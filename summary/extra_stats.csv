@@ -1,0 +1,260 @@
+table,group,model,metric,value,ci_low,ci_high,n,note
+bootstrap,few-shot,Inkling,MAE_pp,6.1642,3.68,9.2912,33.0,
+bootstrap,few-shot,Inkling,bias_pp,-1.0145,-4.1697,2.7786,33.0,
+bootstrap,few-shot,Qwen,MAE_pp,4.5803,2.8369,6.8203,37.0,
+bootstrap,few-shot,Qwen,bias_pp,-0.3678,-2.5808,2.3972,37.0,
+bootstrap,few-shot,Claude,MAE_pp,5.6705,3.634,8.1127,37.0,
+bootstrap,few-shot,Claude,bias_pp,-1.6322,-4.2133,1.4257,37.0,
+bootstrap,few-shot,GPT,MAE_pp,3.1505,1.9251,4.9841,37.0,
+bootstrap,few-shot,GPT,bias_pp,-0.5278,-2.0681,1.4203,37.0,
+bootstrap,few-shot-augmented,Qwen,MAE_pp,8.462,6.2803,11.0002,50.0,
+bootstrap,few-shot-augmented,Qwen,bias_pp,-7.232,-10.096,-4.6908,50.0,
+bootstrap,few-shot-augmented,GPT,MAE_pp,4.7226,2.89,7.1313,50.0,
+bootstrap,few-shot-augmented,GPT,bias_pp,-3.891,-6.3972,-1.9542,50.0,
+bootstrap,zero-shot,Inkling,MAE_pp,7.4367,4.8416,10.3731,36.0,
+bootstrap,zero-shot,Inkling,bias_pp,1.5039,-1.9114,5.4017,36.0,
+bootstrap,zero-shot,Qwen,MAE_pp,5.1578,2.9457,7.9797,37.0,
+bootstrap,zero-shot,Qwen,bias_pp,1.4578,-1.2044,4.7557,37.0,
+bootstrap,zero-shot,Claude,MAE_pp,5.9751,3.3584,9.2122,37.0,
+bootstrap,zero-shot,Claude,bias_pp,1.1038,-2.1511,4.656,37.0,
+bootstrap,zero-shot,GPT,MAE_pp,5.9581,3.9451,8.3149,37.0,
+bootstrap,zero-shot,GPT,bias_pp,-3.2846,-5.9704,-0.5293,37.0,
+bootstrap,zero-shot-augmented,Qwen,MAE_pp,6.7508,4.7098,9.2396,50.0,
+bootstrap,zero-shot-augmented,Qwen,bias_pp,-5.5592,-8.191,-3.2888,50.0,
+bootstrap,zero-shot-augmented,GPT,MAE_pp,8.6704,5.9422,12.2531,50.0,
+bootstrap,zero-shot-augmented,GPT,bias_pp,-8.16,-11.8472,-5.3168,50.0,
+paired,original,Claude,MAE_change_few_minus_zero_pp,-0.3046,-1.7981,1.1411,37.0,Wilcoxon signed-rank p=0.473
+paired,original,GPT,MAE_change_few_minus_zero_pp,-2.8076,-4.7839,-1.1543,37.0,Wilcoxon signed-rank p=0.000
+paired,original,Qwen,MAE_change_few_minus_zero_pp,-0.5776,-1.9662,0.62,37.0,Wilcoxon signed-rank p=0.676
+paired,original,Inkling,MAE_change_few_minus_zero_pp,-1.7822,-3.7491,0.0866,32.0,Wilcoxon signed-rank p=0.034
+paired,augmented,GPT,MAE_change_few_minus_zero_pp,-3.9478,-5.8293,-2.3667,50.0,Wilcoxon signed-rank p=0.000
+paired,augmented,Qwen,MAE_change_few_minus_zero_pp,1.7112,0.1879,3.3476,50.0,Wilcoxon signed-rank p=0.026
+sensitivity,few-shot,Inkling,MAE_all_pp,6.1642,,,33.0,
+sensitivity,few-shot,Inkling,MAE_without_5_hard_pp,3.5738,,,29.0,"hard = 008_02, 014_01, 014_03, 035_01_no_pt, 010_01"
+sensitivity,few-shot,Qwen,MAE_all_pp,4.5803,,,37.0,
+sensitivity,few-shot,Qwen,MAE_without_5_hard_pp,2.8791,,,32.0,"hard = 008_02, 014_01, 014_03, 035_01_no_pt, 010_01"
+sensitivity,few-shot,Claude,MAE_all_pp,5.6705,,,37.0,
+sensitivity,few-shot,Claude,MAE_without_5_hard_pp,3.5803,,,32.0,"hard = 008_02, 014_01, 014_03, 035_01_no_pt, 010_01"
+sensitivity,few-shot,GPT,MAE_all_pp,3.1505,,,37.0,
+sensitivity,few-shot,GPT,MAE_without_5_hard_pp,1.9216,,,32.0,"hard = 008_02, 014_01, 014_03, 035_01_no_pt, 010_01"
+sensitivity,zero-shot,Inkling,MAE_all_pp,7.4367,,,36.0,
+sensitivity,zero-shot,Inkling,MAE_without_5_hard_pp,4.5039,,,31.0,"hard = 008_02, 014_01, 014_03, 035_01_no_pt, 010_01"
+sensitivity,zero-shot,Qwen,MAE_all_pp,5.1578,,,37.0,
+sensitivity,zero-shot,Qwen,MAE_without_5_hard_pp,2.4797,,,32.0,"hard = 008_02, 014_01, 014_03, 035_01_no_pt, 010_01"
+sensitivity,zero-shot,Claude,MAE_all_pp,5.9751,,,37.0,
+sensitivity,zero-shot,Claude,MAE_without_5_hard_pp,2.665,,,32.0,"hard = 008_02, 014_01, 014_03, 035_01_no_pt, 010_01"
+sensitivity,zero-shot,GPT,MAE_all_pp,5.9581,,,37.0,
+sensitivity,zero-shot,GPT,MAE_without_5_hard_pp,3.6109,,,32.0,"hard = 008_02, 014_01, 014_03, 035_01_no_pt, 010_01"
+bland_altman,zero-shot,Claude,bias_pp,1.1038,,,37.0,
+bland_altman,zero-shot,Claude,LoA_low_pp,-20.3163,,,,
+bland_altman,zero-shot,Claude,LoA_high_pp,22.5238,,,,
+bland_altman,zero-shot,Claude,prop_bias_slope,0.3102,,,,p=0.001
+bland_altman,few-shot,Claude,bias_pp,-1.6322,,,37.0,
+bland_altman,few-shot,Claude,LoA_low_pp,-19.2035,,,,
+bland_altman,few-shot,Claude,LoA_high_pp,15.9391,,,,
+bland_altman,few-shot,Claude,prop_bias_slope,0.1239,,,,p=0.160
+bland_altman,zero-shot,GPT,bias_pp,-3.2846,,,37.0,
+bland_altman,zero-shot,GPT,LoA_low_pp,-20.0385,,,,
+bland_altman,zero-shot,GPT,LoA_high_pp,13.4693,,,,
+bland_altman,zero-shot,GPT,prop_bias_slope,0.0744,,,,p=0.392
+bland_altman,few-shot,GPT,bias_pp,-0.5278,,,37.0,
+bland_altman,few-shot,GPT,LoA_low_pp,-11.8138,,,,
+bland_altman,few-shot,GPT,LoA_high_pp,10.7582,,,,
+bland_altman,few-shot,GPT,prop_bias_slope,0.024,,,,p=0.686
+bland_altman,zero-shot,Qwen,bias_pp,1.4578,,,37.0,
+bland_altman,zero-shot,Qwen,LoA_low_pp,-17.1081,,,,
+bland_altman,zero-shot,Qwen,LoA_high_pp,20.0238,,,,
+bland_altman,zero-shot,Qwen,prop_bias_slope,0.2899,,,,p=0.000
+bland_altman,few-shot,Qwen,bias_pp,-0.3678,,,37.0,
+bland_altman,few-shot,Qwen,LoA_low_pp,-15.8399,,,,
+bland_altman,few-shot,Qwen,LoA_high_pp,15.1042,,,,
+bland_altman,few-shot,Qwen,prop_bias_slope,0.1805,,,,p=0.012
+bland_altman,zero-shot,Inkling,bias_pp,1.5039,,,36.0,
+bland_altman,zero-shot,Inkling,LoA_low_pp,-20.6793,,,,
+bland_altman,zero-shot,Inkling,LoA_high_pp,23.6871,,,,
+bland_altman,zero-shot,Inkling,prop_bias_slope,0.336,,,,p=0.000
+bland_altman,few-shot,Inkling,bias_pp,-1.0145,,,33.0,
+bland_altman,few-shot,Inkling,LoA_low_pp,-21.5772,,,,
+bland_altman,few-shot,Inkling,LoA_high_pp,19.5481,,,,
+bland_altman,few-shot,Inkling,prop_bias_slope,0.1756,,,,p=0.081
+bland_altman,zero-shot-augmented,GPT,shift_mean_pp[rotation / flip],-1.3293,,,30.0,SD 5.39
+bland_altman,zero-shot-augmented,GPT,shift_mean_pp[bright x1.2],-13.979,,,10.0,SD 23.02
+bland_altman,zero-shot-augmented,GPT,shift_mean_pp[contrast x1.2],2.267,,,10.0,SD 2.53
+bland_altman,few-shot-augmented,GPT,shift_mean_pp[rotation / flip],0.7427,,,30.0,SD 2.69
+bland_altman,few-shot-augmented,GPT,shift_mean_pp[bright x1.2],-12.255,,,10.0,SD 14.02
+bland_altman,few-shot-augmented,GPT,shift_mean_pp[contrast x1.2],3.412,,,10.0,SD 2.99
+bland_altman,zero-shot-augmented,Qwen,shift_mean_pp[rotation / flip],-3.3573,,,30.0,SD 6.74
+bland_altman,zero-shot-augmented,Qwen,shift_mean_pp[bright x1.2],-15.396,,,10.0,SD 16.53
+bland_altman,zero-shot-augmented,Qwen,shift_mean_pp[contrast x1.2],1.282,,,10.0,SD 7.89
+bland_altman,few-shot-augmented,Qwen,shift_mean_pp[rotation / flip],-1.3687,,,30.0,SD 6.71
+bland_altman,few-shot-augmented,Qwen,shift_mean_pp[bright x1.2],-11.545,,,10.0,SD 14.71
+bland_altman,few-shot-augmented,Qwen,shift_mean_pp[contrast x1.2],5.036,,,10.0,SD 7.61
+drawing_style,few-shot,Claude,S_area_as_%_of_B_median,40.2115,,,37.0,
+drawing_style,few-shot,Claude,runs_with_S_~=_B_%,2.7027,,,37.0,S covers >97% of B
+drawing_style,few-shot,Claude,runs_with_conflict_regions_%,35.1351,,,37.0,
+drawing_style,few-shot,Claude,B_polygon_%,0.0,,,37.0,
+drawing_style,few-shot,Claude,B_circle_or_ellipse_%,100.0,,,37.0,
+drawing_style,few-shot,Claude,mean_S_shapes,1.0811,,,37.0,
+drawing_style,few-shot,Claude,runs_with_missing_area_%,8.1081,,,37.0,
+drawing_style,few-shot,GPT,S_area_as_%_of_B_median,44.6454,,,37.0,
+drawing_style,few-shot,GPT,runs_with_S_~=_B_%,0.0,,,37.0,S covers >97% of B
+drawing_style,few-shot,GPT,runs_with_conflict_regions_%,100.0,,,37.0,
+drawing_style,few-shot,GPT,B_polygon_%,2.7027,,,37.0,
+drawing_style,few-shot,GPT,B_circle_or_ellipse_%,97.2973,,,37.0,
+drawing_style,few-shot,GPT,mean_S_shapes,1.4324,,,37.0,
+drawing_style,few-shot,GPT,runs_with_missing_area_%,5.4054,,,37.0,
+drawing_style,few-shot,Inkling,S_area_as_%_of_B_median,53.9566,,,33.0,
+drawing_style,few-shot,Inkling,runs_with_S_~=_B_%,15.1515,,,33.0,S covers >97% of B
+drawing_style,few-shot,Inkling,runs_with_conflict_regions_%,12.1212,,,33.0,
+drawing_style,few-shot,Inkling,B_polygon_%,18.1818,,,33.0,
+drawing_style,few-shot,Inkling,B_circle_or_ellipse_%,81.8182,,,33.0,
+drawing_style,few-shot,Inkling,mean_S_shapes,1.2424,,,33.0,
+drawing_style,few-shot,Inkling,runs_with_missing_area_%,15.1515,,,33.0,
+drawing_style,few-shot,Qwen,S_area_as_%_of_B_median,68.3987,,,37.0,
+drawing_style,few-shot,Qwen,runs_with_S_~=_B_%,10.8108,,,37.0,S covers >97% of B
+drawing_style,few-shot,Qwen,runs_with_conflict_regions_%,13.5135,,,37.0,
+drawing_style,few-shot,Qwen,B_polygon_%,5.4054,,,37.0,
+drawing_style,few-shot,Qwen,B_circle_or_ellipse_%,94.5946,,,37.0,
+drawing_style,few-shot,Qwen,mean_S_shapes,1.1622,,,37.0,
+drawing_style,few-shot,Qwen,runs_with_missing_area_%,2.7027,,,37.0,
+drawing_style,zero-shot,Claude,S_area_as_%_of_B_median,48.0223,,,37.0,
+drawing_style,zero-shot,Claude,runs_with_S_~=_B_%,29.7297,,,37.0,S covers >97% of B
+drawing_style,zero-shot,Claude,runs_with_conflict_regions_%,18.9189,,,37.0,
+drawing_style,zero-shot,Claude,B_polygon_%,10.8108,,,37.0,
+drawing_style,zero-shot,Claude,B_circle_or_ellipse_%,89.1892,,,37.0,
+drawing_style,zero-shot,Claude,mean_S_shapes,1.1892,,,37.0,
+drawing_style,zero-shot,Claude,runs_with_missing_area_%,8.1081,,,37.0,
+drawing_style,zero-shot,GPT,S_area_as_%_of_B_median,30.2552,,,37.0,
+drawing_style,zero-shot,GPT,runs_with_S_~=_B_%,0.0,,,37.0,S covers >97% of B
+drawing_style,zero-shot,GPT,runs_with_conflict_regions_%,100.0,,,37.0,
+drawing_style,zero-shot,GPT,B_polygon_%,56.7568,,,37.0,
+drawing_style,zero-shot,GPT,B_circle_or_ellipse_%,43.2432,,,37.0,
+drawing_style,zero-shot,GPT,mean_S_shapes,2.2432,,,37.0,
+drawing_style,zero-shot,GPT,runs_with_missing_area_%,13.5135,,,37.0,
+drawing_style,zero-shot,Inkling,S_area_as_%_of_B_median,53.4746,,,36.0,
+drawing_style,zero-shot,Inkling,runs_with_S_~=_B_%,27.7778,,,36.0,S covers >97% of B
+drawing_style,zero-shot,Inkling,runs_with_conflict_regions_%,27.7778,,,36.0,
+drawing_style,zero-shot,Inkling,B_polygon_%,27.7778,,,36.0,
+drawing_style,zero-shot,Inkling,B_circle_or_ellipse_%,72.2222,,,36.0,
+drawing_style,zero-shot,Inkling,mean_S_shapes,1.3611,,,36.0,
+drawing_style,zero-shot,Inkling,runs_with_missing_area_%,13.8889,,,36.0,
+drawing_style,zero-shot,Qwen,S_area_as_%_of_B_median,85.2018,,,37.0,
+drawing_style,zero-shot,Qwen,runs_with_S_~=_B_%,16.2162,,,37.0,S covers >97% of B
+drawing_style,zero-shot,Qwen,runs_with_conflict_regions_%,29.7297,,,37.0,
+drawing_style,zero-shot,Qwen,B_polygon_%,10.8108,,,37.0,
+drawing_style,zero-shot,Qwen,B_circle_or_ellipse_%,89.1892,,,37.0,
+drawing_style,zero-shot,Qwen,mean_S_shapes,1.2162,,,37.0,
+drawing_style,zero-shot,Qwen,runs_with_missing_area_%,0.0,,,37.0,
+retries,few-shot,Inkling,runs,37.0,,,,
+retries,few-shot,Inkling,failed_runs,4.0,,,37.0,Exceeded maximum output retries (0)
+retries,few-shot,Inkling,mean_successful_tool_calls,4.4865,,,37.0,
+retries,few-shot,Inkling,mean_redraws_after_first_call,3.5946,,,37.0,"each logged call is a complete, accepted drawing"
+retries,few-shot,Inkling,mean_other_requests,0.027,,,37.0,requests beyond tool calls + final answer: rejected tool calls or output retries
+retries,few-shot,Inkling,runs_first_call_S_eq_B_%,21.2121,,,33.0,
+retries,few-shot,Inkling,mean_abs_change_first_to_final_pp,1.7457,,,33.0,
+retries,few-shot,Inkling,mean_output_tokens,21620.5946,,,37.0,
+retries,few-shot,Inkling,mean_elapsed_s,771.7961,,,37.0,
+retries,zero-shot,Gemini,runs,3.0,,,,
+retries,zero-shot,Gemini,failed_runs,0.0,,,3.0,
+retries,zero-shot,Gemini,mean_successful_tool_calls,2.3333,,,3.0,
+retries,zero-shot,Gemini,mean_redraws_after_first_call,1.3333,,,3.0,"each logged call is a complete, accepted drawing"
+retries,zero-shot,Gemini,mean_other_requests,0.0,,,3.0,requests beyond tool calls + final answer: rejected tool calls or output retries
+retries,zero-shot,Gemini,runs_first_call_S_eq_B_%,100.0,,,3.0,
+retries,zero-shot,Gemini,mean_abs_change_first_to_final_pp,4.4516,,,3.0,
+retries,zero-shot,Gemini,mean_output_tokens,9657.6667,,,3.0,
+retries,zero-shot,Gemini,mean_elapsed_s,115.5047,,,3.0,
+retries,zero-shot,Inkling,runs,37.0,,,,
+retries,zero-shot,Inkling,failed_runs,0.0,,,37.0,
+retries,zero-shot,Inkling,mean_successful_tool_calls,4.7568,,,37.0,
+retries,zero-shot,Inkling,mean_redraws_after_first_call,3.7568,,,37.0,"each logged call is a complete, accepted drawing"
+retries,zero-shot,Inkling,mean_other_requests,0.1622,,,37.0,requests beyond tool calls + final answer: rejected tool calls or output retries
+retries,zero-shot,Inkling,runs_first_call_S_eq_B_%,40.5405,,,37.0,
+retries,zero-shot,Inkling,mean_abs_change_first_to_final_pp,2.9608,,,37.0,
+retries,zero-shot,Inkling,mean_output_tokens,22584.7568,,,37.0,
+retries,zero-shot,Inkling,mean_elapsed_s,736.9917,,,37.0,
+threshold_check,setup,-,zirconia_peak_reference_grey,181.0,,,,median over test images of the 90th percentile grey inside B
+threshold_check,sanity,-,max_abs(fixed_114 - reported ratio)_pp,0.005,,,,recomputing T=114 on the saved masks reproduces the tool's ratio
+threshold_check,accuracy few-shot,Claude,MAE_pp[fixed_114],5.6697,,,37.0,
+threshold_check,accuracy few-shot,GPT,MAE_pp[fixed_114],3.1503,,,37.0,
+threshold_check,accuracy few-shot,Inkling,MAE_pp[fixed_114],6.1636,,,33.0,
+threshold_check,accuracy few-shot,Qwen,MAE_pp[fixed_114],4.5809,,,37.0,
+threshold_check,accuracy zero-shot,Claude,MAE_pp[fixed_114],5.9753,,,37.0,
+threshold_check,accuracy zero-shot,GPT,MAE_pp[fixed_114],5.9592,,,37.0,
+threshold_check,accuracy zero-shot,Inkling,MAE_pp[fixed_114],7.4366,,,36.0,
+threshold_check,accuracy zero-shot,Qwen,MAE_pp[fixed_114],5.158,,,37.0,
+threshold_check,accuracy all,all,MAE_pp[fixed_114],5.4961,,,291.0,
+threshold_check,accuracy few-shot,Claude,MAE_pp[otsu_in_B],10.2401,,,37.0,
+threshold_check,accuracy few-shot,GPT,MAE_pp[otsu_in_B],9.8174,,,37.0,
+threshold_check,accuracy few-shot,Inkling,MAE_pp[otsu_in_B],12.4831,,,33.0,
+threshold_check,accuracy few-shot,Qwen,MAE_pp[otsu_in_B],12.6822,,,37.0,
+threshold_check,accuracy zero-shot,Claude,MAE_pp[otsu_in_B],10.4773,,,37.0,
+threshold_check,accuracy zero-shot,GPT,MAE_pp[otsu_in_B],10.0191,,,37.0,
+threshold_check,accuracy zero-shot,Inkling,MAE_pp[otsu_in_B],11.5924,,,36.0,
+threshold_check,accuracy zero-shot,Qwen,MAE_pp[otsu_in_B],11.8123,,,37.0,
+threshold_check,accuracy all,all,MAE_pp[otsu_in_B],11.1205,,,291.0,
+threshold_check,accuracy few-shot,Claude,MAE_pp[otsu_in_S],10.2064,,,37.0,
+threshold_check,accuracy few-shot,GPT,MAE_pp[otsu_in_S],9.8395,,,37.0,
+threshold_check,accuracy few-shot,Inkling,MAE_pp[otsu_in_S],11.6957,,,33.0,
+threshold_check,accuracy few-shot,Qwen,MAE_pp[otsu_in_S],11.9525,,,37.0,
+threshold_check,accuracy zero-shot,Claude,MAE_pp[otsu_in_S],10.5906,,,37.0,
+threshold_check,accuracy zero-shot,GPT,MAE_pp[otsu_in_S],10.0748,,,37.0,
+threshold_check,accuracy zero-shot,Inkling,MAE_pp[otsu_in_S],11.4444,,,36.0,
+threshold_check,accuracy zero-shot,Qwen,MAE_pp[otsu_in_S],11.8135,,,37.0,
+threshold_check,accuracy all,all,MAE_pp[otsu_in_S],10.9403,,,291.0,
+threshold_check,accuracy few-shot,Claude,MAE_pp[zirconia_peak_norm_114],10.6108,,,37.0,
+threshold_check,accuracy few-shot,GPT,MAE_pp[zirconia_peak_norm_114],9.5268,,,37.0,
+threshold_check,accuracy few-shot,Inkling,MAE_pp[zirconia_peak_norm_114],11.6227,,,33.0,
+threshold_check,accuracy few-shot,Qwen,MAE_pp[zirconia_peak_norm_114],11.0011,,,37.0,
+threshold_check,accuracy zero-shot,Claude,MAE_pp[zirconia_peak_norm_114],11.0953,,,37.0,
+threshold_check,accuracy zero-shot,GPT,MAE_pp[zirconia_peak_norm_114],10.6232,,,37.0,
+threshold_check,accuracy zero-shot,Inkling,MAE_pp[zirconia_peak_norm_114],11.0474,,,36.0,
+threshold_check,accuracy zero-shot,Qwen,MAE_pp[zirconia_peak_norm_114],10.6501,,,37.0,
+threshold_check,accuracy all,all,MAE_pp[zirconia_peak_norm_114],10.7596,,,291.0,
+threshold_check,chosen T,all,median_T_otsu_B,134.0,98.0,147.0,291.0,ci columns = 10th/90th percentile
+threshold_check,chosen T,all,median_T_otsu_S,121.0,90.0,143.0,291.0,ci columns = 10th/90th percentile
+threshold_check,chosen T,all,median_T_norm,114.0,83.768,124.7072,291.0,ci columns = 10th/90th percentile
+threshold_check,invariance bright,GPT+Qwen,mean_shift_pp[fixed_114],-10.8066,,,40.0,mean |shift| 10.81; same masks on original vs copy
+threshold_check,invariance bright,GPT+Qwen,mean_shift_pp[otsu_in_B],0.3154,,,40.0,mean |shift| 0.41; same masks on original vs copy
+threshold_check,invariance bright,GPT+Qwen,mean_shift_pp[otsu_in_S],-0.046,,,40.0,mean |shift| 0.39; same masks on original vs copy
+threshold_check,invariance bright,GPT+Qwen,mean_shift_pp[zirconia_peak_norm_114],0.0399,,,40.0,mean |shift| 0.06; same masks on original vs copy
+threshold_check,invariance contrast,GPT+Qwen,mean_shift_pp[fixed_114],3.2528,,,40.0,mean |shift| 3.25; same masks on original vs copy
+threshold_check,invariance contrast,GPT+Qwen,mean_shift_pp[otsu_in_B],0.2341,,,40.0,mean |shift| 0.36; same masks on original vs copy
+threshold_check,invariance contrast,GPT+Qwen,mean_shift_pp[otsu_in_S],0.2476,,,40.0,mean |shift| 0.60; same masks on original vs copy
+threshold_check,invariance contrast,GPT+Qwen,mean_shift_pp[zirconia_peak_norm_114],3.0042,,,40.0,mean |shift| 3.00; same masks on original vs copy
+resolution_check,setup,-,max_PNG_remake_mean_abs_diff_grey,0.0,,,,re-making each PNG from its TIFF reproduces the stored PNG
+resolution_check,all,all,mean_TIFF_minus_PNG_pp,0.9177,0.3524,1.4771,291.0,
+resolution_check,all,all,median_TIFF_minus_PNG_pp,1.3785,,,291.0,
+resolution_check,all,all,share_TIFF_higher_%,82.1306,,,291.0,
+resolution_check,few-shot,Claude,MAE_vs_truth_PNG_pp,5.6697,,,37.0,
+resolution_check,few-shot,Claude,MAE_vs_truth_TIFF_pp,4.7708,,,37.0,
+resolution_check,few-shot,Claude,bias_vs_truth_PNG_pp,-1.6314,,,37.0,
+resolution_check,few-shot,Claude,bias_vs_truth_TIFF_pp,-1.2448,,,37.0,
+resolution_check,few-shot,GPT,MAE_vs_truth_PNG_pp,3.1503,,,37.0,
+resolution_check,few-shot,GPT,MAE_vs_truth_TIFF_pp,3.4959,,,37.0,
+resolution_check,few-shot,GPT,bias_vs_truth_PNG_pp,-0.5278,,,37.0,
+resolution_check,few-shot,GPT,bias_vs_truth_TIFF_pp,0.1188,,,37.0,
+resolution_check,few-shot,Inkling,MAE_vs_truth_PNG_pp,6.1636,,,33.0,
+resolution_check,few-shot,Inkling,MAE_vs_truth_TIFF_pp,5.6836,,,33.0,
+resolution_check,few-shot,Inkling,bias_vs_truth_PNG_pp,-1.0141,,,33.0,
+resolution_check,few-shot,Inkling,bias_vs_truth_TIFF_pp,-0.1828,,,33.0,
+resolution_check,few-shot,Qwen,MAE_vs_truth_PNG_pp,4.5809,,,37.0,
+resolution_check,few-shot,Qwen,MAE_vs_truth_TIFF_pp,4.1272,,,37.0,
+resolution_check,few-shot,Qwen,bias_vs_truth_PNG_pp,-0.3683,,,37.0,
+resolution_check,few-shot,Qwen,bias_vs_truth_TIFF_pp,0.7898,,,37.0,
+resolution_check,zero-shot,Claude,MAE_vs_truth_PNG_pp,5.9753,,,37.0,
+resolution_check,zero-shot,Claude,MAE_vs_truth_TIFF_pp,6.6669,,,37.0,
+resolution_check,zero-shot,Claude,bias_vs_truth_PNG_pp,1.1042,,,37.0,
+resolution_check,zero-shot,Claude,bias_vs_truth_TIFF_pp,2.5785,,,37.0,
+resolution_check,zero-shot,GPT,MAE_vs_truth_PNG_pp,5.9592,,,37.0,
+resolution_check,zero-shot,GPT,MAE_vs_truth_TIFF_pp,5.2033,,,37.0,
+resolution_check,zero-shot,GPT,bias_vs_truth_PNG_pp,-3.285,,,37.0,
+resolution_check,zero-shot,GPT,bias_vs_truth_TIFF_pp,-3.18,,,37.0,
+resolution_check,zero-shot,Inkling,MAE_vs_truth_PNG_pp,7.4366,,,36.0,
+resolution_check,zero-shot,Inkling,MAE_vs_truth_TIFF_pp,7.498,,,36.0,
+resolution_check,zero-shot,Inkling,bias_vs_truth_PNG_pp,1.5033,,,36.0,
+resolution_check,zero-shot,Inkling,bias_vs_truth_TIFF_pp,2.7122,,,36.0,
+resolution_check,zero-shot,Qwen,MAE_vs_truth_PNG_pp,5.158,,,37.0,
+resolution_check,zero-shot,Qwen,MAE_vs_truth_TIFF_pp,5.5326,,,37.0,
+resolution_check,zero-shot,Qwen,bias_vs_truth_PNG_pp,1.4573,,,37.0,
+resolution_check,zero-shot,Qwen,bias_vs_truth_TIFF_pp,2.9869,,,37.0,
+resolution_check,true label 1,all,mean_TIFF_minus_PNG_pp,2.1206,,,228.0,

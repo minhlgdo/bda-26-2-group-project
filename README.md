@@ -61,6 +61,11 @@ image_processing/
 results/
   zero-shot/              zero-shot results
   few-shot/               few-shot results
+docs/
+  analysis/               results analysis (results_analysis.md) and the scripts behind it
+    make_contact_sheets.py  overlay comparison grids -> summary/contact_sheets/
+    analysis_extra.py       extra statistics and figures -> summary/extra_stats.csv, summary/figures/
+  figures/                framework diagram: framework_diagram_paper_lr .mmd source + .png/.pdf/.svg, render_diagram.py
 ```
 
 ## 1. Prepare images

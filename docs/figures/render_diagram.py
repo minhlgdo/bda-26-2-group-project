@@ -5,8 +5,8 @@ the .mmd to SVG with mermaid-cli, redraws the arrows that end at the given nodes
 straight lines at the height (LR) or x position (TB) of their label, and then
 screenshots / prints the SVG with headless Chromium.
 
-    python docs/render_diagram.py docs/framework_diagram.mmd --straight ANS PIC
-    python docs/render_diagram.py docs/framework_diagram_paper.mmd --straight ANS PIC --pdf
+    python docs/figures/render_diagram.py docs/figures/framework_diagram_paper_lr.mmd --straight ANS PIC
+    python docs/figures/render_diagram.py docs/figures/framework_diagram_paper_lr.mmd --straight ANS PIC --pdf
 
 Needs node/npx (mermaid-cli is fetched by npx) and a Chromium. Set CHROME to the
 Chromium binary, or leave it unset to use the Playwright headless shell.
